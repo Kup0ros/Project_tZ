@@ -1,0 +1,1085 @@
+Saved Presets:
+Save
+Save this sandbox preset
+Delete "%1"?
+Cannot use characters: /  \  :  ;  .
+Population
+Zombie Count
+Changing this also sets the "Population Multiplier" in Advanced Zombie Options.
+Insane
+Very High
+High
+Normal
+Low
+None
+Zombie Distribution
+Voronoi Noise
+Controls whether some randomization is applied to zombie distribution.
+How zombies are distributed across the map.
+Urban Focused
+Uniform
+Advanced
+Show all options and their raw values.
+ZOMBIE OPTIONS
+Time
+Day Length (in real time)
+15 Minutes
+30 Minutes
+1 Hour
+1 Hour, 30 Minutes
+2 Hours
+3 Hours
+4 Hours
+5 Hours
+6 Hours
+7 Hours
+8 Hours
+9 Hours
+10 Hours
+11 Hours
+12 Hours
+13 Hours
+14 Hours
+15 Hours
+16 Hours
+17 Hours
+18 Hours
+19 Hours
+20 Hours
+21 Hours
+22 Hours
+23 Hours
+Real-time
+Start Year
+Start Month
+Month in which the game starts.
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+Start Day
+Day of the month in which the games starts.
+Start Hour
+Hour of the day in which the game starts.
+7 AM
+9 AM
+12 PM
+2 PM
+5 PM
+9 PM
+12 AM
+2 AM
+5 AM
+World
+Water Shutoff
+How long after the default start date (July 9, 1993) that plumbing fixtures (eg. sinks) stop being infinite sources of water.
+Instant
+0 - 30 Days
+0 - 2 Months
+0 - 6 Months
+0 - 1 Year
+0 - 5 Years
+2 - 6 Months
+6 - 12 Months
+Disabled
+Electricity Shutoff
+How long after the default start date (July 9, 1993) that the world's electricity turns off for good.
+Instant
+14 - 30 Days
+14 Days - 2 Months
+14 Days - 6 Months
+14 Days - 1 Year
+14 Days - 5 Years
+2 - 6 Months
+6 - 12 Months
+Disabled
+Alarm Battery Decay
+How long alarm batteries can last for after the power shuts off.
+House Alarms Frequency
+How likely the player is to activate a house alarm when breaking into a new house.
+Never
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Locked Houses Frequency
+How frequently the doors of homes and buildings will be locked when discovered.
+Never
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Food Spoilage
+How fast that food will spoil, inside or outside of a fridge.
+Very Fast
+Fast
+Normal
+Slow
+Very Slow
+Refrigeration Effectiveness
+How effective a fridge will be at keeping food fresh for longer.
+Very Low
+Low
+Normal
+High
+Very High
+No decay
+Loot Respawn
+How often items will respawn in already-looted containers in towns and trailer parks.\nItems will not respawn in player-made containers.
+Loot Seen Prevent Hours
+When greater than 0, loot will not respawn in zones that have been visited within this number of in-game hours.
+Hours for Loot Respawn
+When greater than 0, after X hours, all containers in towns and trailer parks in the world will respawn loot.\nTo spawn loot a container must have been looted at least once. Loot respawn is not impacted by visibility or subsequent looting.
+Max Items For Loot Respawn
+Containers with a number of items greater, or equal to, this setting will not respawn.
+Construction Prevents Loot Respawn
+Items will not respawn in buildings that players have barricaded or built in.
+World Item Removal List
+A comma-separated list of item types that will be removed after HoursForWorldItemRemoval hours.
+Hours for Removal List
+Number of hours since an item was dropped on the ground before it is removed. \nItems are removed the next time that part of the map is loaded.  \nZero means items are not removed.
+Removal List as Whitelist
+If true, any items *not* in WorldItemRemovalList will be removed.
+None
+Every Day
+Every Week
+Every Month
+Every 2 Months
+Zombie Respawn
+How frequently new zombies are added to the world.
+High
+Normal
+Low
+None
+Zombie Migration
+Zombie allowed to migrate to empty cells.
+Zombies Respawn Amount
+Percentage of starting zombie numbers that respawn each interval.
+10%%
+20%%
+30%%
+40%%
+50%%
+60%%
+70%%
+80%%
+90%%
+100%%
+Nature
+Temperature
+The global temperature.
+Very Cold
+Cold
+Normal
+Hot
+Very Hot
+Rain
+How often it rains.
+Very Dry
+Dry
+Normal
+Rainy
+Very Rainy
+Starting Erosion
+Never
+0%%
+5%%
+10%%
+15%%
+20%%
+25%%
+30%%
+35%%
+40%%
+45%%
+50%%
+55%%
+60%%
+65%%
+70%%
+75%%
+80%%
+85%%
+90%%
+95%%
+100%%
+Choose "Never" to disable world erosion.
+Erosion Speed
+Number of days until the erosion system (which adds vines, long grass,\nnew trees etc. to the world) will reach 100%% growth.
+Very Fast (20 Days)
+Fast (50 Days)
+Normal (100 Days)
+Slow (200 Days)
+Very Slow (500 Days)
+Erosion Days
+For a custom Erosion Speed. Zero means use the Erosion Speed option.\nMaximum is 36,500 days (approximately 100 years).
+Farming Speed
+The speed of plant growth.
+Very Fast
+Fast
+Normal
+Slow
+Very Slow
+Farming Abundance
+The abundance of harvested crops.
+Very Poor
+Poor
+Normal
+Abundant
+Very Abundant
+Fishing Abundance
+The abundance of fish in rivers and lakes.
+Very Poor
+Poor
+Normal
+Abundant
+Very Abundant
+Nature's Abundance
+The abundance of items found in Foraging mode.
+Very Poor
+Poor
+Normal
+Abundant
+Very Abundant
+Compost Time
+How long it takes for food to break down in a composter.
+1 Week
+2 Weeks
+3 Weeks
+4 Weeks
+6 Weeks
+8 Weeks
+10 Weeks
+12 Weeks
+Loot Rarity
+Survival Essentials
+Seeds, Nails, Saws, Fishing Rods, various tools, etc.
+Medical
+Medical items eg. bandages.
+Perishable Food
+Food that can rot eg. vegetables.
+Literature
+Readable items.
+Non-Perishable Food
+Food that will never rot eg. canned food.
+None (not recommended)
+Insanely Rare
+Extremely Rare
+Rare
+Normal
+Common
+Abundant
+Melee Weapons
+Hand-to-hand combat weapons eg. baseball bats.
+Ranged Weapons
+Also includes weapon attachments.
+Ammo
+Ammunition for firearms.
+Mechanics
+Vehicle maintenance items eg. tires.
+Clothing
+Normal clothing eg. shirts.
+Bags
+Backpacks and other wearable/equippable containers, eg. cases.
+Keys
+Keys for buildings/cars, key rings, and locks.
+Other
+Everything else. Also affects foraging for all items in Town/Road zones.
+Survival Essentials
+Fishing Rods, Tents, camping gear etc.
+Medical
+Medicine, bandages and first aid tools.
+Perishable Food
+Any food that can rot or spoil.
+Skill Books
+Books that provide skill XP multipliers.
+Recipe Resources
+Items that teach recipes.
+Other Literature
+All other items that can be read, including books, fliers, and newspapers.
+Non-Perishable Food
+Canned and dried food, beverages.
+Melee Weapons
+Weapons that are not tools in other categories.
+Ranged Weapons
+Also includes weapon attachments.
+Ammo
+Loose ammo, boxes and magazines.
+Mechanics
+Vehicle parts and the tools needed to install them.
+Clothing
+All wearable items that are not containers.
+Bags
+Backpacks and other wearable/equippable containers, eg. cases.
+Keys
+Keys for buildings/cars, key rings, and locks.
+Media
+VHS tapes and CDs.
+Mementos
+Spiffo items, plushies, and other collectible keepsake items eg. Photos.
+Cooking
+Items that are used in cooking, including those (eg. knives) which can be weapons. Does not include food.\nIncludes both usable and unusable items.
+Material
+Items and weapons that are used as ingredients for crafting or building.\nThis is a general category that does not include items belonging to other categories such as Cookware or Medical. Does not include Tools.
+Farming
+Items and weapons which are used in both animal and plant agriculture, such as Seeds, Trowels, or Shovels.
+Tools
+Items and weapons which are Tools but don't fit in other categories such as Mechanics or Farming.
+Other
+Everything else. Also affects foraging for all items in Town/Road zones.
+Rolls Multiplier [!]
+<BHC> [!] It is recommended that you DO NOT change this. [!] <RGB:1,1,1>\n\n Can be used to adjust the number of rolls made on loot tables when spawning loot. Will not reduce the number of rolls below 1. Can negatively affect performance if set to high values. It is highly recommended that this not be changed.
+Loot Item Removal List
+A comma-separated list of item types that won't spawn as ordinary loot.
+Remove Unwanted Story Loot
+If enabled, items on the Loot Item Removal List, or that have their rarity set to 'None', will not spawn in randomised world stories.
+Remove Unwanted Zombie Loot
+If enabled, items on the Loot Item Removal List, or that have their rarity set to 'None', will not spawn worn by, or attached to, zombies.
+Zombie Population Loot Effect
+If greater than 0, the spawn of loot is increased relative to the number of nearby zombies, \nwith the effect multiplied by this number.
+Insanely Rare Loot Factor
+Extremely Rare Loot Factor
+Rare Loot Factor
+Normal Loot Factor
+Common Loot Factor
+Abundant Loot Factor
+Character
+XP Multiplier
+Modifies the base XP gained from actions by this number.
+XP Multiplier Affects Passive Skills
+Determines if the XP multiplier affects passively levelled skills eg. Fitness and Strength.
+Stats Decrease
+How fast the player's hunger, thirst, and fatigue will decrease.
+Very Fast
+Fast
+Normal
+Slow
+Very Slow
+Starter Kit
+Spawn with Chips, a Water Bottle, a Small Backpack, a Baseball Bat, and a Hammer.
+XP Multipliers
+Global Multiplier
+The rate at which all skills level up.
+Use Global Multiplier
+When enabled, all skills will use the Global Multiplier.
+Fitness Multiplier
+Rate at which Fitness skill levels up.
+Strength Multiplier
+Rate at which Strength skill levels up.
+Sprinting Multiplier
+Rate at which Sprinting skill levels up.
+Lightfooted Multiplier
+Rate at which Lightfooted skill levels up.
+Nimble Multiplier
+Rate at which Nimble skill levels up.
+Sneaking Multiplier
+Rate at which Sneaking skill levels up.
+Axe Multiplier
+Rate at which Axe skill levels up.
+Long Blunt Multiplier
+Rate at which Long Blunt skill levels up.
+Short Blunt Multiplier
+Rate at which Short Blunt skill levels up.
+Long Blade Multiplier
+Rate at which Long Blade skill levels up.
+Short Blade Multiplier
+Rate at which Short Blade skill levels up.
+Spear Multiplier
+Rate at which Spear skill levels up.
+Maintenance Multiplier
+Rate at which Maintenance skill levels up.
+Carpentry Multiplier
+Rate at which Carpentry skill levels up.
+Cooking Multiplier
+Rate at which Cooking skill levels up.
+Agriculture Multiplier
+Rate at which Agriculture skill levels up.
+First Aid Multiplier
+Rate at which First Aid skill levels up.
+Electrical Multiplier
+Rate at which Electrical skill levels up.
+Welding Multiplier
+Rate at which Welding skill levels up.
+Mechanics Multiplier
+Rate at which Mechanics skill levels up.
+Tailoring Multiplier
+Rate at which Tailoring skill levels up.
+Aiming Multiplier
+Rate at which Aiming skill levels up.
+Reloading Multiplier
+Rate at which Reloading skill levels up.
+Fishing Multiplier
+Rate at which Fishing skill levels up.
+Tracking Multiplier
+Rate at which Tracking skill levels up.
+Trapping Multiplier
+Rate at which Trapping skill levels up.
+Foraging Multiplier
+Rate at which Foraging skill levels up.
+Knapping Multiplier
+Rate at which Knapping skill levels up.
+Masonry Multiplier
+Rate at which Masonry skill levels up.
+Pottery Multiplier
+Rate at which Pottery skill levels up.
+Carving Multiplier
+Rate at which Carving skill levels up.
+Animal Care Multiplier
+Rate at which Animal Care skill levels up.
+Blacksmithing Multiplier
+Rate at which Blacksmithing skill levels up.
+Butchering Multiplier
+Rate at which Butchering skill levels up.
+Glassmaking Multiplier
+Rate at which Glassmaking skill levels up.
+Zombie Lore
+Proper Zombies
+Advanced Zombie Options
+Speed
+How fast zombies move.
+Sprinters
+Fast Shamblers
+Shamblers
+Random
+Random Sprinter Amount
+If Random Speed is enabled, this controls what percentage of zombies are Sprinters.\nCheck the "Advanced" box below to use a custom percentage.
+Strength
+The damage zombies inflict per attack.
+Superhuman
+Normal
+Weak
+Random
+Toughness
+The difficulty of killing a zombie.
+Tough
+Normal
+Fragile
+Random
+Transmission
+How the Knox Virus spreads.
+Blood and Saliva
+Saliva Only
+Everyone's Infected
+None
+Infection Mortality
+How quickly the infection takes effect.
+Instant
+0-30 Seconds
+0-1 Minutes
+0-12 Hours
+2-3 Days
+1-2 Weeks
+Never
+Reanimate Time
+How quickly infected corpses rise as zombies.
+Instant
+0-30 Seconds
+0-1 Minutes
+0-12 Hours
+2-3 Days
+1-2 Weeks
+Cognition
+Zombie intelligence.
+Navigate and Use Doors
+Navigate
+Basic Navigation
+Random
+Random Door Opening Amount
+Crawl Under Vehicle
+How often zombies can crawl under parked vehicles.
+Crawlers Only
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Always
+Memory
+How long zombies remember a player after seeing or hearing them.
+Long
+Normal
+Short
+None
+Random
+Random between Normal and None
+Sight
+Zombie vision radius.
+Eagle
+Normal
+Poor
+Random
+Random between Normal and Poor
+Player Spawn Area
+Zombies will not spawn where players spawn.
+Inside the building and around it
+Inside the building
+Inside the room
+Zombies can spawn anywhere
+Hearing
+Zombie hearing radius.
+Pinpoint
+Normal
+Poor
+Random
+Random between Normal and Poor
+Months since the Apocalypse
+How long after the end of the world to begin.\nThis will affect starting world erosion and food spoilage.\nDoes not affect the starting date.
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+Plant Resilience
+How much water plants will lose per day, and their ability to avoid disease.
+Very High
+High
+Normal
+Low
+Very Low
+Farming's Abundance
+The yield of plants when harvested.
+Endurance Regeneration
+Recovery from being tired after performing actions.
+Very Fast
+Fast
+Normal
+Slow
+Very Slow
+Population Multiplier
+Population Start Multiplier
+Population Peak Multiplier
+Population Peak Day
+Respawn Hours
+Respawn Unseen Hours
+Respawn Multiplier
+Redistribute Hours
+Follow Sound Distance
+Rally Group Size
+Rally Group Size Variance
+Rally Travel Distance
+Rally Group Separation
+Rally Group Radius
+Zombie count before deletion
+How many zombies can occupy a certain area.
+Controls the maximum number of zombies tracked before cleanup occurs. 0 means zombies will not be cleaned up.\nThe default value (300) is strongly recommended. Increasing this value or setting to 0 may cause severe performance problems.\nFor troubleshooting and bug-report purposes, please reproduce any issue with the default setting before submitting a report.
+Set by the "Zombie Count" population option, or by a custom number here.\nInsane = 2.5, Very High = 1.6, High = 1.2, Normal = 0.65, Low = 0.15, None = 0.0.
+A multiplier for the desired zombie population at the start of the game.\nInsane = 3.0, Very High = 2.0, High = 1.5, Normal = 1.0, Low = 0.5, None = 0.0.
+A multiplier for the desired zombie population on the peak day.\nInsane = 3.0, Very High = 2.0, High = 1.5, Normal = 1.0, Low = 0.5, None = 0.0.
+The day when the population reaches its peak.
+The number of hours that must pass before zombies may respawn in a cell.\nIf 0, spawning is disabled.
+The number of hours that a chunk must be unseen before zombies may respawn in it.
+The fraction of a cell's desired population that may respawn every RespawnHours.
+The number of hours that must pass before zombies migrate\n to empty parts of the same cell.\nIf 0, migration is disabled.
+The distance a zombie will try to walk towards the last sound it heard.
+The size of groups real zombies form when idle. 0 means zombies don't form groups.\nGroups don't form inside buildings or forest zones.
+The amount, as a percentage, that zombie groups can vary in size from the default (both larger and smaller). \n For example, at 50%% variance with a default group size of 20, groups will vary in size from 10-30.
+The distance real zombies travel to form groups when idle.
+The distance between zombie groups.
+How close members of a zombie group stay to the group's "leader".
+Min: %1 Max: %2 Default: %3
+Default = %1
+Environmental Attacks
+True
+False
+If zombies that have not seen/heard player can attack doors and constructions while roaming.
+Nutrition System
+Nutritional value of food affects the player's condition. Turning this off will stop the player gaining or losing weight.
+Helicopter
+How regularly a helicopter passes over the Event Zone.
+Never
+Once
+Sometimes
+Often
+Meta Event
+How often zombie-attracting metagame events like distant gunshots will occur.
+Never
+Sometimes
+Often
+Sleeping Event
+How often events during the player's sleep, like nightmares, occur.
+Sadistic AI Director
+Meta
+Generators
+Generators
+The chance of electrical generators spawning on the map.
+None (not recommended)
+Insanely Rare
+Extremely Rare
+Rare
+Normal
+Common
+Abundant
+Generator Fuel Consumption
+How much fuel is consumed by generators per in-game hour.
+Randomized Road Stories Chance
+The chance of road stories (eg. police roadblocks) spawning.
+Randomized Zone Stories Chance
+The chance of stories specific to map zones (eg. a campsite in a forest) spawning.
+Randomized Building Chance
+The chance of finding randomized buildings on the map (eg. burnt out houses, \nones containing loot stashes or dead bodies).
+Never
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Always Tries
+Spawn Building Can Be Randomized [!]
+<BHC> [!] It is recommended that you DO NOT change this. Changing this can result in spawning in destroyed buildings or next to zombies.[!]
+Annotated Map Chance
+How often a looted map will have notes on it, written by a deceased survivor.
+Never
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Media List Meta Knowledge
+If a piece of media hasn't been fully seen or read, this setting determines\nwhether it's displayed fully, displayed as "???", or hidden completely.
+Fully revealed
+Shown as ???
+Completely hidden
+Damage Construction
+If zombies can destroy player constructions and defenses.
+Free Trait Points
+Adds free points during character creation.
+Player-built Construction Strength
+Gives player-built constructions extra hit points so they are \nmore resistant to zombie damage.
+Very Low
+Low
+Normal
+High
+Very High
+Day/Night Zombie Speed Effect
+Whether zombies are more "active" during the day or night. \n"Active" zombies will use the speed set in the "Speed" setting. \n"Inactive" zombies will be slower, and tend not to give chase.
+Both
+Night
+Day
+Darkness during night
+The level of ambient lighting at night.
+Pitch Black
+Dark
+Normal
+Bright
+Length of nights
+The time from dusk to dawn.
+Always Night
+Long
+Normal
+Short
+Always Day
+Injury Severity
+The impact that injuries have on your body, and their healing time.
+Low
+Normal
+High
+Bone Fracture
+If survivors can get broken limbs from impacts, zombie damage, falls etc.
+Time Before Corpse Removal
+How long, in hours, before dead zombie bodies disappear from the world. \nIf 0, maggots will not spawn on corpses.
+Decaying Corpse Health Impact
+The impact that nearby decaying bodies has on the player's health and emotions.
+None
+Low
+Normal
+High
+Insane
+Zombie Health Impact
+Whether nearby "living" zombies have the same impact on the player's health and emotions.
+Blood Level
+How much blood is sprayed on floors and walls by injuries.
+None
+Low
+Normal
+High
+Ultra Gore
+Clothing Degradation
+How quickly clothing degrades, becomes dirty, and bloodied.
+Disabled
+Slow
+Normal
+Fast
+Fire Spread
+If fires spread when started.
+Rotten Food Removal
+Number of in-game days before rotten food is removed from the map. \n-1 means rotten food is never removed.
+Generator Working in Exterior
+If enabled, generators will work on exterior tiles. \nThis will allow, for example, the powering of gas pumps.
+Vehicles
+Zombie Attraction Multiplier
+General engine loudness to zombies.
+Easy Use
+Whether found vehicles are locked, need keys to start etc.
+Vehicle Spawn Rate
+How frequently vehicles can be discovered on the map.
+None
+Very Low
+Low
+Normal
+High
+Initial Gas
+How full the gas tank of discovered vehicles will be.
+Very Low
+Low
+Normal
+High
+Very High
+Full
+Initial Gas Station Amount
+How full gas tanks in stations will be initially.
+Empty
+Super Low
+Very Low
+Low
+Normal
+High
+Very High
+Full
+Infinite
+Infinite Gas Pumps
+If enabled, gas pumps will never run out of fuel
+Initial Minimum Gas Pump Amount
+The minimum amount of gasoline that can spawn in gas pumps.\nCheck the "Advanced" box below to use a custom amount.
+Initial Maximum Gas Pump Amount
+The maximum amount of gasoline that can spawn in gas pumps.\nCheck the "Advanced" box below to use a custom amount.
+Initial Gas Pump Empty Chance
+The chance, as a percentage, that individual gas pumps will initially have no fuel.
+Chance Has Gas
+The chance of finding a vehicle with gas in its tank.
+Low
+Normal
+High
+Locked Vehicle Frequency
+How likely cars will be locked
+Never
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Gas Consumption
+How gas-hungry vehicles are.
+General condition discovered vehicles will be in.
+General Condition
+Very Low
+Low
+Normal
+High
+Very High
+Car Damage on Impact
+The amount of damage dealt to vehicles that crash.
+Very Low
+Low
+Normal
+High
+Very High
+Player Damage From Vehicle Impact
+Damage received by the player from being crashed into.
+None
+Low
+Normal
+High
+Very High
+Car Wreck Congestion
+If traffic jams consisting of wrecked cars \nwill appear on main roads.
+Vehicle Alarms Frequency
+How frequently discovered vehicles have active alarms.
+Never
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Player Damage from Crash
+If the player can get injured from being in a car accident.
+Siren Shutoff Hours
+How many in-game hours before a wailing siren shuts off.
+Vehicles
+If vehicles will spawn.
+Vehicle Sirens Attract Zombies
+If zombies will head towards the sound of vehicle sirens.
+Zombie House Alarm Triggering
+If zombies trigger house alarms when breaking through windows or doors.
+Recent Survivor Vehicles
+Whether a player can discover a car that has been cared for\n after the Knox infection struck.
+None
+Low
+Normal
+High
+Maximum Fog Intensity
+Maximum intensity of fog.
+Normal
+Moderate
+Low
+None
+Maximum Rain FX Intensity
+Maximum intensity of rain.
+Normal
+Moderate
+Low
+Snow on Ground
+If snow will accumulate on the ground. \nIf disabled, snow will still show on vegetation and rooftops.
+Enable 'Tainted Water' tooltip
+If tainted water will show a warning marking it as such.
+Weapon Multi Hit
+If certain melee weapons will be able to strike multiple zombies in one hit.
+Rear Vulnerability
+Chance of being bitten when a zombie attacks from behind.
+Low
+Medium
+High
+Drag Down
+If multiple attacking zombies can drag you down and kill you. \nDependent on zombie strength.
+Crawlers Drag Down
+If crawler zombies beside a player contribute to the chance of being dragged down and killed by a group of zombies.
+Zombie Lunge
+If zombies have a chance to lunge at you after climbing\nover a fence or through a window if you're too close.
+Zombie Armor Factor
+Serves as a multiplier when determining the effectiveness of armor worn by zombies.
+Maximum Zombie Armor Defense
+The maximum defense percentage that any worn protective garments can provide to a zombie.
+Chance Of Attached Weapon
+Percentage chance of having a random attached weapon.
+Slow During Cold Weather
+When enabled, all zombies are Slow Shamblers during winter or cold weather.
+Zombie Fall Damage Multiplier
+How much damage zombies take when falling from height.
+Melee Movement Disruption
+If melee attacking slows you down.
+In-game Map
+Allow Mini-Map
+If enabled, a mini-map window will be available.
+Allow World Map
+If enabled, the world map can be accessed.
+All Known On Start
+If enabled, the world map will be completely filled in on starting the game.
+Light Needed To Read Map
+If enabled, maps can't be read unless there's a source of light available.
+All Clothing Unlocked
+Allows you to select from every piece of clothing in the game when customizing your character
+Enable Poisoning
+If poison can be added to food.
+True
+False
+Only bleach poisoning is disabled
+Fake Dead Zombie Reanimation
+Whether some dead-looking zombies will reanimate and attack the player.
+World Zombies
+World and Combat Zombies
+Never
+Corpse Maggot Spawn
+If/when maggots can spawn in corpses.
+In and Around Bodies
+In Bodies Only
+Never
+Light Bulb Lifespan
+The higher the value, the longer lightbulbs last before breaking. \nIf 0, lightbulbs will never break. \nDoes not affect vehicle headlights.
+Livestock
+Stats Reduction Speed
+Speed at which animals stats (hunger, thirst etc.) reduce.
+Meta Stats Reduction Speed
+Speed at which animals stats (hunger, thirst etc.) reduce while in meta.
+Pregnancy Time
+How long animals will be pregnant for before giving birth.
+Egg Hatch Time
+How long before baby animals will hatch from eggs.
+Aging Modifier Speed
+Speed at which animals age.
+Very Fast
+Fast
+Normal
+Milk Increase Speed
+Wool Increase Speed
+Animal Paths Chance
+The chance of creating a path for animals to be hunted.
+Animal Tracks Chance
+The chance of animals leaving tracks.
+Animal Spawn Chance
+The chance of finding animals in farm.
+Never
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Always
+Ultra Fast
+Very Fast
+Fast
+Normal
+Slow
+Very Slow
+Grass Regrowth time
+The number of hours grass will regrow after being\n eaten by an animal or cut by the player.
+Meta Predator
+If a meta (ie. not actually visible in-game) fox may attack \nyour chickens if the hutch's door is left open at night.
+Animals Attract Zombies
+If true, animal calls will attract nearby zombies.
+See Not Known Recipes
+If true, you will be able to see any recipes that can be done with a station, even if you haven't learnt them yet.
+Breeding Season
+If on, animals will only mate during their breeding season (if any). \nOtherwise they can reproduce/lay eggs all year round.
+Maximum Vermin Index
+The frequency and intensity of eg. rats in infested buildings.
+Days Until Maximum Vermin Index
+How long it takes for the Maximum Vermin Index to be reached.
+Maximum Dismantling XP Level
+When a skill is at this level or above, scrapping furniture does not provide XP for the relevant skill. Does not apply to Electrical.
+Maximum Media XP Level
+When a skill is at this level or above, television/VHS/other media\n will not provide XP for it.
+Blood Splat Lifespan Days
+Number of days before old blood splats are removed.\nRemoval happens when map chunks are loaded.\n0 means they will never disappear.
+Literature Cooldown Days
+Number of days before one can benefit from reading previously read literature items.
+Negative Traits Penalty
+If there are diminishing returns on bonus trait points provided from selecting multiple negative traits.
+None
+1 point penalty for every 3 negative traits selected
+1 point penalty for every 2 negative traits selected
+1 point penalty for every negative trait selected after the first
+Minutes Per Skill Book Page
+The number of in-game minutes it takes to read one page of a skill book.
+Kill Crops Grown Inside
+When enabled, crops and herbs grown inside buildings will die. Does not affect houseplants.
+Plant Growing Seasons
+When enabled, the growth of plants is affected by seasons.
+Zombie
+Loot
+None
+Low
+Normal
+Medium
+High
+Very High
+Insane
+Custom
+Extremely Rare
+Rare
+Common
+Abundant
+Farms not on Ground Level [!]
+<BHC> [!] It is recommended that you DO NOT change this. Changing this can result in performance issues. [!] <RGB:1,1,1>\n\n When enabled, dirt can be placed, and farming performed on other than the ground level.
+Farming Speed
+The speed of plant growth.
+Farming Abundance
+The abundance of harvested crops.
+DEV: FallSpeedMultiplier
+DEV: FallTimeMultiplier
+DEV: hardFall Threshold
+The fallTime required to trigger the hardFall flag
+DEV: hardFall2 Threshold
+DEV: Lethal Fall Threshold
+The fallTime required to trigger an auto-lethal fall; 0 will disable auto-lethal falls
+Maximum Looted Building Chance
+The chance that any building will already be looted when found.\nCheck the "Advanced" box below to use a custom number.
+Days Until Maximum Diminished Loot
+How long it takes for Maximum Diminished Loot Percentage to be reached.
+Days Until Max Looted Building Chance
+How long it takes for Maximum Looted Building Chance to be reached.
+Rural Building Looted Chance Multiplier
+The chance that any rural building will already be looted when found.\nCheck the "Advanced" box below to use a custom number.
+Maximum Diminished Loot Percentage
+The maximum loot that won't spawn when Days Until Maximum Diminished Loot is reached.\nCheck the "Advanced" box below to use an exact percentage.
+Maximum Looted Building Rooms
+If a building has more than this amount of rooms it will not be looted.
+Muscle Strain Factor
+Functions as a multiplier when applying muscle strain from swinging weapons or carrying heavy loads.
+Discomfort Factor
+Functions as a multiplier when applying discomfort from worn items.
+Wound Infection Damage Factor
+If greater than zero damage can be taken from serious wound infections.
+No Black Clothes
+If true clothing with randomized tints will not be so dark to be virtually black.
+Firearms Use Damage Chance
+Replaces Chance-To-Hit mechanics with Chance-To-Damage calculations.  This mode prioritizes player aiming.
+Disabled
+Zombies only
+All types of target
+Firearm Noise Multiplier
+A multiplier for the distance at which zombies can hear gunshots.
+Firearm Moodle Multiplier
+Multiplier for Moodle effects on hit chance. 0 disables Moodle penalty.
+Firearm Jam Multiplier
+Multiplier for firearm jamming chance. 0 disables jamming.
+Firearm Weather Multiplier
+Multiplier for the effects of weather (wind, rain and fog) on hit chance. 0 disables weather effect.
+Firearm Headgear Effect
+Enable to have headgear like welding masks affect hit chance
+Advanced zombie settings
+Basements
+In-game Map
+Loot rarity
+XP multipliers
+Zombie Lore
+Basement Spawn Frequency
+How frequently basements spawn at random locations.
+Never
+Extremely Rare
+Rare
+Sometimes
+Often
+Very Often
+Always
+Easy Climbing
+Disables the failure chances when climbing sheet ropes or over walls.
+New Stealth System
+Activates the new advanced stealth mechanics, which allows you to hide from zombies behind cars, takes traits and weather into account, and much more.
+Maximum Fire Fuel Hours
+The maximum hours of fuel that can be placed in a campfire, wood stove etc.
+Zombies To Damage Fences
+How many zombies it takes to damage a tall fence.
+Fences Damage Disabled
+10
+25
+50
+100
+Fence Damage Multiplier
+How quickly zombies damage tall fences.
+Worldgen
+Clay chance - Lake
+Chance to turn a dirt floor into a clay floor. Applies to lakes.
+Clay chance - River
+Chance to turn a dirt floor into a clay floor. Applies to rivers.
+Generator tile range
+Generator vertical range
+How many levels both above and below a generator it can provide with electricity.
+Day / Night Cycle
+Whether the time of day changes naturally, or it's always day/night.
+Normal
+Endless Day
+Endless Night
+Climate Cycle
+Whether weather changes or remains at a single state.
+Normal
+No Weather
+Endless Rain
+Endless Storm
+Endless Snow
+Endless Blizzard
+Fog Cycle
+Whether fog occurs naturally, never occurs, or is always present.
+Normal
+No Fog
+Endless Fog
+Unique Home VHS Tapes
+If true only one instance of an individual Home VHS tape will normally spawn.
+WaterShutModifier
+ElecShutModifier

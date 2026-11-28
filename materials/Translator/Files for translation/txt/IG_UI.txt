@@ -1,0 +1,6956 @@
+Item
+Category
+Pack
+Unpack
+Drop all
+Drop one
+Nutrition
+Remaining
+Condition
+Cooking
+Burning
+Burnt
+Melting
+Freezing
+Inspect
+Encumbrance
+Ascending
+Descending
+Take All
+Take Same Type
+Take items of matching types.
+Age
+Sex
+Traits
+Favorite Weapon
+Zombies Killed
+Survivors Killed
+Survived For
+Male
+Female
+Weight
+Cupboard
+Trough
+Barbecue
+Barbecue
+Garbage
+Campfire
+Brazier
+Box
+Cash Register
+Clothing Dryer
+Laundry Cart
+Clothing Rack
+Clothing Washer
+Coffin
+Composter
+Cupboard
+Corn
+Crate
+Desk
+Display Case
+Display Case
+Display Case
+Doghouse
+Drawer
+Dumpster
+File Cabinet
+Fireplace
+Ground
+Food Box
+Freezer
+Fridge
+Plant
+Plant
+Plant
+Plant
+Plant
+Crate
+Glove Box
+Grocer Display
+Ammo Crate
+Freezer
+Corpse
+Corpse
+Locker
+Logs
+Mannequin
+Floorboard
+Cabinet
+Shelves
+Microwave
+Military Crate
+Drawer
+Cupboard
+Mailbox
+Shelter
+Shelves
+Magazine Stand
+Floorboard
+Drawer
+Box
+Crate
+Oven
+Crate
+Tent
+Tool Cabinet
+Vending Machine
+Vending Machine
+Vending Machine
+Cabinet
+Stove
+Coffee Maker
+Toaster
+Cabinet
+Newspaper Box
+Newspaper Box
+Newspaper Box
+Newspaper Box
+Furnace
+Display
+Stash
+Locker
+Dishwasher
+Scratched
+Wounded
+Burned
+Need Cleaning
+Need Time
+Laceration
+Deep Wound
+Stitched
+Fracture
+Splinted
+Bitten
+Bleeding
+Bandaged
+Overall Body Status
+ZOMBIFIED!
+OK
+Slight damage
+Very Minor damage
+Minor damage
+Moderate damage
+Severe damage
+Very Severe damage
+Critical damage
+Highly Critical damage
+Terminal damage
+Deceased
+Part
+Back
+Left Hand
+Right Hand
+Left Forearm
+Right Forearm
+Left Upper Arm
+Right Upper Arm
+Upper Torso
+Lower Torso
+Head
+Neck
+Groin
+Left Thigh
+Right Thigh
+Left Shin
+Right Shin
+Left Foot
+Right Foot
+Unknown Body Part
+Right click to show Treatment menu
+Show Treatment menu
+Severe
+Moderate
+Good
+Dirty Bandage
+Infected
+Lodged Bullet
+Lodged Glass Shards
+Pain
+Heavy Pain
+Bite
+Scratch
+%1's Health
+Muscle Strain
+Minor Muscle Strain
+(Debug - Invisible Muscle Strain - HAS NO EFFECT ON THE PLAYER!)
+Multiplier: %1
+XP
+XP: %1 / %2
+XP Boost: +%1
+Locked
+Unlocked
+level
+Skills
+Health
+Temperature
+Info
+Combat
+Long Blunt
+Short Blunt
+Long Blade
+Short Blade
+Axe
+Spear
+Aiming
+Reloading
+Crafting
+Carpentry
+Carpentry
+Cooking
+Agriculture
+Agility
+Running
+Lightfooted
+Nimble
+Sneaking
+Fishing
+Survival
+Trapping
+Foraging
+First Aid
+Accuracy
+Guard
+Maintenance
+Firearm
+Passive
+Strength
+Fitness
+Electrical
+Mechanics
+Animal Care
+Knapping
+Glassmaking
+Carving
+Masonry
+Pottery
+Butchering
+Physical
+Farming
+Combat - Firearms
+Combat - Melee
+Animal Part
+Item
+Animal
+Accessory
+Ammo
+Appearance
+Badger
+Bag
+Bandage
+Beaver
+Bear
+Bug
+Bunny
+Camping
+Cartography
+Clothing
+Communications
+Container
+Cooking
+Corpse
+Devices
+Dog
+Duck
+Ears
+Electronics
+Entertainment
+Explosives
+Eye
+Fire Source
+First Aid
+Fishing
+Food
+Fox
+Frog
+Furniture
+Gardening
+Generic
+Goblin
+Hedgehog
+Hidden
+Household
+Musical Instrument
+Junk
+Light Source
+Literature
+Makeup
+Material
+Memento
+Mole
+Paint
+Protective Gear
+Raccoon
+Recipe Resource
+Security
+Skill Book
+Spider
+Sports
+Squirrel
+Tail
+Teddy Bear
+Tool
+Animal Part / Weapon
+Cooking / Weapon
+Weapon - Broken
+First Aid / Weapon
+Fishing / Weapon
+Gardening / Weapon
+Household / Weapon
+Musical Instrument / Weapon
+Junk / Weapon
+Material / Weapon
+Sports / Weapon
+Tool / Weapon
+Vehicle Maintenance / Weapon
+Trapping
+Unknown
+Vehicle Maintenance
+Water
+Water Container
+Weapon
+Weapon - Crafted
+Weapon - Improvised
+Weapon Part
+Wound
+ZedDmg
+Packing
+Putting in container
+Unpacking
+Taking from container
+Moving to container
+Adding: %1 to %2
+Burn
+Dropping
+Grabbing: %1
+Pouring in
+Pouring out
+Repair
+Apply Cataplasm
+Inflate Tire
+Deflate Tire
+Load Rounds
+Unload Rounds
+Small
+Medium
+Big
+Legendary
+Pike
+Trout
+Bass
+Catfish
+Crappie
+Sunfish
+Perch
+Take over player %1
+Add new player
+Add %1 %2
+Interact
+Inventory
+Loot
+Rotate Left
+Rotate Right
+Cruise Control
+CONTROLLER WAS DISCONNECTED
+Use Keyboard and Mouse
+Sleep for how long?
+1 hour
+%1 hours
+More Info
+Remember, you can press F1 to bring the guide back.
+You survived for %1.
+Game mode: %1
+Multiplayer
+You Have One Day
+Winter is Coming
+A Storm is Coming
+The Descending Fog
+A Really CD DA
+Kingsmouth
+Studio
+LastStand
+Tutorial
+month
+hour
+year
+day
+minute
+second
+months
+hours
+years
+days
+minutes
+seconds
+You killed %1 zombies.
+You killed %1 zombie.
+%2 (%1)
+%2 (%1)
+%2 (%1)
+%1 (Tainted)
+%1 (Linked)
+Not tired enough to sleep.
+Not safe to sleep here.
+Can't sleep outside in a bed while it's raining.
+%1 %2's Inventory
+%1 %2's Key Ring
+Pages:
+Show the guide on startup
+Initializing map.
+Requesting map data from server.
+Received %1 / %2 map chunks.
+connection details
+outfits data
+map meta
+map zone
+zombie descriptors
+radio data
+Received %1%% of %2.
+Loading the world.
+Loading tiledefinitions from disk.
+Doing checksum
+Player does not appear to have been created on this server.
+Player from older version of the game can't be loaded on this server.
+Set your Code
+Enter the Digital Code
+Drop items near square center
+Player Info
+Building
+Crafting
+Zoom %1%%
+Play
+FF x 1
+FF x 2
+FF x 3
+Last Stand
+Move furniture
+Fuel: %1
+Charcoal BBQ
+Propane BBQ
+Needs propane tank
+Campfire
+Fireplace
+smouldering
+burning
+unlit
+Remaining: %1%%
+Gas-powered Generator
+Fuel: %1%%
+Condition: %1%%
+Will fill the building with toxic fumes when operated here.
+Gas Pump
+Seconds before Activation
+Seconds before Explosion
+Crafting
+Required items:
+Required skills:
+Base item:
+Already contains items:
+Items to add:
+Available Ingredients
+Possible Items
+Possible Liquids
+Already Being Used
+CRAFT ONE
+CRAFT ALL
+CRAFT ALL (%1)
+ADD INGREDIENT
+From %1
+One of:
+Lose:
+Keep:
+Use:
+Lose one of:
+Keep one of:
+Use one of:
+%1 x %2
+%1 (%2 litre)
+%1 (%2 litres)
+%1 (1 unit)
+%1 (%2 units)
+%1/%2 = Up/Down     %3/%4 = Change Category     C = Craft One     R = Craft All     F = Favorite     ESC = Close
+%1/%2 = Up/Down     %3/%4 = Change Category     C = Add Ingredient     F = Favorite     ESC = Close
+Note: Crafting ingredients are taken from both inventory and your immediate surroundings.
+Any Item
+Craft One
+Craft All
+Favorite
+Close
+Favorite
+General
+Carpentry
+Cooking
+Health
+Survivalist
+Electrical
+Agriculture
+Fishing
+Trapper
+Engineer
+Welding
+Packing
+Name Filter:
+Delete
+Accept
+Enter
+Cancel
+Caps
+Shift
+Space
+<CENTRE> <SIZE:large> Welcome to Project Zomboid! <LINE> <LINE> <SIZE:medium> Soon, you'll die horribly. No one will mourn you, and you will be swiftly forgotten. Everything will have been for nothing! <LINE> <LINE> So let's make sure you go out fighting!
+<CENTRE> <SIZE:medium> First things first: you can zoom with your mouse wheel or the %1/%2 keys. <LINE> <LINE> Let's get a bird's eye view of the lonely place where you're about to die - miserable and alone! <LINE> <LINE> <SIZE:large> Zoom out!
+<CENTRE> <SIZE:medium> You're great at this! <LINE> <LINE> Let's have a look at your character information. <LINE> <LINE> <SIZE:large> Click the flashing Heart over on the left!
+<CENTRE> <SIZE:medium> Here you see your Health status. <LINE> <LINE> Scratches, bites, bleeding, broken limbs: all listed for your convenience! <LINE> <LINE> It's also here that you can bandage and treat wounds.
+<CENTRE> <SIZE:medium> Do you know another good panel? Yes! The Skills Panel! <LINE> <LINE> <SIZE:large> Click on the Skills tab, please!
+<CENTRE> <SIZE:medium> Awesome! It really will be SUCH a shame to lose you! <LINE> <LINE> This panel shows your points in various different survival skills.
+<CENTRE> <SIZE:medium> In-game activities build up Skill Points that level you up in each discipline. <LINE> <LINE> Learning speeds can be increased by reading books and watching certain TV shows! <LINE> <LINE> Ultimately your brain will become cold, dead sludge - but in the meantime why not learn carpentry?
+<CENTRE> <SIZE:medium> Time to take off those training wheels, lady! <LINE> <LINE> <SIZE:large> Close the Character Panel by clicking the cross, and we'll move onto the next exciting aspect of survivor life!
+<CENTRE> <SIZE:medium> It's... looking at stuff! Woo! <LINE> <LINE> Hold down the Right Mouse Button and move the mouse. <LINE> <LINE> <SIZE:large> You'll turn to face ANY angle! (Holding LEFT CTRL and moving the mouse will do this too!)
+<CENTRE> <SIZE:medium> PLOT TWIST! <LINE> <LINE> You can only see in the direction you're facing! <LINE> <LINE> Swift and unexpected death can come from behind: whether from the undead host, or your fellow man.
+<CENTRE> <SIZE:medium> Now, zoom back in again.
+%1 / %2 / %3 / %4
+<CENTRE> <SIZE:medium> Let's get some blood pumping, before it congeals and rots! <LINE> <LINE> Move around with the %1 keys. <LINE> <LINE> <SIZE:large> Why not walk into the adjacent room? It's definitely safe!
+<CENTRE> <SIZE:medium> See! Told you it was safe! <LINE> <LINE> Now, let's strafe! Holding the Right Mouse Button will let you look around while walking. <LINE> This will help you line up attacks and watch your back. <LINE> <LINE> <SIZE:large> Strafe further into the room by holding the Right Mouse Button and moving using %1!
+<CENTRE> <SIZE:medium> Dead person alert! <LINE> <LINE> You're going to have to do some looting if you want to survive an attack! <LINE> <LINE> <SIZE:large> Head back to the marked counter in the kitchen, and we'll learn to steal!
+<CENTRE> <SIZE:medium> Starvation can be delayed by looting food from the homes of the recently deceased! <LINE> <LINE> <SIZE:large> Move your mouse over the Loot Panel, and expand it.
+<CENTRE> <SIZE:large> A dead rat! <SIZE:medium> <LINE> <LINE> <SIZE:large> To pick it up, let's double click!
+<CENTRE> <SIZE:medium> We should probably pick up that Empty Jar too. Dying of thirst is horrid. <LINE> <LINE> <SIZE:large> Double click the Empty Jar!
+<CENTRE> <SIZE:medium> See those Moodles to the right? <LINE> Looks like someone's got a rumbly tummy! Time to eat! <LINE> <LINE> <SIZE:large> Right click on the dead rat in your inventory to see interaction options! <LINE> <LINE> <SIZE:large> Eat the dead rat!
+<CENTRE> <SIZE:medium> That's better! Apart from the nausea... <LINE> <LINE> <SIZE:medium> To learn about what each Moodle means, move your cursor over them!
+<CENTRE> <SIZE:medium> Oh hey, better fill up your jar before the water supply is cut off. <LINE> <LINE> Right clicking items in the world will bring up interaction options! <LINE> <LINE> <SIZE:large> Move next to the sink and right click it to fill the jar.
+<CENTRE> <SIZE:medium> You automatically drink from water that's carried in your main inventory. <LINE> <LINE> Let's see what's in the other cupboards! <LINE> <LINE> <SIZE:large> Open that awesome Loot Panel again!
+<CENTRE> <SIZE:medium> You can look in nearby containers by walking close to them with the Loot Panel open. <LINE> <LINE> Every container within reach can be opened with a Left Click on the flashing container icons. <LINE> <LINE> Conveniently enough, there's a weapon hidden for you nearby! <LINE> <LINE> <SIZE:large> Loot the surrounding containers to find a weapon!
+<CENTRE> <SIZE:medium> Well, it's near enough a weapon! <LINE> <LINE> <SIZE:large> Right click the Frying Pan and select "Equip Primary" so you can use it on all the dead folk you meet!
+<CENTRE> <SIZE:medium> All of it please. We don't have time for this.
+<CENTRE> <SIZE:medium> No. The whole thing. <LINE> <LINE> Don't try to be smart. There's plenty more like you.
+<CENTRE> <SIZE:medium> Oh my! Is it getting hot in here? <LINE> <LINE> Let's pop open a window and get some fresh air while your lungs are still inflated! <LINE> <LINE> <SIZE:large> Walk to the flashing window behind you!
+<CENTRE> <SIZE:medium> A zombie in a hat! <LINE> <LINE> Let's get out there! Pressing %1 will interact with objects in front of you. Most notably: doors and windows! <LINE> <LINE> <SIZE:large> Press %1 to open the window!
+<CENTRE> <SIZE:medium> Let's go! Climb out the window and beat that corpse back to death! <LINE> <LINE> <SIZE:large> Hold %1 to climb through the window!
+<CENTRE> <SIZE:medium> That was INCORRECT. <LINE> <LINE> Do NOT break with the cycle. To open or close a window you tap "%1 = "", To climb through you HOLD "%1 = "", <LINE> <LINE> <SIZE:large> Tap "%1" to reopen the window, before we consider termination.
+<CENTRE> <SIZE:medium> She hasn't seen us! <LINE> <LINE> Holding the Right Mouse Button will ready your weapon for an attack. An Isometric Cursor is shown to help you gauge your angle of approach! <LINE> <LINE> <SIZE:large> Hold the Right Mouse Button!
+<CENTRE> <SIZE:medium> Hold the Right Mouse Button and move using %1 to strafe up close to the fetid hat woman! <LINE> <LINE> Click the Left Mouse Button to attack when ready! <LINE> <LINE> <SIZE:large> Remember: hold the Right Mouse Button to ready the Frying Pan, then left click to swing!
+<CENTRE> <SIZE:medium> Take that Mom! <LINE> <LINE> You could also have pressed %1 to shove her, but right now we need to go for the head! <LINE> <LINE> The Isometric Cursor is VITAL to this.
+<CENTRE> <SIZE:medium> The Isometric Cursor shows your mouse's position in relation to the floor. <LINE> <LINE> <SIZE:large> Line yourself up using the Right Mouse Button, and use the circle at the bottom of the Isometric Cursor to target the head! Bash with Left Mouse Button when you're in place!
+<CENTRE> <SIZE:medium> The Frying Pan broke! Your mother's skull was really thick! <LINE> <LINE> <SIZE:large> Let's borrow the Hunting Knife we planted in her back earlier! <LINE> <LINE> <SIZE:large> Loot and equip the Hunting Knife from mother's body! Right click the Hunting Knife in the Loot Panel to show Equip options!
+<CENTRE> <SIZE:medium> You hear that? There's more! <LINE> <LINE> Move up to the gate in the tall fence! <LINE> <LINE> <SIZE:large> Press %1 to open the gate, or click on it with Left Mouse Button when you're close!
+<CENTRE> <SIZE:medium> Vegetative shambler in the vegetable garden! But he's got enough brain function to see you! <LINE> <LINE> If you sneak you'll make less noise, and you'll be less visible. <LINE> <LINE> <SIZE:large> Press %1 to toggle crouch, and then move to sneak!
+<CENTRE> <SIZE:medium> Wow! It's like you're invisible! I mean, we've maxxed out your skills here - but that IS impressive. <LINE> <LINE> If you sneak close to a wall, fence or vehicle you'll crouch lower and reduce your visibility even MORE. <LINE> <LINE> <SIZE:large> Sneak round the corner to the low gate in the fence!
+<CENTRE> <SIZE:medium> Do as we request. This is wasting time and money. <LINE> <LINE> Press %1 to crouch. Stay near the fence to automatically crouch lower. <LINE> <LINE> <SIZE:large> Sneak to the gate in the fence. Now.
+<CENTRE> <SIZE:medium> So silent, and so deadly! Like a doomed ninja! <LINE> <LINE> <SIZE:large> Stay crouched and open the gate with %1, or click it with the Left Mouse Button when close!
+<CENTRE> <SIZE:medium> This is some Special Forces stuff right here! <LINE> <LINE> Strafe close behind him with the knife! Your arm will raise to show you're in place for a stealth attack! <LINE> <LINE> <SIZE:large> Strafe by holding Right Mouse Button, attack with a left click when directly behind! Get close!
+<CENTRE> <SIZE:medium> Good effort, but you need to get closer! When you're in range your left arm will raise! <LINE> <LINE> <SIZE:large> Strafe close by holding Right Mouse Button, and attack with a left click when directly behind!
+<CENTRE> <SIZE:medium> You did it! No more Daddy issues! <LINE> <LINE> Now take his bag, and put it on! <LINE> <LINE> <SIZE:large> Make sure you're standing over the corpse, and right click the Large Backpack in the Loot Panel to show interaction options.
+<CENTRE> <SIZE:medium> You've wanted this Large Backpack for years, and now it's yours! <LINE> <LINE> Let's see what's inside! <LINE> <LINE> <SIZE:large> Find the flashing Large Backpack icon to the side of the Inventory Panel. Click on it!
+<CENTRE> <SIZE:medium> A loaded shotgun and some bandages! <LINE> We always do our best for you. Equip it in both hands! <LINE> <LINE> <SIZE:large> Right click the shotgun to show interaction options.
+<CENTRE> <SIZE:medium> The window in Dad's shed just broke, right on time! <LINE> Vault the fence, and let's check it out! Running at the fence will make you jump over it automatically. <LINE> <LINE> <SIZE:large> Run using %1 and %2 towards the fence!
+<CENTRE> <SIZE:medium> Dad was a prepper, but he didn't prepare for you did he? <LINE> <LINE> Let's take his gear! Ignore the glass shards! <LINE> <LINE> <SIZE:large> Climb through the broken window by standing next to it and holding %1.
+<CENTRE> <SIZE:medium> INSOLENCE! That was NOT the fence we told you to vault! <LINE> <LINE> We will carry on regardless. There is a broken window in the shed beyond the vegetable garden. <LINE> <LINE> <SIZE:large> Climb through by holding %1.
+<CENTRE> <SIZE:medium> Oh no! Your hands are bleeding! The broken glass in the window shredded them. Who saw that coming? <LINE> <LINE> <SIZE:large> Open the Health Panel by pressing %1, or clicking the Heart Icon.
+<CENTRE> <SIZE:medium> The bandages from the backpack will help! <LINE> <LINE> <SIZE:large> Right click the red text that's reporting the hurty left hand, and apply a bandage.
+<CENTRE> <SIZE:medium> Let's check outside, in case there's more mouldering flesh automatons! <LINE> <LINE> <SIZE:large> Move to the curtained window!
+<CENTRE> <SIZE:medium> Curtains stop you seeing out, but they also stop the horde seeing in! <LINE> <LINE> Open the curtain, it's probably safe. <LINE> <LINE> <SIZE:large> Right Mouse Button to interact, or hold Left Shift and left click the curtain!
+<CENTRE> <SIZE:medium> Two of them! <LINE> Three if you count your sister on the floor there! <LINE> <LINE> Better get some improved protection from their nails and teeth!
+<CENTRE> <SIZE:medium> Thicker clothing and headwear helps protect from bites and scratches. <LINE> <LINE> Put on what you think is best for a final encounter! <LINE> <LINE> <SIZE:large> Once you're ready, head through the door!
+<CENTRE> <SIZE:medium> Remember that you can sneak to make less noise. <LINE> <LINE> <SIZE:large> Press %1 to crouch, and move up to the wired fence.
+<CENTRE> <SIZE:medium> If you have high enough skills, and aren't exhausted, then tall fences can be climbed! <LINE> <LINE> You have those skills! <LINE> <LINE> <SIZE:large> Press %1 to climb over the wire fence!
+<CENTRE> <SIZE:medium> So athletic! Time to make some noise! <LINE> <LINE> Ready the shotgun! <LINE> <LINE> <SIZE:large> Aim at the rotting dead men by holding the Right Mouse Button!
+<CENTRE> <SIZE:medium> Here they come! <LINE> <LINE> A red circle will show when you're aiming at a target! <RGB:1,1,1> <LINE> <LINE> <SIZE:large> Press the Left Mouse Button to fire while you're aiming with the Right Mouse Button!
+<CENTRE> <SIZE:medium> They're all dead! So sad! <LINE> <LINE> Never mind, soon you'll all be back together! <LINE> <LINE> Every zombie in the forest heard the shotgun, and they're coming for you! <LINE> <LINE> <SIZE:large> Press %1 to climb back over the wire fence and escape!
+<CENTRE> <SIZE:medium> They're getting closer! <LINE> <LINE> You know how to run, but here's how to SPRINT! Sprint to the marker by the outhouse! Now! <LINE> <LINE> <SIZE:large> Press %1 to move and %2 to toggle sprint!
+<CENTRE> <SIZE:medium> They're getting closer! <LINE> <LINE> You know how to run, but here's how to SPRINT! Sprint to the marker by the outhouse! Now! <LINE> <LINE> <SIZE:large> Press %1 to move and double-tap %2 to toggle sprint!
+<CENTRE> <SIZE:medium> Last advice! If you ever get a zombie bite, or fear one is imminent, then press "%1" and you'll swallow the antidote! <LINE> <LINE> <SIZE:large> Press %1 to take the antidote!
+<CENTRE> <SIZE:medium> Only kidding! <LINE> <LINE> All hope is gone. There is no antidote. <LINE> <LINE> <SIZE:large> Have fun!
+<CENTRE> <SIZE:medium> You died! <LINE> <LINE> For further help in the main game press %1 to open the Survival Guide. <LINE> <LINE> <SIZE:large> Return to the Main Menu, and then survive the Knox Event for real!
+<SIZE:medium> First things first: you can zoom!. <LINE> <JOYPAD:Back,28,28> Will bring a menu with various things. <LINE> <LINE> Let's get a bird's eye view of the lonely place where you're about to die - miserable and alone! <LINE> <SIZE:large> Hold <JOYPAD:Back,28,28> then select <IMAGE:media/ui/ZoomOut.png,28,28> with <JOYPAD:Aiming,28,28> , finally release <JOYPAD:Back,28,28>.
+<SIZE:medium> First things first: <JOYPAD:Back,28,28> will lead you to many exciting departments! <LINE> <LINE> Let's have a look at your survivor's character information! <LINE> <SIZE:large> Hold <JOYPAD:Back,28,28> then select <IMAGE:media/ui/Heart2_On.png,32,32> with <JOYPAD:Aiming,28,28>. Release <JOYPAD:Back,28,28> and you're there! <LINE>
+<SIZE:medium> Do you know another good panel? Yes! The Skills Panel! <LINE> <LINE> <SIZE:large> Press <JOYPAD:CycleTabsLeft,28,28> to cycle through panels, and check on your skills!
+<SIZE:medium> Time to take off those training wheels, lady! <LINE> <LINE> <SIZE:medium> Close the Character Panel by pressing <JOYPAD:ClosePanel,28,28> and we'll move onto the next exciting aspect of survivor life!
+<SIZE:medium> It's... looking at stuff! Woo! <LINE> <LINE> By moving <JOYPAD:Aiming,28,28> you'll turn to face ANY angle! <LINE> <LINE> Try it now!
+<SIZE:medium> Now, zoom back in again. <LINE> <LINE> <SIZE:large> Open back the menu with <JOYPAD:Back,28,28>, but this time select <IMAGE:media/ui/ZoomIn.png,32,32> <LINE>
+<SIZE:medium> Let's get some blood pumping, before it congeals and rots! <LINE> <LINE> Walk and move with <JOYPAD:Movement,28,28>. <LINE> <LINE> <SIZE:large> Why not go into the adjacent room? It's definitely safe!
+<SIZE:medium> See! Told you it was safe! Now, let's strafe! <LINE> <LINE> Holding <JOYPAD:Aiming,28,28> will let you look around while walking. This will help you line up attacks and watch your back. <LINE> <LINE> <SIZE:large> Strafe towards the piano by holding <JOYPAD:Aiming,28,28> and moving using <JOYPAD:Movement,28,28>.
+<SIZE:medium> Pressing <JOYPAD:Inventory,28,28> will open your Inventory and the Looting Panel! <LINE> <LINE> <SIZE:large> Do it now! Press <JOYPAD:Inventory,28,28> !
+<SIZE:medium> See those blinking containers on the far right of the Looting Panel? They are all the containers you can loot nearby. <LINE> <LINE> Press <JOYPAD:CycleLoot,28,28> to cycle through the containers!
+<SIZE:large> A dead rat! <SIZE:medium> <LINE> <LINE> <SIZE:large> To pick it up, press <JOYPAD:TransferItem,28,28>.
+<SIZE:medium> We should probably pick up that Empty Jar too. Dying of thirst is horrid. <LINE> <LINE> <SIZE:large> Press <JOYPAD:TransferItem,28,28> to loot it!
+<SIZE:medium> See those Moodles to the right? <LINE> Looks like someone's got a rumbly tummy! Time to eat! <LINE> <LINE> <SIZE:large> First, press <JOYPAD:DPadLeft,28,28> to select your inventory!
+<SIZE:medium> Perfect, press <JOYPAD:Interact,28,28> on the dead rat in your inventory to see interaction options! <LINE> <LINE> <SIZE:large> Select Eat, then All and press <JOYPAD:Interact,28,28> to eat the dead rat!
+<CENTRE> <SIZE:medium> That's better! Apart from the nausea...
+<SIZE:medium> Oh hey, better fill up your jar before the water supply is cut off. <LINE> <LINE> Pressing <JOYPAD:InteractOptions,28,28> near a world item will bring up interaction options! <LINE> <LINE> <SIZE:large> Move next to the sink and press <JOYPAD:InteractOptions,28,28> then select Fill Empty Jar and confirm with <JOYPAD:Interact,28,28>.
+<CENTRE> <SIZE:medium> You automatically drink from water that's carried in your main inventory. <LINE> <LINE> Let's see what's in the other cupboards! <LINE> <LINE> <SIZE:large> Let's get to that flashy container!
+<SIZE:medium> Now press <JOYPAD:Inventory,28,28> to open your Loot Panel.
+<SIZE:medium> You can look in nearby containers by walking close to them <LINE> Every container within reach can be opened with <JOYPAD:CycleLoot,28,28> <LINE> <LINE> Conveniently enough, there's a weapon hidden for you nearby! <LINE> <LINE> <SIZE:large> Loot the surrounding containers to find a weapon!
+<SIZE:medium> Well, it's near enough a weapon! <LINE> <LINE> <SIZE:large> Press <JOYPAD:Interact,28,28> on the Frying Pan and select 'Equip Primary' so you can use it on all the dead folk you meet!
+<SIZE:medium> A zombie in a hat! <LINE> <LINE> Let's get out there! Pressing <JOYPAD:Interact,28,28> will interact with objects in front of you. Most notably: doors and windows! <LINE> <LINE> <SIZE:large> Press <JOYPAD:Interact,28,28> to open the window!
+<SIZE:medium> Let's go! Climb out the window and beat that corpse back to death! <LINE> <LINE> <SIZE:large> Press <JOYPAD:ClimbThrough,28,28> to climb through the window!
+<SIZE:medium> That was INCORRECT. <LINE> <LINE> Do NOT break with the cycle. To open or close a window you press <JOYPAD:Interact,28,28> . To climb through you press <JOYPAD:ClimbThrough,28,28>, or press and hold <JOYPAD:Interact>. <LINE> <LINE> <SIZE:large> Press <JOYPAD:Interact,28,28> to reopen the window, before we consider termination.
+<SIZE:medium> She hasn't seen us! <LINE> <LINE> Pushing <JOYPAD:Aiming,28,28> in any direction will ready your weapon for an attack. <LINE> <LINE> <SIZE:large> Push <JOYPAD:Aiming,28,28> !
+<SIZE:medium> Push <JOYPAD:Aiming,28,28> toward the zombie, and move using <JOYPAD:Movement,28,28> to strafe up close! <LINE> <LINE> Press <JOYPAD:Attack,28,28> to attack when ready!
+<SIZE:medium> Take that Mom! <LINE> <LINE> You could also have pressed <JOYPAD:Melee,28,28> to shove her over, but right now we need to go for the head! <LINE> <LINE> Line yourself up using <JOYPAD:Movement,28,28> and <JOYPAD:Aiming,28,28> and bash her using <JOYPAD:Attack,28,28>.
+<SIZE:medium> The Frying Pan broke! Your mother's skull was really thick! <LINE> <LINE> <SIZE:medium> Let's borrow the Hunting Knife we planted in her back earlier! Equip it as a Primary Weapon! <LINE> <LINE> <SIZE:large> Open the Loot Panel using <JOYPAD:Inventory,28,28> , then select Hunting Knife and press <JOYPAD:Interact,28,28> to show Equip options!
+<SIZE:medium> You hear that? There's more! <LINE> <LINE> Move up to the gate in the tall fence! <LINE> <LINE> <SIZE:large> Press <JOYPAD:Interact,28,28> to open the gate when you're close!
+<SIZE:medium> Vegetative shambler in the vegetable garden! But he's got enough brain function to see you! <LINE> <LINE> If you sneak you'll make less noise, and you'll be less visible. <LINE> <LINE> <SIZE:large> Push down on <JOYPAD:Movement,28,28> to toggle crouch, and then move to sneak!
+<SIZE:medium> Do as we request. This is wasting time and money. <LINE> <LINE> Push down on <JOYPAD:Movement,28,28> to crouch. Stay near the fence to automatically crouch lower. <LINE> <LINE> <SIZE:large> Sneak to the gate in the fence. Now.
+<SIZE:medium> So silent, and so deadly! Like a doomed ninja! <LINE> <LINE> <SIZE:large> Stay crouched and open the gate with <JOYPAD:Interact,28,28> when close!
+<SIZE:medium> This is some Special Forces stuff right here! <LINE> <LINE> Strafe close behind him with the knife! Your arm will raise to show you're in place for a stealth attack! <LINE> <SIZE:large> Strafe with <JOYPAD:Aiming,28,28> and <JOYPAD:Movement,28,28> , attack with <JOYPAD:Attack,28,28> when directly behind! Get nice and close!
+<SIZE:medium> Good effort, but you need to get closer! When you're in range your left arm will raise! <LINE> <LINE> <SIZE:large> Strafe close with <JOYPAD:Aiming,28,28> and <JOYPAD:Movement,28,28> , attack with <JOYPAD:Melee,28,28> when directly behind!
+<SIZE:medium> You did it! No more Daddy issues! Now take his bag, and put it on! <LINE> <LINE> <SIZE:large> Stand over the corpse, press <JOYPAD:Inventory,28,28> to loot and press <JOYPAD:Interact,28,28> on the Large Backpack. Then equip!
+<SIZE:medium> You've wanted this Large Backpack for years, and now it's yours! <LINE> <LINE> Let's see what's inside! <LINE> <LINE> <SIZE:large> Press <JOYPAD:CycleInventory,28,28> to cycle through your equipped bags!
+<SIZE:medium> A loaded shotgun and some bandages! <LINE> We always do our best for you. Equip it in both hands! <LINE> <LINE> <SIZE:large> Press <JOYPAD:DPadLeft,28,28> to select your inventory and press <JOYPAD:Interact,28,28> on the shotgun to show interaction options.
+<SIZE:medium> The window in Dad's shed just broke, right on time! <LINE> Vault the fence, and let's check it out! Running at the fence will make you jump over it automatically. <LINE> <LINE> <SIZE:large> Run using <JOYPAD:Run,28,28> and <JOYPAD:Movement,28,28> towards the fence!
+<SIZE:medium> Dad was a prepper, but he didn't prepare for you did he? <LINE> <LINE> Let's raid his shed! Ignore the glass shards! <LINE> <LINE> <SIZE:large> Climb through the broken window by standing next to it and pressing <JOYPAD:ClimbThrough,28,28>.
+<SIZE:medium> INSOLENCE! That was NOT the fence we told you to vault! <LINE> <LINE> We will carry on regardless. There is a broken window in the shed beyond the vegetable garden. <LINE> <LINE> <SIZE:large> Climb through by pressing <JOYPAD:Interact,28,28>.
+<SIZE:medium> Oh no! Your hands are bleeding! The broken glass in the window shredded them. Who saw that coming? <LINE> <LINE> <SIZE:large> Open the Health Panel by holding <JOYPAD:Back,28,28> and select the heart icon with <JOYPAD:Aiming,28,28>.
+<SIZE:medium> The bandages from the backpack will help! <LINE> <LINE> <SIZE:large> Press <JOYPAD:Interact,28,28> and apply a bandage.
+<SIZE:medium> Curtains stop you seeing out, but they also stop the horde seeing in! <LINE> <LINE> Open the curtain, it's probably safe. <LINE> <LINE> <SIZE:large> Press <JOYPAD:InteractOptions,28,28> to interact and open the curtain.
+<SIZE:medium> Remember that you can sneak to make less noise. <LINE> <LINE> <SIZE:large> Press <JOYPAD:Movement,28,28> to crouch, and move up to the wired fence.
+<SIZE:medium> If you have high enough skills, and aren't exhausted, then tall fences can be climbed! <LINE> <LINE> <SIZE:large> You have those skills! <LINE> <LINE> <SIZE:large> Press <JOYPAD:ClimbThrough>, or press and hold <JOYPAD:Interact,28,28> to climb over the wire fence!
+<SIZE:medium> So athletic! Time to make some noise! <LINE> <LINE> Ready the shotgun! <LINE> <LINE> <SIZE:large> Aim at the rotting dead men by holding <JOYPAD:Aiming,28,28>.
+<SIZE:medium> Here they come! <LINE> <LINE> A red circle will show when you're aiming at a target! <RGB:1,1,1> <LINE> <LINE> <SIZE:large> Press <JOYPAD:Attack,28,28> to fire while you're aiming by holding <JOYPAD:Aiming,28,28>.
+<SIZE:medium> They're all dead! So sad! Never mind, soon you'll all be back together! <LINE> <LINE> Every zombie in the forest heard the shotgun, and they're coming for you! <LINE> <LINE> <SIZE:large> Press <JOYPAD:ClimbThrough>, or press and hold <JOYPAD:Interact,28,28> to climb back over the wire fence and escape!
+<SIZE:medium> They're getting closer! <LINE> <LINE> You know how to run, but here's how to SPRINT! Sprint to the marker by the outhouse! Now! <LINE> <LINE> <SIZE:large> Press <JOYPAD:Run,28,28> while moving to run, then press <JOYPAD:Sprint,28,28> to toggle sprint!
+<SIZE:medium> Last thing! Never shout. Remember your conditioning? The code word is... Spiffo.
+<SIZE:medium> Excellent. Die well!
+<CENTRE> <SIZE:medium> You died! <LINE> <LINE> <SIZE:large> Return to the Main Menu, and then survive the Knox Event for real!
+I already know that...
+Mmh, this book is obsolete.
+I don't understand...
+It's too complicated for me.
+I don't get it...
+I can't find a way to the fuel tank inlet of this car
+Hey!
+Over here!
+Hey you!
+HEY!
+OVER HERE!
+HEY YOU!
+pssst!
+psst
+hey
+Hey! I'm over here!
+Seat occupied.
+Seat occupied.
+The lock is broken.
+The seat is missing.
+The door is barricaded.
+The door is blocked.
+Too dark to read.
+Name cannot be longer than %1 characters.
+- Game Paused -
+Unknown Berry
+Poisonous Berry
+Berry
+Unknown Mushroom
+Poisonous Mushroom
+Mushroom
+QUIT TO DESKTOP
+QUIT TO MENU
+CONTINUE WITH NEW CHARACTER
+CONTINUING DISABLED IN THIS GAME CHALLENGE
+Primary
+Secondary
+Inventory
+Health
+Crafting
+Move Furniture
+Debug Menu
+Animation/Action Recording
+Pick up
+Place
+Rotate
+Disassemble
+Quit
+cycle through objects on tile
+cycle through objects in inventory
+cycle possible faces
+Hold button and move cursor to rotate object.
+Press "%1" to change mode.
+Pick up object
+Install furniture
+Apply rotation
+Cycle Mode
+Cycle objects
+Cycle items
+Cycle rotation
+Not movable
+Name
+Has items in container.
+- Can rotate.
+- Can not rotate.
+Skill
+Tool needed
+None
+Chance to break
+Has compost inside.
+Too heavy for inventory.
+Too hot to pick up.
+Has item on surface.
+Basement wall can't be removed.
+Door is barricaded.
+Door must be removed first.
+Floor is at the top of a staircase.
+Is being sat on.
+Window is open.
+Window is barricaded.
+Window must be removed first.
+Need to be standing inside.
+Must be placed in room with a roof.
+Has materials inside.
+Has water inside.
+Needs to be turned off.
+Need to remove propane tank.
+Device Options
+HOTKEY
+Close
+Release focus
+Select inner
+Select outer
+General
+Power
+Signal
+Volume
+Microphone
+Channel
+Has power.
+No power.
+Tune in
+Add preset
+Edit preset
+Remove preset
+Select channel
+Deselect channel list
+Select channel list
+Device
+Frequency
+Freq. Range
+Two way
+Range
+Yes
+No
+meters
+distance
+Unknown channel
+Mute microphone
+Unmute microphone
+Drag a Battery in here, or right-click to remove it.
+Save
+Increase frequency
+Decrease frequency
+Toggle step size, (current: %1 MHz)
+Save changes
+Drag Headphones or Earbuds in here, or right click to remove them.
+Volume up
+Volume down
+Remove headphones
+Add headphones
+Unmute speaker
+Mute speaker
+Blacksmithing
+Welding
+Smelting
+Required Crafting Equipment: %1
+Use a Bellows to increase heat.
+Set Alarm Time
+Alarm Clock
+Alarm is set for:
+Current Time:
+Are you sure you want to sleep?
+Transfer All
+Transfer Same Type to Displayed Container Only
+Transfer Same Type to Multiple Containers
+Transfer items of matching types to the displayed container.
+Transfer items of matching types to nearby containers.
+<CENTRE> <SIZE:large> Welcome to Project Zomboid! <LINE> <LINE> <SIZE:medium>Shortly you'll find yourself dying horribly. No-one will mourn you, and you will be swiftly forgotten. Everything will have been for nothing. <LINE> <LINE> So let's make sure you go out fighting!
+Server Toolbox
+Your external IP: %1
+Unknown (no router?)
+%1 is connecting
+To invite your friends:
+1. Press ESC and click on the Invite Friends button.
+2. Double click their name to whitelist and send invite.
+It's best if your friend has PZ closed, so Steam can launch the game itself.
+Invites show up as a dialog box asking to launch PZ with special parameters, or a chat box.
+Server Steam ID: %1
+External server address: %1
+Accept
+Reject
+-- Server Status Messages --
+Experience:
+Global Experience:
+Available skill points:
+Traits:
+Warning Points:
+User Logs
+Chat Muted:
+Prefix Tag:
+Access Level:
+Profession:
+Display Name:
+Username:
+PLAYER STATS
+Perk
+Level
+XP
+Boost
+Multiplier
+Add Trait
+Will add trait, but not skill levels or XP multiplier. Skill levels can be added below.
+Change
+Add Global XP
+Add a Point
+See
+Add
+Add XP
+%1 is the same
+ADMIN PANEL
+Enable Admin power
+Disable Admin power
+Allow you to use any commands, change players stats... Remove the power when you're done as playing in admin mode is really non advised (zombies could not react to you, etc.)
+Check your Stats
+Disable Build Cheat Mode
+Enable Build Cheat Mode
+Instant build anything in carpentry menu, don't need any material
+See Server Options
+YOU CURRENTLY HAVE ADMIN POWER.<br>CLICK HERE TO BECOME A SURVIVOR AGAIN.
+Show Statistics
+Displays information on both clients and server.
+Statistics
+Required capability: %1
+Fast move: <br> Move - arrow keys <br> Floor Up/Down - PageUp/PageDown keys
+Refresh
+Total Results:
+Filters
+Add XP
+Use XP multipliers
+Amount
+CHANGE ACCESS LEVEL
+Change Profession
+Add Trait
+Type
+Issued By
+Reason
+Add Log
+Add log on %1
+Are you sure you want to remove this log?
+Add Warning Points
+SERVER OPTIONS
+Apply Changes
+Click on this to directly reload the options for all clients, otherwise you need to reboot the server or do a /reloadoptions
+CHANGE SERVER OPTION
+Reset to default
+Title:
+Owner:
+Hit points:
+Release Safehouse
+Connected Players
+Allowed Players
+Add Player
+This player is already part of another safehouse %1
+Must survive for %1 days before claiming.
+Do you really want to remove %1 from this safehouse?
+Do you really want to remove %1 from this faction?
+Do you really want to release this safehouse?
+Change Safehouse title
+Change Owner
+Quit Safehouse
+Are you really sure you want to leave this safehouse?
+Are you really sure you want to leave this faction?
+Non PVP Zone
+Add Safezone
+Add Zone
+NON PVP ZONE
+SAFE ZONE
+Full Highlight
+Do you really want to remove "%1" non PVP zone?
+Zone Name:
+Enter zone title
+Starting Zone Coordinate:
+Current Player Coordinate:
+Current Zone Size:
+A zone with this title already exists.
+See Zone on Ground
+Redefine Starting Point
+Teleport to Zone
+YOU'RE IN A NON PVP ZONE
+Save server options?
+Spawn location. Cannot be claimed.
+Occupied building. Cannot be claimed until empty.
+Non-residential building. Cannot be claimed.
+Safehouse intersects with another.
+Safehouse is claimed for war.
+Must be inside a building to claim it.
+Disband Faction
+Do you really want to disband this faction?
+Leave Faction
+Survivor already member of another faction.
+Create Faction
+Faction already exists.
+Tag already exists.
+Faction name must be 3-14 characters in length.
+Tag must be 1-4 characters in length.
+You must survive at least %1 days to create a Faction
+You must have at least %1 players in your faction to create a Tag
+Owner must be a faction member
+Factions are disabled
+Faction Name:
+Faction Tag:
+Change Faction Tag
+Change Faction Title
+Character limit: %1
+Show Faction Tag (always shown to Faction members)
+Enable melee PVP in Factions
+Allows melee combat and damage between Faction members
+Known recipes:  %1
+Factions List
+%1 is inviting you to %2 faction, accept?
+%1 is inviting you to their safehouse, accept?
+An invitation has been sent to %1
+View
+%1 Player(s) - Owner: %2
+Wars List
+Accept
+Refuse
+End
+Cancel
+Attacker: %1<br>Defender: %2<br>State: %3<br>%4
+Attacker
+Defender
+You
+refuses in %1
+starts in %1
+ends in %1
+Close
+Users List
+Roles List
+Role
+Delete role
+Add role
+Add
+Edit
+Delete
+Close
+Save
+Up
+Down
+Set default for Banned
+Set default for New User
+Set default for User
+Set default for Priority User
+Set default for Priority Observer
+Set default for Priority GM
+Set default for Overseer
+Set default for Moderator
+Online
+Offline
+Teleport
+Teleport to him
+Kick
+You can't kick yourself
+This user can't be kicked
+This user can't be banned
+Add Warning Points
+See User Log
+See Suspicion Activity
+Ban
+Unban
+This user is already banned
+You can't ban yourself
+Ban by IP
+User is not online
+UnBan by IP
+Ban by Steam ID
+User is not online
+UnBan by Steam ID
+Banned IPs
+Close
+Refresh
+Unban
+Do you really want to unban this IP?
+Banned SteamIDs
+Do you really want to unban this SteamID?
+Delete
+Add user
+Reset TOTP Secret
+Reset Password
+Set Password
+Set role: %1
+Role: %1
+Auth type: %1
+(Not in whitelist)
+Warning points: %1
+Suspicion points: %1
+Kicks: %1
+Filter:
+Filter users list by username, banned SteamID or banned IP
+Show online only
+Name
+Role
+Warnings
+Last connection
+Role:
+Description:
+Color:
+Capabilities:
+Safehouses List
+Teleport
+Add Ticket
+See Tickets
+Answer Ticket
+Do you really want to remove this ticket?
+Remove
+**Failed to produce any usable materials**
+Mini Scoreboard
+Self Updating list of players. Right click on a player in the list to bring a quick context menu
+Packet Counts
+Displays number of packets sent and received.
+Sandbox Options
+Item Editor
+Color
+Damage Minimum
+Damage Maximum
+Angle
+Range Minimum
+Range Maximum
+Item Type
+File Path
+File Name
+Aiming Time
+Recoil Delay
+Reload Time
+Clip Size
+Age (days)
+Poison Power
+Days Fresh
+Days Rotten
+Used Delta
+0 means empty, 1 means full
+Trading UI
+%1 wants to trade. Accept?
+Waiting for %1's answer.
+%1 refused to trade with you.
+Your offer
+%1's offer
+%1 closed their trading window.
+%1 added %2 to their offer.
+%1 removed %2 from their offer.
+Items: %1 / %2
+%1 can't be added. It needs to be in your main inventory.
+Can't add more than %1 items to an offer.
+Seal offer
+Tick this box to seal your offer, meaning it can no longer be modified.
+%1 sealed their offer
+%1 unsealed their offer
+Trade Log
+%1's trade log
+You have sealed your offer.
+Accept Deal
+Both offers must be sealed before the trade can be accepted.
+Need to trade at least one item.
+Too far away from %1!
+%1 need to be unequipped before trading it.
+Can't add favorited item.
+Can't use inventory context menu while trading.
+Add
+Remove
+%1 declares war on you! <br> Are you up to the challenge?
+You claim a war!<br>Wating for answer...<br>%1<br>have to answer until<br>%2
+You accepted war against<br>%1.<br>The war will start at<br>%2
+%1<br>accepted war!<br>The war will start at<br>%2
+%1<br>refused war.
+War against<br>%1<br>is started!
+War against<br>%1<br>is ended!
+Toggle %1 key to Jog
+Auto Detect Prone or Standing attack
+If false, you'll always have to press %1 while attacking to manually target prone zombies. Stomp is still available with %2.
+Toggle %1 key to Sprint
+Show/hide radial menus with each keypress
+Temperature
+Timer
+Oven Settings
+Celsius
+Fahrenheit
+Microwave Settings
+View Map
+Toggle Minimap
+BRIGHTNESS
+Map Symbols
+Add Note
+Edit Note
+Edit Symbol
+Edit Marking
+Move Marking
+Right-click to cancel.<br>Hold Shift to duplicate markings.
+Rotate Marking
+Right-click to cancel.<br>Type Z to set rotation to zero.
+Remove Marking
+Add Symbol
+Choose Symbol
+Edit Markings
+Sharing
+Select a symbol to change it's sharing properties.
+Private
+Everyone
+Other
+Faction
+Safehouse
+PlAYERS (%1)
+ALL
+NONE
+BACK
+Players
+Author: %1
+Hide Author's Symbols
+Show All
+Place Symbol
+Do you want to remove this note? (%1)
+Do you want to remove this symbol?
+Zoom In
+Zoom Out
+Locations
+Loot
+Symbols
+Map key
+Community
+Hospitality
+Industrial
+Medical
+Parks
+Residential
+Restaurants & Entertainment
+Retail & Commercial
+All
+Locations
+Loot
+Symbols
+Highlight Street
+Large Street Label
+Place Names
+Players
+Player Names
+Remote Players
+Street Names
+Symbols
+Terrain Image
+Use Layer Color
+Is A Translation
+Match Perspective
+Can't be empty.
+Edit
+Navigate
+<CENTRE> <SIZE:medium> MAP READING <LINE> <LINE> <LEFT> <SIZE:small> This is the map reading panel. <LINE> <LINE> You can zoom in using the mouse wheel, and move it around by clicking and dragging. <LINE> <LINE> If you have a pen or pencil in your inventory, you can add notes and symbols. Select "Add Note" or "Add Symbol" and click on the map to leave your marking. Available colors depend on what pens you carry. <LINE> <LINE> Markings can be removed, if you carry an eraser, by selecting "Remove Marking = "", Just move the cursor to what you want deleted, and click on it.
+Focus Mini Map
+Show/Hide Mini-Map
+Show/Hide World Map
+Remove all annotations and forget map knowledge?
+Fishing Abundance:
+No Fishing Rod Found
+No Lure Found
+Choose Catch Bag
+Foraging
+Foraging Abundance:
+Put Items in %1 (%2)
+Put Items in Main Inventory
+Primary Hand
+Secondary Hand
+Back
+Materials
+Mushrooms
+Berries
+Animals
+Fish Bait
+Medicinal Plants
+Manage %1's Inventory
+See %1's Inventory
+Add Item (Module.ItemType)
+Requires a source of water.
+Dirty
+Bloody
+Wet
+Soaked
+Worn
+%2 (%1)
+Level Up
+Level Down
+Front Right
+Driver
+Rear Right
+Rear Left
+Middle Right
+Middle Left
+Front Right Seat
+Driver Seat
+Rear Right Seat
+Rear Left Seat
+Middle Right Seat
+Middle Left Seat
+Trunk
+Truck Bed
+Switch Seat
+Enter Vehicle
+Exit Vehicle
+Brake
+Lightbar
+Trunk
+Gas Tank
+Tires
+Doors
+Lights
+Dashboard
+Under Hood
+Seats
+Bodywork
+Brakes
+Suspension
+Other
+Trunk
+Trailer
+Front Left Tire
+Front Right Tire
+Rear Left Tire
+Rear Right Tire
+Front Left Suspension
+Front Right Suspension
+Rear Left Suspension
+Rear Right Suspension
+Driver's Seat
+Front Right Seat
+Middle Left Seat
+Middle Right Seat
+Rear Left Seat
+Rear Right Seat
+Gas Tank
+Radio
+Left Headlight
+Right Headlight
+Left Taillight
+Right Taillight
+Engine
+Heater
+Battery
+Front Left Window
+Front Right Window
+Rear Left Window
+Rear Right Window
+Middle Left Window
+Middle Right Window
+Front Left Door
+Front Right Door
+Middle Left Door
+Middle Right Door
+Rear Left Door
+Rear Right Door
+Rear Door
+Front Left Brake
+Front Right Brake
+Rear Left Brake
+Rear Right Brake
+Trunk
+Trunk Lid
+Trunk Lid
+Glove Box
+Hood
+Muffler
+Windshield
+Rear Windshield
+Citr8 Chevalier Step Van
+Cereal Delivery Chevalier Step Van
+Genuine Beer Chevalier Step Van
+Chevalier Nyala
+Police Chevalier Nyala
+Ranger Chevalier Nyala
+Wrecked Chevalier Nyala
+Wrecked Chevalier Nyala
+Wrecked Chevalier Nyala
+Wrecked Chevalier Nyala
+Mercia Lang 4000
+Wrecked Mercia Lang 4000
+Wrecked Mercia Lang 4000
+Wrecked Mercia Lang 4000
+Wrecked Mercia Lang 4000
+Chevalier Nyala
+Wrecked Chevalier Nyala
+Wrecked Chevalier Nyala
+Wrecked Chevalier Nyala
+Wrecked Chevalier Nyala
+Wrecked Masterson Horizon
+Wrecked Masterson Horizon
+Wrecked Masterson Horizon
+Wrecked Masterson Horizon
+Wrecked Chevalier Dart
+Wrecked Chevalier Dart
+Wrecked Chevalier Dart
+Wrecked Chevalier Dart
+Chevalier Cerise Wagon
+Chevalier Cerise Wagon
+Wrecked Chevalier Cerise Wagon
+Wrecked Chevalier Cerise Wagon
+Wrecked Chevalier Cerise Wagon
+Wrecked Chevalier Cerise Wagon
+Taxi
+Taxi
+Dash Elite
+Chevalier Primani
+Dash Rancher
+Wrecked Dash Rancher
+Wrecked Dash Rancher
+Wrecked Dash Rancher
+Wrecked Dash Rancher
+Chevalier D6
+Chevalier D6
+Airport Chevalier D6
+Airport Security Chevalier D6
+Fire Department Chevalier D6
+Fossoil Chevalier D6
+Ranger Chevalier D6
+Wrecked Chevalier D6
+Wrecked Chevalier D6
+Wrecked Chevalier D6
+Wrecked Chevalier D6
+McCoy Chevalier D6
+Wrecked Chevalier D6
+Wrecked Chevalier D6
+Wrecked Chevalier D6
+Wrecked Chevalier D6
+Chevalier D6
+Dash Bulldriver
+Dash Bulldriver
+Fire Department Dash Bulldriver
+Fossoil Dash Bulldriver
+Kentucky Lumber Dash Bulldriver
+Police Dash Bulldriver
+Ranger Dash Bulldriver
+Wrecked Dash Bulldriver
+Wrecked Dash Bulldriver
+Wrecked Dash Bulldriver
+Wrecked Dash Bulldriver
+McCoy Dash Bulldriver
+March Ridge Construction Dash Bulldriver
+Wrecked Dash Bulldriver
+Wrecked Dash Bulldriver
+Wrecked Dash Bulldriver
+Wrecked Dash Bulldriver
+Dash Bulldriver
+Race Car
+Chevalier Dart
+Masterson Horizon
+Chevalier Cossette
+Chevalier Step Van
+Airport Catering Chevalier Step Van
+Mail Chevalier Step Van
+Wrecked Chevalier Step Van
+Wrecked Chevalier Step Van
+Wrecked Chevalier Step Van
+Wrecked Chevalier Step Van
+Chevalier Step Van
+Wrecked Chevalier Step Van
+Wrecked Chevalier Step Van
+Wrecked Chevalier Step Van
+Wrecked Chevalier Step Van
+KY Herald Chevalier Step Van
+Marine Bites Chevalier Step Van
+Plonkies Chevalier Step Van
+Scarlet Oak Chevalier Step Van
+Zippee Chevalier Step Van
+Franklin All-Terrain
+Wrecked Franklin All-Terrain
+Wrecked Franklin All-Terrain
+Wrecked Franklin All-Terrain
+Wrecked Franklin All-Terrain
+Trailer
+Trailer
+Trailer
+Franklin Valuline
+Ambulance
+Fossoil Franklin Valuline
+Mail Franklin Valuline
+McCoy Franklin Valuline
+LBMW Radio Van
+Triple-N Van
+Franklin Valuline
+Airport Franklin Valuline
+Franklin Valuline
+Spiffo Van
+Knox Distillery Franklin Valuline
+Lectromax Franklin Valuline
+Mass GenFac Franklin Valuline
+Transit Franklin Valuline
+Police
+McCoy Logging
+Knox Distillery
+Lectromax
+Mass-Genfac
+Postal
+Bulletin Sheriff Chevalier Nyala
+State Trooper Chevalier Nyala
+LCPD Chevalier Nyala
+Muldraugh Police Chevalier Nyala
+Louisville Police Dash Elite
+Meade Sheriff Dash Elite
+West Point Police Dash Elite
+JP Landscaping Chevalier D6
+Bricking It Dash Bulldriver
+Builder's Dash Bulldriver
+Helton Metalworking Dash Bulldriver
+Kimbler Konstruction Dash Bulldriver
+Carpenter's Dash Bulldriver
+LCPD Dash Bulldriver
+State Trooper Dash Bulldriver
+Metalworker's Dash Bulldriver
+Calloway Landscaping Dash Bulldriver
+Welding by Camille Dash Bulldriver
+Van Yings Wood Dash Bulldriver
+Complete Repair Shop Chevalier Step Van
+Huang's Laundry Chevalier Step Van
+Jorgensen Chevalier Step Van
+Louisville Motorshop Chevalier Step Van
+Louisville SWAT Chevalier Step Van
+Mechanic's Chevalier Step Van
+Randi's Plants Chevalier Step Van
+South Eastern Hospitality Chevalier Step Van
+South Eastern Paint Chevalier Step Van
+USL Chevalier Step Van
+Beckman's Building Franklin Valuline
+Brewster & Harbin Franklin Valuline
+Builder's Franklin Valuline
+Carpenter's Franklin Valuline
+Coast 2 Coast Franklin Valuline
+Deer Valley Power Franklin Valuline
+Gardener's Franklin Valuline
+Garden Gods Franklin Valuline
+John McCoy Woodworking Franklin Valuline
+Jones Fabrication Franklin Valuline
+Kerr Homes Franklin Valuline
+Knob Creek Gas Franklin Valuline
+Knox Telecommunications Franklin Valuline
+Korshunov's Car Center Franklin Valuline
+Louisville Landscaping Franklin Valuline
+Mechanic's Franklin Valuline
+Melting Point Metal Franklin Valuline
+Metalheads Franklin Valuline
+Metalworker's Franklin Valuline
+Michele's Woodshop Franklin Valuline
+Mobile Mechanics Franklin Valuline
+Moore Mechanics Franklin Valuline
+Old Mill Water Company Franklin Valuline
+Penn S. Ham Construction Franklin Valuline
+Platt Auto Repair Franklin Valuline
+Plugged In Electrics Franklin Valuline
+Riverside Fabrication Franklin Valuline
+Rosewoodworking Franklin Valuline
+Schwab Sheet Metal Franklin Valuline
+Prisoner Transport Franklin Valuline
+Trey Baines Franklin Valuline
+Uncloggers Franklin Valuline
+Utility Franklin Valuline
+Greenes Franklin Valuline
+WP Carpentry Franklin Valuline
+Bug Wipers Franklin Valuline
+Volt Mojo Franklin Valuline
+Creature Cruiser
+The Lady Delighter
+Quantum Vessel
+Mesmer Wagon
+Valkyrie's Spear
+Ambulance
+Mercia Lang 4000
+Chevalier Nyala
+Chevalier D6
+Chevalier D6
+Taxi
+Burnt %1
+Part doesn't exist
+Item required: %1
+Vehicle Script: %1
+Recharges while the engine is running. Drained by starting the engine, by active lights, siren and radio.
+Stores fuel. <LINE> Low condition gas tanks have less container capacity and may leak fuel.
+Damaged and mishapen trunks have less storage capacity.
+A damaged trunk lid may result in objects falling from your vehicle.
+Low condition brakes reduce a vehicle's stopping power.
+Low condition brakes reduce a vehicle's stopping power.
+Low condition brakes reduce a vehicle's stopping power.
+Low condition brakes reduce a vehicle's stopping power.
+Low condition tires have less friction on the road. <LINE> A critical lack of condition or pressure can also make the tire burst.
+Low condition tires have less friction on the road. <LINE> A critical lack of condition or pressure can also make the tire burst.
+Low condition tires have less friction on the road. <LINE> A critical lack of condition or pressure can also make the tire burst.
+Low condition tires have less friction on the road. <LINE> A critical lack of condition or pressure can also make the tire burst.
+%1 (%2 Vehicle)
+<CENTRE> <SIZE:medium> Vehicle Mechanics Menu <LINE> <LINE> <LEFT> <SIZE:small> Welcome to the Vehicle Mechanics menu! <LINE> <LINE> Here you can find information about your current vehicle such as its engine power, general condition, and much more besides. <LINE> <LINE> To the right you'll find the parts and systems installed on the vehicle. Right click to investigate what can be removed and installed, and to find out more info. <LINE> <LINE> Left click to get more detailed information from each vehicle part. Vehicles are separated into Standard, Heavy-Duty and Sports categories - and can only have the appropriate parts installed. To repair an individual part, it must first be removed and placed in your inventory.
+Burnt
+Standard
+Heavy-Duty
+Sports
+Engine Loudness:
+Repairing %1
+Engine Quality:
+Tire Pressure: %1
+Gasoline: %1
+%1: %2
+%1 Key
+Close Hood
+Open Hood
+Lock Hood
+Unlock Hood
+Close Trunk
+Open Trunk
+Lock Trunk
+Unlock Trunk
+You are here.
+Person in seat.
+Item(s) in seat.
+Item(s) on seat will be moved to another seat.
+Must exit vehicle.
+Seat is uninstalled.
+Failure
+Success
+Uninstall
+Install
+Inflate Tire
+Deflate Tire
+Take Engine Parts
+Repair Engine
+Focusing up
+Focusing down
+Focusing
+Wheel Friction
+Open
+Total Braking Force
+Lock Broken
+Missing
+Item
+Overall Condition
+Engine Power
+Light controller
+ALARM
+STANDBY
+WAIL
+YELP
+Seat Occupied
+Can't exit a moving vehicle.
+Stop the car first.
+Leave game?
+Edit your Admin Powers
+Change your admin power such as being invisible, unlimited carry, unlimited carpentry, etc.
+If nothing in the list is selected the red Admin tag above your head won't be displayed.
+Items List Viewer
+Double-click an item or use a button below to add it to your inventory.
+Item icons may not be properly displayed here, and may not match the spawned item's icon.
+Add 1
+Add 2
+Add 5
+Add Multiple
+Add Multiple %1, up to 100
+Climate Control
+Climate
+Weather
+Triggers
+Enable climate simulation
+If ticked the custom values will override the climate system.
+Windspeed
+Clouds
+Fog
+Precipitation
+Precipitation is snow
+Temperature
+Darkness
+Daylight
+Intensity
+Desaturation
+Current weather.
+Current weather period total progress.
+Current weather segment progress.
+Stop current weather
+Trigger preset single-type weather period with custom duration:
+Trigger weather period duration (hours):
+Trigger storm
+Trigger tropical storm
+Trigger blizzard
+Generate full weather period from custom strength and front type:
+Weather period strength:
+Warm front (volatile weather)
+Cold front (calm weather)
+Generate
+Current weather (none)
+Current weather, duration in hours =
+Current weather period total progress.
+Current weather segment progress.
+Moveable Cheat
+You are already a member or owner of a safehouse
+Hair
+Beard
+Braids
+Buffont
+Flat Top
+Greased Back
+Grungey Long
+Grungey Behind Ears
+Long Braids
+Longer Braids
+Mohawk Flat
+Over Left Eye
+Pony Tail Braids
+Grungey
+Grungey Parted
+Buzz Cut
+Short Afro
+Bald
+Picard
+Crew Cut
+Bald Spot
+Receding
+Hat
+Hat (Curly)
+Messy
+Messy (Curly)
+Short
+Short (Curly)
+Short (Curly)
+Errol Costello
+Mullet
+Mullet (Curly)
+Straight Long
+Fabian
+Fabian (Curly)
+Pony Tail
+Crew Cut
+Ducktail
+Over Right Eye
+Over Right Eye (Curly)
+Bob
+Bob (Curly)
+Bun
+Bun (Curly)
+Pulled Back
+Lob
+Lob (Curly)
+Mullet
+Mullet (Curly)
+Long
+Long (Curly)
+Raquel
+Raquel (Curly)
+Center Parting
+Left Parting
+Right Parting
+Long Center Parting
+Cornrows
+Top Curls
+Spikes
+Mohawk Fan
+Mohawk Short
+Mohawk Spike
+Long
+Long Curly
+Long Braided
+None
+Chops
+Mustache
+Goatee
+Honest Abe
+Full
+Long
+Scruffy
+Chin
+Pointy Chin
+Protection
+Filter All
+Idle
+Walk
+Run
+Holster Left
+Holster Right
+Shoulder Holster
+Ankle Holster
+Belt Left
+Belt Right
+Back
+Backpack Bottom
+Backpack Bottom
+Backpack Bottom
+Webbing Right
+Webbing Left
+Need Soap
+Soap
+Not Enough Soap (Slower)
+Tailoring
+Ripped Sheets
+Denim Strips
+Leather Strips
+%1 patch
+Skin Temperature
+Blood Vessels
+Shivering / Perspiration
+Body Wetness
+Clothing Wetness
+Insulation
+Wind Resistance
+Vasoconstriction
+Vasodilation
+Shivering
+Perspiring
+Cold
+Normal
+Hot
+Dry
+Soaked
+Low
+Medium
+High
+Body Response
+Fighting Cold
+Fighting Heat
+Toggle Advanced View
+Toggle Default View
+Core Temperature
+Body Heat Generation
+Can't be repaired.
+Body Part
+Overall Bloodiness
+Overall Dirtiness
+- Blood
+- Hole
+Key
+Lights
+Power Consumption
+Total
+Sprint
+Jog
+Select a Make Up type
+Select a body location
+Add Make Up
+Remove Make Up
+Make Up
+Delete All
+(Occupied)
+Delete all these items?
+Quit to desktop?
+Primary
+Ambient
+Music
+Vehicle Engine
+Display reloading radial menu immediately
+Insert Magazine
+Eject Magazine
+Chamber Round
+Rack
+Unjam
+Load Bullets into\nSpare Magazine
+Load Rounds
+Unload Rounds
+Unload Round
+(%1 / %2)
+(%1+1 / %2)
+Toggle Auto-Walk
+Toggle Crouch
+Toggle Sit
+Get closer to the water to fish.
+Friendly
+Wave Hi
+Bye
+Clap
+Hostile
+Insult
+Stop
+Surrender
+Group
+Follow Me
+Come Here
+Yes
+No
+Signal
+Cease Fire
+Ok
+Move Out
+Freeze
+Follow Behind
+Fire
+Come
+Salute
+Thumbs Up
+Thank You
+Thumbs Down
+Undecided
+Shrug
+Shout
+Back
+Burpees
+Improves strength and fitness when performed regularly. Will drain endurance a lot.
+Improves strength when performed regularly.
+Improves fitness when performed regularly.
+Improves strength when performed regularly.
+Improves fitness when performed regularly.
+Muscle strain will be felt on legs, reducing movement speed.
+Muscle strain will be felt on arms, reducing combat capabilities.
+General exercise fatigue will be felt, increasing clumsiness.
+Push-ups
+Sit-ups
+Squats
+Barbell Curls
+(Requires %1)
+Dumbbell Presses
+Bicep Curls
+Time (minutes)
+Regularity
+(Rear)
+(Front)
+Can't find a way to the trailer.
+Chart
+Chart Packets
+Bullet
+Reset Cursor
+Agriculture Cheat mode
+Whisper to someone, ex: /whisper username message
+Safehouse
+Safehouse position:
+x=%1 y=%2
+Created:
+Location:
+Respawn in Safehouse
+Network Teleport Enabled
+Drag a VHS tape here, or right click to remove it.
+Drag a CD here, or right click to remove it.
+- NO DISC -
+- NO TAPE -
+Play
+Stop
+- PRESS 'PLAY' TO START -
+Add media
+Remove media
+Check Back Cover
+Media
+Discovered Recipes and Media
+Skills
+Recipes
+Agriculture
+Magazines
+CD
+Home VHS
+VHS
+Press %1/%2-%1 to rotate the item.
+Press %1 to change selected surface.
+Hold + Move Left Joystick to Position
+Change Selected Surface
+Anger
+Boredom
+Endurance
+Fatigue
+Fitness
+Hunger
+Morale
+Stress
+Fear
+Panic
+Sanity
+Sickness
+Pain
+Drunkenness
+Thirst
+Unhappiness
+Learned %1
+Press Space to continue.
+Ah-choo!
+Cough!
+Ah-fmmph!
+fmmmph!
+PVP Log Tool
+Show connection info
+Show server info
+Show ping info
+Gather
+Remove Corpse
+No animal corpse found.
+Leather:
+Blood:
+Head:
+Meat:
+Bleed
+Gathering Blood
+Gathering Meat
+Removing Leather
+Removing Head
+Linked to zone
+None
+Info
+Babies
+Pregnant
+Leghorn
+Large Black
+Suffolk
+East Friesian
+Rambouillet
+Angus
+Simmental
+Holstein
+American Landrace
+Rhode Island Red
+White-Tailed
+Tom
+Hen
+Poult
+Fawn
+Deer
+Male Mouse (Buck)
+Mouse Pup
+Female Mouse (Doe)
+Turkey
+Chicken
+Rabbit
+Cows
+Pigs
+Sheep
+Chick
+Hen
+Cockerel
+Boar
+Sow
+Piglet
+Buck
+Doe
+Fawn
+Male Raccoon (Boar)
+Female Raccoon (Sow)
+Baby Raccoon (Kit)
+Male Rabbit (Buck)
+Female Rabbit (Doe)
+Baby Rabbit (Kitten)
+%1's baby
+Ewe
+Ram
+Lamb
+Cow
+Bull
+Raccoon
+Male Rat (Buck)
+Rat Pup
+Female Rat (Doe)
+Meleagris
+Swamp
+Golden
+Deer
+Appalachian
+Cottontail
+Gray
+White
+Calf
+Type
+Breed
+%1 Kgs
+%1 Grams
+Female
+Male
+Healthy
+Off-color
+Sickly
+Dying
+Appearance
+Wool
+Well Fed
+Underfed
+Starving
+Not Thirsty
+Thirsty
+Dying of Thirst
+Young
+Calf-rearing
+Mature
+Geriatric
+0-2 months
+2-6 months
+6-12 months
+Attached To
+Non-milkbearing
+Recently milked
+Ready for milking
+Needs to be milked
+Small
+Udder
+Milking
+Feeding
+Water
+Enclosure Size: 
+Not Found
+Animals in zone
+Search Focus
+Looking for something special? Use the Search Focus to increase your chance of finding a selected category!
+Fertilized
+True
+False
+Straw dirtiness: %1%%
+Dirtiness: %1%%
+Need Water and a Mop, Dish Towel, Bath Towel or Broom.
+Close Doors
+Open Doors
+Change Straw
+Aesthetician
+Army Hangar
+Army
+Army Surplus Store
+Art Store
+Bakery
+Bank
+Barbecue Store
+Bar
+Bar
+Bar
+Bar
+Baseball Diamond
+Baseball Diamond
+Baseball Store
+Bat Factory
+Battery Factory
+Beach House
+Beer Garden
+Ben's Cabin
+Hodgetts Farm
+Bookstore
+Bowling Alley
+Boxing Ring
+Brewery
+Burger Restaurant
+Butcher
+Cabinet Factory
+Cafe
+Cafe
+Cafeteria
+Camera Store
+Camping
+Vehicle Key
+Car Repair Shop
+Chinese Restaurant
+Church
+Clothing Store
+Coffee Shop
+Construction Site
+Convenience store
+Corner Store
+Country Club
+Coalfield
+Crossroads Mall
+Compound
+Cabin
+Restaurant
+Dentist
+Department Store
+Diner
+Clinic
+Dog Food Factory
+Donut Shop
+Electronics Store
+Factory
+Hotel
+Farming Store
+Farm
+Fire Station
+First Baptist Chapel
+Fish 'N' Chips Restaurant
+Cabin
+Fossoil
+Fry Shipping
+Furniture Store
+Art Gallery
+Gallery
+Garden Store
+Gas-2-Go
+Gas Station
+General Store
+Gift Store
+GigaMart
+Golf Course
+Greene's
+Greene's
+Grocery
+Gun Store
+Gym
+Holy Grace Church
+Hospital
+Hotel
+Houseware Store
+H. Smith Attorney
+Ice Cream Shop
+Italian Restaurant
+Jamieton Army Surplus
+Jay's Chicken
+Jay's Kitchen
+Jewelry Store
+Kitchenwares Store
+Knife Factory
+Knife Store
+Knox Bank
+Laboratory
+Laser Tag
+Leatherwear Store
+Library
+Lingerie Store
+Liquor Store
+Map Factory
+Mass-Genfac Co.
+McCoy's Lumber
+Metal Shop
+Mexican Restaurant
+Motel
+Movie Rental Outlet
+Festival Grounds
+Music Store
+Newspaper
+Nightclub
+Nolan's Used Cars
+Nursing Home
+Office
+Office
+Optometrist
+Paint Shop
+Pawnshop
+Pharmacy
+Pharmacy
+Pile o' Crepe
+Pizza Restaurant
+Pizza Whirled
+Police Station
+State Police Station
+Pony Roam-O
+Post Office
+Fry Factory
+Fry Factory
+Prison
+Produce Warehouse
+Radio Factory
+Barn
+Residence
+Restaurant
+Restaurant
+Restaurant
+The Rusty Rifle
+School
+Seafood Restaurant
+Seahorse Coffee
+?
+Sewing Store
+Shed
+Shelter
+Shoe Store
+Shooting Range
+Smokey's
+Soda Truck
+Spa
+Spiffo's
+Sporting Good Store
+Storage Unit
+Gentleman's Club
+Sunstar Motel
+Army Surplus Store
+Sushi Restaurant
+Swimming Pool
+Tennis Court
+Movie Theatre
+Thunder Gas
+Tool Store
+Toy Store
+Trailer Park Trailer
+U-Store It
+Food Market
+Waites Motel
+Wallet Shop
+Warehouse
+Church
+Restaurant
+West Maple Country Club
+Distillery
+Wire Factory
+Zippee Market
+Construction Site
+Fossoil
+Spiffo Corp
+GigaMart
+Kirrus Inc.
+Franklin Motors
+Global Computer Solutions
+Parasol Inc.
+Premium Technologies
+Mmm! Inc.
+Algol Electronics
+Fibroil
+Seahorse Coffee Corp
+Hawthorn Oil
+PopCo
+Chrysalis
+Nikoda
+Valu-Insurance
+Zippee
+Pharmahug
+Specific Electric
+Halloway & Framer
+Redmond 'N' Redmond
+Havisham Hotels
+American Tire
+AmeriGlobe Inc.
+General Broadcast Corporation
+Mass-Genfac Co.
+Finnegan Group
+Palm Travel
+McCoy Logging
+ValuTech
+Egenerex
+United Shipping Logistics
+Perfick Potato Co.
+Herr Flick-Knives
+Cobber Metals
+Banshee-Holloway
+Bering Company
+Yuri Design
+Newcastle Paper and Ink
+Busan Telecommunications
+Kitten Knives
+Butterfly Machinery
+Wirklichlangeswort AG
+Sanchez-Goldberg
+Beanz
+Brucey Soups
+Fellow's Inc.
+Invisible Sledgehammer Corp
+Panther Motors
+Killian Foodstuffs
+Grennade Chemicals
+Steely Revolve Metalworking
+Chinese Petroleum
+Bank of Kentucky
+Loveheart Shipbuilding
+Double Entry Accounting
+Swift-Thompson Aerospace
+FunXtreme Inc.
+Imekagi
+Scitt & Wilker Firearms
+Wolfram Waffen
+A.A. Ron Hunting Supplies
+ABCDriving School
+Aitor Wire Company
+AmeriGlobe Communications
+Awl Work and Sew Play
+Back to the Nurture
+Bail Bonds
+BE Beauty
+Better Bed Than Dead
+Better Furnishings
+Body Chisel Gym and Fitness
+Book Naked
+Brac Brick Factory
+Cally's Gifts
+Car Fix-ation
+Carton & Sydney Law Services
+Churns-R-Us
+Drag Racing Track
+Dressed to the '90s
+Electron House
+Elvee Arena
+Enigma Books
+Family Dentistry
+Family Fashion
+Family Funzone
+FashionaBelle
+Fossoil Field
+Fun-2-3 Childcare
+FunXtreme
+Genteel-y Used
+Go Flash
+Goodman Legal Services
+Groovy Chic
+Guns & Ammo
+H. Smith Attorney
+Hair O Genesis
+Haircuts n' More
+Hit Vids
+Homeward Real Estate
+Howie Zitron
+Hugo Plush
+I Love Wok & Rolls
+Inkr Alley
+Ivanov
+Jay's Chicken
+Jolly Good Fish & Chips
+Juke Box Bowling
+Keep Float Debt Consolidation
+Knob Creek Hunting
+Knox Telecommunications
+KY Transit
+Lectromax Manufacturing
+Louisville Boat Club
+Mama McFudgington's
+Maps Unlimited
+McCoy Logging Co.
+MedicalCenter
+Mendy's Eatery
+Milk 'N' More
+MindPeace Insurance
+Mmm! Inc.
+Nails & Nuts
+Neon Flower Salon
+Nite Glo
+Nolan's Used Cars
+Olympia Department Store
+Optima Eyes
+Palette Pop Art Supplies
+Pawn $$$hop
+Pet Health Pawmise
+Pony Roam-O
+Posh Box
+Purrfect Barkner Pet Supplies
+Raney & Day Investment Firm
+Ready Prep
+Redmond 'N' Redmond
+Riverwood Boat Club
+Sammie's
+Saucy
+Scenic Mile Car Dealership
+Seat Yourself Furniture
+Sheba Jewellers
+Shoed For the Stars
+Sky Blue Banking
+Sleep Eazzze Inn
+SlimTax Accounting
+Spitfire Fashion
+Star-E-Plex Cinema
+Sucrafruit Circus
+Sweet Sugar Beauty
+T.I.S. Construction
+Tattoo 42
+The Black Saddle
+The Exquisite Pearl
+The Plump Cornucopia
+The Top Hanger
+The Velvet Tassel
+Thumbs of Green
+Time 4 Sport
+Top Crown Plaza
+Toys-R-Mine
+Toyz
+Twiggy's
+West Maple Country Club
+West Point Gun Range and Hunting Center
+Worm of Books
+Your Closet
+Yummmers
+Zac's Hardware
+Accountant
+Actor
+Alarm Installer
+Animal Expert
+Architect
+Artist
+Babysitter
+Barber
+Bodyguard
+Builder
+Business Card Maker
+Business Consultant
+Business Owner
+Butcher
+Car Salesperson
+Carpenter
+Cleaner
+Clothing Designer
+Clown
+Coder
+Cook
+Cult Deprogrammer
+Dancer
+Dentist
+Dermatologist
+Dietician
+DIY
+Doctor
+Drafter
+Driver
+Dry Cleaner
+Efficiency Expert
+Electrician
+Engineer
+Escort
+Exorcist
+Exotic Dancer
+Exterminator
+Factory Manager
+Fencer
+Film/TV Crew
+Financial Advisor
+Fitness Instructor
+Floorer
+Fortune Teller
+Framer
+Gardener
+General Manager
+Graphic Designer
+Hairdresser
+Head Chef
+Historian
+Humorous Fake Occupation Name
+Hunter
+Insurance Agent
+Intimate Disease Specialist
+IT Technician
+Jack-of-all-Trades
+Journalist
+Laborer
+Lawyer
+Lecturer
+Local History Expert
+Local Politician
+Locksmith
+Logger
+Logistics Expert
+Machine Operator
+Make-up Artist
+Masseuse
+Mechanic
+Metalworker
+Midwife
+Nanny
+Nurse
+Optician
+Orthodontist
+Painter
+Pediatrician
+Personal Trainer
+Pharmacist
+Photographer
+Physiotherapist
+Pilot
+Plumber
+Private Investigator
+Producer
+Psychiatrist
+Psychic
+Publisher
+Real Estate Agent
+Rehab
+Repairer
+Sailor
+Salesperson
+Scientist
+Scrapyard Worker
+Secretary
+Security Guard
+Singer
+Stock Market Expert
+Stonemason
+Tailor
+Tax Expert
+Taxi Driver
+Teacher
+Technician
+Tour Guide
+Travel Agent
+Tutor
+Undertaker
+Veterinarian
+Welder
+Window Fitter
+Writer
+American Vacations
+Art Gallery of Louisville Artworks
+Barg-N-Clothes
+Bicycles '93
+Blocko
+Crossroads Mall
+Crystals & Charms
+Dash Motors
+Dollie 1993
+Famous Artworks
+Kentucky Real Estate Guide
+Kirrus Computers
+Kirrus Software
+Knox Kitchens
+Louisville Bruiser
+Louisville State University
+Luthex Watches
+Motorbikes and More
+Paws
+Pet Shelter
+Plane Sailing
+Sights of Kentucky
+Teen Idlez
+The Grand Ohio Mall
+The Moderators
+Tight End Swimwear
+TTRPG
+WLW Motors
+WoolWear
+Worldwide Vacations
+Someone is stopping me from using this
+"Kentucky State Baseball - 1992", by Tommy Bouchard
+"Kentucky State Baseball - 1991", by Tommy Bouchard
+"Kentucky State Baseball - 1990", by Tommy Bouchard
+"History of Motor Racing", by Valerie Yee
+"OSCC Yearbook - 1992", by Gus Zapata
+"OSCC Yearbook - 1991", by Gus Zapata
+"Pitching Out", by Patrick Pecker
+"Throw Like the Pros", by Derek Gibbons
+"Golf for Anyone", by Ivan Krestovsky
+"48 Golfing Tips They Don't Want You to Know!", by Diana Domingo
+"Knox Heights Country Club Yearbook 1992"
+"Knox Heights Country Club Yearbook 1991"
+"Knox Heights Country Club: A History", by Paul Kinney
+"War on the Gridiron", by Devin Lassiter
+"The Pigskin Life", by Alfredo Kimmel
+"Quarterback, Full Life", by Marcus Blount
+"Kentucky Football Annual 1992"
+"American Sports Compendium 1992", by Frederic Houle
+"American Sports Compendium 1991", by Frederic Houle
+"Beat the Pros With Only Three Clubs!", by Lazaro Aquino
+"How to Spot a Cheater", by Harlan Bolin
+"Double Bogey: Lessons from an Above-Par Life", by Darnell Sparks
+"Don't Crash, Don't Burn", by Cruz Dylan
+"European Racing Cars", by Larry Watkins
+"Rallying Handbook", by Travis Sandborn
+"Ultimate Sports Equipment Guide", by Oliver Vick
+"British Premier League Soccer '92", by Maxwell Lilly
+"British Premier League Soccer '91", by Maxwell Lilly
+"A Sporting Life", by Terry Wahl
+"A Life Well Played", by Maricela Blythe
+"Life Goals", by Dwayne Hutson
+"Funniest Racehorse Names", by Sherie Molina
+"First Past the Post", by Barry Dutton
+"Photo Finish", by Kristin Milburn
+"Blackjack 101", by Jared Gaither
+"Poker for Beginners", by Madeline Fain
+"Secrets of Golf Course Design", by Jody Tong
+"Football, Football, Football", by Ernest Winter
+"Full Court Press", by Shelli Brock
+"Hooping for Life", by Emmett Reitz
+"Slam Dunk", by Emmett Reitz
+"Life on the Court", by Elvin Cornell
+"Tending Goals", by Tuan Isaac
+"World's Best Soccer Teams", by Glenn Bunn
+"The Best Sports Teams of All Time", by Hollie Falk
+"Advanced Bridge Tactics", by Brandi Boyles
+"Horses to Watch in '93", by Robyn Fenner
+"Riverside Rangers: A History of Heroes", by Timothy Ludwig
+"Z Hurricanes: What They Don't Want You to Know", by Timothy Ludwig
+"Blown Away by Brilliance: The Z Hurricanes", by Boyd Chavis
+"Questionable Ethics: The Riverside Rangers Story", by Boyd Chavis
+"Under the Helmet", by Buford Pate
+"Tour de Me", by Crispin Haversham
+"Bicycle, My Cycle", by Martha Crowley
+"Kentucky by Bicycle", by Edward Birch
+"Rudy Grady: The Louisville Legend", by Elliott Benton
+"Punching Above My Weight", by Rudy Grady
+"Throwing Out the Towel", by Joe King
+"Crazy Swede's Baseball Companion", by Swede Jenkins
+"Poker Tips Straight from the Strip!", by Karl Odom
+"Bloody Noses, Broken Vows: The Hector Lopez Story", by Maria Lopez
+"Skating and Grinding", by Will Griffin
+"Xtreme Skateboarding", by Keri Lowell
+"Over the Abyss", by Trey Mayfield
+"Complete Book of the 1992 Olympics", by Weldon George
+"Complete Book of the 1988 Olympics", by Weldon George
+"Italia '90 Companion
+"QPR: In Their Own Words", by Limwood McKinney
+"No Hurdle Too High", by Kerry Howard
+"High Flop", by Kathy Cromwell
+"Love All", by Rico Schrader
+"What a Racket!", by Eduardo Mendenhall
+"Is That My Cue?", by Sherman Morse
+"Life On the Green Table", by Art Vail
+"Crazy, but Not Stupid", by Swede Jenkins
+"Crikey Cricket: Bowling Down Under", by Malik Orozco
+"Bowled Under: My Side of the Story", by Shirley Varela
+"Pinned Down", by Mickey Hurd
+"Sent Off: The Story of Roy Bunn", by Karina Chambers
+"Legends of Formula X", by Lawrence Whittaker
+"Puck Off: The Life of a Hockey Rebel", by Louis Carter
+"Helmet Hair", by Darrell Spurlock
+"Knocked Out and Forgotten", by Wilfred Neely
+"Football Tactics", by Georgie Vanhorn
+"Sports 2000: What the Future May Hold", by Heath Huffman
+"Sprinting Toward Freedom", by Barney Little
+"A Brief History of Swimming", by Noemi Haskell
+"WWC: Greatest Wrestlers of All Time", by Chauncey Lozano
+"The Pain Isn't Fake: The Real WWC", by Charisse Milton
+"Chair to the Face, Love to the Soul", by Allen Doran
+"The Piledriver: In His Words", by The Piledriver
+"Sports of the Ancients", by Charlie Burchfield
+"The First Olympics", by Weldon George
+"World Cup Fever! A Preview of USA '94", by Sam Wenzel
+"A Short Putt", by Abe Trimble
+"Too Old to be Sorry", by Hector Lopez
+"92: A Season From Hell", by King Paz
+"Horse Racing Journal", by Savannah Caruso
+"Rugby: European Football", by Heather Anaya
+"Pleistocene Land", by Terry Ashe
+"Hostile Takeover", by Terry Ashe
+"Forbidden Intention", by Terry Ashe
+"The Orion Variant", by Terry Ashe
+"The Alcatraz Revelation", by Abe Quern
+"Being the Wife", by Yasmin Deleon
+"Life Under Brighton Pier", by Oliver Owen
+"Upturned Bathtub", by John Brennan
+"Burnt Cake", by John Brennan
+"My Mother's Apron", by Ryan O'Donnell
+"The Lanes of Kerry", by Ryan O'Donnell
+"The Donkey and Cart", by Ryan O'Donnell
+"Aspen Mountain", by Sebastian Peters
+"Chevalier Croupier", by Malinda Chapman
+"Life in the Middle", by Rosita Gannon
+"Stuck", by Bridgette Parrott
+"Whisper on the Breeze", by Bettie Stevenson
+"The Curtain", by Peter Escamilla
+"National News", by Lynette Z. Toufexis
+"Making Headlines", by Lynette Z. Toufexis
+"Behind the Desk", by Lynette Z. Toufexis
+"Under the Rug", by Melody Sena
+"Wearing Thin", by Tina Bowie
+"The Wallet of Lorene Hilton", by Alvin McCaffrey
+"Early Birthday", by Ruby Windsor
+"Nesting", by Keisha Ibarra
+"Tired of Trouble", by Jimmie Lopez
+"Falling Son", by Alton Fountain
+"Daughters in Law", by Alton Fountain
+"The Dreaded Knock", by Roma Harwood
+"What We Do", by Krystal Knox
+"How We Do It", by Krystal Knox
+"Up the Avenue", by Sylvia Usher
+"I Remember...", by Trudy Royal
+"For the Last Time", by Chadwick Schell
+"Dad's Smile", by Linh Ocampo
+"Counting the Clouds", by Linnie Shipp
+"Impossible Choice", by Frances Parham
+"Mine County Martins", by Martha Good
+"Marisa's Dilemma", by Martha Good
+"Timbergap Manor", by Takashi Kawamoto
+"Snow on the Mountain", by Takashi Kawamoto
+"Cure", by Franklin Presskew
+"The Rain and the Footsteps", by Chadwick Schell
+"Being The Wife", by Yasmin Deleon
+"Kahlo", by Selena Kozlowski
+"Georgia O'Keeffe: American Modernist", by Selena Kozlowski
+"A Crash Course in Modern Art", by Robert Beckett
+"Nolan's Guide to Photography", by Nolan E. Brinkman
+"Sculpture for Anyone", by Darrell Sorensen
+"Post-Impressionism: A Primer", by Cyndi Dodd
+"Painting for Anyone", by Darrell Sorensen
+"Architecture for Anyone", by Darrell Sorensen
+"Color Symbolism", by Edmond Chappell
+"Develop Your Own Photographs", by Darrell Sorensen
+"Painting with Oils", by Marsha Mary Cooke
+"Painting with Watercolors", by Marsha Mary Cooke
+"Women in Art", by Iris Langdon
+"Pencil Drawing Guide", by Cpt. B. Inky
+"Drawing Cute Critters", by M. Siu-Chong
+"The Sad Life of Vincent Van Gogh", by Iris Langdon
+"Rembrandt", by Iris Langdon
+"Artemisia Gentileschi: Forgotten Master", by Iris Langdon
+"Picasso and Cubism", by Iris Langdon
+"Great Art of the Renaissance", by Colby Solis
+"Great Art of the Classical World", by Colby Solis
+"Great Art of the Middle East", by Colby Solis
+"Art of the Nineteenth Century", by Colby Solis
+"The History of Animation", by Martin Green II
+"Get Rich by Painting", by Leandro Jacobs
+"Drawing Nudes", by Charles Moriarty
+"Alva Richards: The Interviewer Interviewed", by Alva Richards and Jacob Smith
+"Breaking News", by Jackie Jaye
+"Behind the Headlines", by Frank Hemingway
+"Life Among the Stars", by Stephanie O'Donoghue
+"Math and Madness", by Corina Fain
+"Living Through the Depression", by Cindy Magnuson
+"The Days Before Motorcars", by Jenna Gough
+"Great Industries and the Men Who Made Them", by Elton Paquette
+"Funding and Investment Principles", by Justina B. Cady
+"Complex Project Management", by Justina B. Cady
+"Analysis Policies: A Guide", by Justina B. Cady
+"Worker Health: Mental and Physical", by H. Jonah Hamilton
+"General Accountancy", by H. Jonah Hamilton
+"Administration for Managers", by H. Jonah Hamilton
+"Customer Centric Care", by Lou Faust
+"Transforming Economies", by Rene Parnell
+"An Economic Overview", by Irene S. Clay
+"Logistics: Where, How, and Why", by Irene S. Clay
+"Seven Corporate Principles", by Irene S. Clay
+"A Business Manifesto", by Irene S. Clay
+"Business Technology", by Chris Barlow
+"The Workers' Guide to Computers", by Chris Barlow
+"Office Efficiency", by Benoit Grover
+"Innovations in Technology", by Lou Faust
+"Stock Trading Tips From a Wall Street Millionaire", by Denis Blank
+"Become a Millionaire With Only 250,000 Dollars", by Debra Waters
+"Healthcare Hauls: How the Sick Can Fill Your Pockets", by Anton Jean
+"43 Stocks That Will EXPLODE In Value", by Denis Blank
+"The Craft of Trading", by Donnie Jam Jr.
+"Defeat Your Enemies While Making Huge Profits", by Lilly Lucas
+"999 Daily Habits of Successful Businessmen", by Alexis McCaffrey
+"Finding Brilliance: Lessons From Great Companies", by Owen Archer Sr.
+"Turn ONE Dollar Into ONE MILLION", by Owen Archer Sr.
+"How To Break Employees: Secrets of a Manager", by Owen Archer Sr.
+"Adapting For Success", by Rey Cooks
+"Turn Your High IQ Into Big Bucks", by Nelson Scarborough
+"Their Loss, Your Profit: Inside Accounting Tricks", by Nelson Scarborough
+"Standing Up to Bullies", by Edgar Sharma
+"My First Atlas", by Sheena Beach
+"XYZ's!", by Abe E. Seez
+"Cool Chemistry", by Dr. Armand Troutman
+"The Big Book of Science", by Dr. Armand Troutman
+"24 Experiments to Try at Home!", by Dr. Armand Troutman
+"Kids Who Helped The World", by Felicia Otis
+"My First Pet", by Sheena Beach
+"Where Do Babies Come From?", by Jenna Chong
+"Why is the Sky So Big?", by Jenna Chong
+"Why Don't The Oceans Dry Up?", by Jenna Chong
+"Why Can't Trees Talk?", by Jenna Chong
+"My Special Baby", by Josephine Fenton
+"All About Numbers", by Johanna Skidmore
+"Moo! Quack! Woof!", by Luke Workman
+"Tea With Teddy", by Dennis Daly
+"What Rainbows Are Made Of", by Dennis Daly
+"Every Country on Earth!", by Marjorie Marx
+"Awesome Things to See and Do in Knox", by Taylor Hampton
+"Learning Baseball", by Swede Jenkins
+"My First Bicycle", by Sheena Beach
+"Oh, The Things You'll Do!", by Crystal Kiser
+"Our Friend, the Moon", by Crystal Kiser
+"The Lovely Giant Man", by Elinor Sigura-Casteel
+"Paula and the Panda", by Elinor Sigura-Casteel
+"Jeffrey, The Forgotten Acorn", by Elinor Sigura-Casteel
+"Frank Frinkel and the Caramel Machine", by Elinor Sigura-Casteel
+"Monica", by Elinor Sigura-Casteel
+"Miss Newsom's School For Bold Witches", by Elinor Sigura-Casteel
+"Magical Woodland: Freddy the Fox!"
+"Magical Woodland: Fluffyfoot the Rabbit!"
+"Magical Woodland: Jacques the Beaver!"
+"Magical Woodland: Boris the Badger!"
+"Magical Woodland: Moley the Mole!"
+"Magical Woodland: Pancake the Hedgehog!"
+"Magical Woodland: Furbert the Squirrel!"
+"Magical Woodland: Spiffo the Raccoon!"
+"Awesome Adventures From Around the World!", by Donnell Tilley
+"The Moderators: ArchDuke's Revenge", by Jana Pemberton
+"The Moderators: Into the Chaos Abyss", by Jana Pemberton
+"The Moderators: Tales From the Ice Palace", by Jana Pemberton
+"Time for Hugs!", by Karina Hunt
+"Nanny Bunny's Bedtime Tales", by Karina Hunt
+"Hairyfoot", by G.A.A. Swain
+"The Land of Tuckedaway", by Forrest Barkley
+"The Adventures of Tooks Bear"
+"The Magic Hoodie", by D.F.L.T.
+"The Magic Hoodie", signed edition, by D.F.L.T.
+"I'm Not a Shecret Agent!", by Shaun Moore
+"One Frame at a Time", by Jonathan Umbertino
+"Scream, Queen!", by Stacey Crawley
+"And A Yes From Me", by Roger Triskel and Susan Bauman
+"Big Movie Guide '92", by Roger Triskel and Susan Bauman
+"Big Movie Guide '93", by Roger Triskel and Susan Bauman
+"1001 Days at the Cinema", by Susan Bauman
+"Twenty Four Truths a Second", by Roger Triskel
+"Classic Movies", by Tricia Horowitz
+"Raquel Rogers: The Blond Bombshell", by Calvin Warner
+"The Dog Goblin Companion", by Fran Magnuson
+"The Mysterious Death of Raquel Rogers", by Emile J. Peoples
+"Tech Genius: The Kirrus Story", by Emma Gee
+"The Power of Computers", by Albert Phipps
+"Computers: A Buyer's Guide", by Albert Phipps
+"Computer Security Manual: The Basics", by Claudine France, PhD.
+"Surfing Online: Fun For The Whole Family", by Lynn Toney
+"Your Telnet Helper", by Lynn Toney
+"Coding, in French", by R.J. Dron
+"P++ Programming For Beginners", by Maurine F. Queen
+"Running A Database", by Maurine F. Queen
+"Kirrus Component Helper", by Willis Johns
+"Coding Cheat Guide '93", by Willis Johns
+"Whiskey and Bullets", by Dino Vanburen
+"A Dame a Dozen", by Dino Vanburen
+"Mulholland Murder", by Dino Vanburen
+"Just One Last Thing...", by Philip Falk
+"The Night in Question", by Philip Falk
+"Photofit", by Karrie Quintana
+"Wanted for Questioning", by Celina Constanzo
+"Fingerprint", by Chester Nathan Pannell
+"In the Act", by Freddie Larson
+"Locked From the Inside", by Amber Stillman
+"High Rise Homicide", by Mitch J. Brinson
+"Accessory", by Zane Navarro
+"Five to Ten", by Martina Grace and Samantha Sexton
+"Detective Wicklow Investigates", by Charla Estes
+"Detective Wicklow Returns", by Charla Estes
+"Detective Wicklow On Trial", by Charla Estes
+"The Getaway", by M. Hammond
+"Cry Yourself Thin", by Glenn Ferry
+"Beer and Cookies: The Diet That Will SHOCK You", by Carissa Barrett
+"The Complete Melville Medical Diet", by Dr. Laquita Do MD
+"Grass and Water: Radical Dieting", by Fidel Lipscomb
+"Lose the Pounds, Gain the World!", by Maria Beatty
+"Belly Fat - Your Worst Enemy", by Maria Beatty
+"Become Willowy with the Catkins Diet", by Lenore Catkins MD
+"Bulk Up With Protein", by Nora Thornton
+"The Forty Cabbages A Day Diet", by Maxwell Howard
+"Diet Secrets of the Celebs!", by Stephanie O'Donoghue
+"The Fill Your Toilet With Gravy Diet", by Leta K. Frye
+"The Classified Secrets of Weight Loss", by General Fernando Herron
+"Doggie Treats: A Weight Loss Miracle", by Kristofer Benson
+"Fathetic: The Thinking That Keeps You Overweight", by Melissa Epps
+"Just Stop Eating!", by Dr. Courtney Kenton MD
+"The One Bite Diet", by Damian Marion
+"Magician of Occia", by Jewell B. Lamont
+"Tombs of the Hunted", by Jewell B. Lamont
+"Haunted by Dofkar", by Jewell B. Lamont
+"Flatearth: Quest for the Crown", by G.A.A. Swain
+"Flatearth: The Prince's Rebellion", by G.A.A. Swain
+"Flatearth: The Redlands", by G.A.A. Swain
+"Dragons of Daggerthorn", by Millicent Currier
+"Frostfiend", by Millicent Currier
+"Dreamarrow", by Karrie Denny
+"Trimble Steelskin", by Aileen Daisy Large
+"Spike Mountain", by Deloris Gore
+"Samurai of Slaftop-X", by Linnie Frost
+"From Inside the Portals", by Josiah Fisk
+"Teamaidens", by Jerald Chester
+"Yontel the Swordsman", by Clay Olivas
+"The Teeth of the Dead", by Emanuel McGinnis
+"Marrow of the Gods", by Zella Chen
+"Vinseg, the Angel Slayer", by Zella Chen
+"Slaves of Arnok: Dwarf Empire", by T.Z. Adams
+"Goresbridge", by Karrie Denny
+"Roundworld", by Eloise Gant
+"Thoughts of the Dear Leader", by C.S. Lemmon
+"Micah's Almanac 1992", by Micah Ostrander
+"Micah's Almanac 1991", by Micah Ostrander
+"Micah's Almanac 1990", by Micah Ostrander
+"Farm Price Guide '93", by Enid E. Underhill
+"Farm Price Guide '92", by Enid E. Underhill
+"Echoing Screams", by Deloris Gore
+"Pansy Bolton", by Abe Quern
+"Leanna", by Abe Quern
+"Isolation", by Abe Quern
+"Number One Fan", by Abe Quern
+"The Shadowed Plane", by Abe Quern
+"Him", by Abe Quern
+"The Alcatraz Revelation", by Abe Quern
+"Animal Graveyard", by Abe Quern
+"The Showdown", by Abe Quern
+"The Haunting of the Derrin Hotel", by Robin Scales
+"Clawmarks", by Robin Scales
+"The Screams", by Robin Scales
+"The Lady in Ward Six", by Lina M. Woodruff
+"An Unexpected Letter", by Lina M. Woodruff
+"Kiss, Hug, Die", by Lina M. Woodruff
+"His Steely Stare", by Imogene Landry
+"Twin Coffins", by Imogene Landry
+"Final Bite", by Imogene Landry
+"The Crying of the Foxes", by William Main
+"The Eye Popper", by William Main
+"Spawnloot: Desolation", by B. Aphington
+"Dog Goblin: Vengeance", by Robert Keller
+"Dog Goblin: Origins", by Robert Keller
+"Dog Goblin: Chronicles", by Robert Keller
+"Mother's Boy", by Jeffrey Fraser
+"Insurance and Liability", by Laura Lemay
+"Civil Actions", by Laura Lemay
+"Criminal Procedures", by Ted Oliva
+"Legal Writing Guide", by Ted Oliva
+"Tort Law", by Ted Oliva
+"Corruption: Detection and Legalities", by Laura Lemay
+"Copyright Laws", by Benoit Grover
+"Civil Rights and Discrimination", by Benoit Grover
+"Legalities of Taxation", by Laura Lemay
+"A Close Reading of the Constitution", by Shad Egan
+"Bills and Laws", by Marjory Mattson
+"Capital Punishment: Facts and Stories", by Luther Crosby
+"Know Your Rights", by Shad Egan
+"Property Law: A Short Guide", by Luther Crosby
+"State Law Guide", by Luther Crosby
+"Sue and Countersue", by Luther Crosby
+"The Supreme Court", by Chung Fitch
+"The Bacteria Farmers", by Sven Hargard
+"The Omega Department Guide (Unofficial)", by Napoleon Trejo
+"Forgotten World", by Arron Collazo
+"The Thing in the Vent", by Lolita Nowak
+"Under the Surface", by Lolita Nowak
+"XB-38: The Failed Experiment", by Lolita Nowak
+"2023: Intergalactic Voyage", by Katie C. Scott
+"2030: Return From the Moon", by Katie C. Scott
+"Hard Landing", by Katie C. Scott
+"Terraform", by Yuri Hwang
+"Tronton: The First Android", by Yuri Hwang
+"Wormhole", by Yuri Hwang
+"Attack of the Ten Inch Bees", by Lynn Flanagan
+"Invasion of the Blueheads", by Lynn Flanagan
+"Running Out of Air", by Lynn Flanagan
+"JX-359", by Allen A. Land
+"The Empty Oceans", by Allen A. Land
+"Space Commando Takeover", by Allen A. Land
+"Trouble at the Brain Factory", by Piper M. McDade
+"Do Robots Pay For Their Electricity?", by Piper M. McDade
+"YORLX", by Piper M. McDade
+"Just a Game", by Rory Troy Dill
+"Space Crew: Attack of the Jansarians", by Grace Cheng
+"Space Crew: Trail of Ollarf's Pyramid", by Grace Cheng
+"Space Crew: Who Stole the Silk Road?", by Grace Cheng
+"Planet of Dreams", by Jewell B. Lamont
+"The Right Hand", by Jewell B. Lamont
+"Cronton", by Jewell B. Lamont
+"Nineteen Aught Eight", by Oliver Owen
+"Sand", by Ron Bernard
+"Book Bonfire", by Cordelia Burnbury
+"After The End", by Earlene Schiller-Schmitt
+"The Tarfimmel Chronicles", by Elroy Khan
+"Planet of the Daffodils", by Hiram Cheung
+"Friday Ends at Midnight", by Ivan and Josef Yefremov
+"Slow Descent", by Ivan and Josef Yefremov
+"Torus Chronicles #1: Glitched Horizons", by F. X. Chaotica
+"Torus Chronicles #2: Origins From the Rifte", by F. X. Chaotica
+"Torus Chronicles #3: Calculated Nature", by F. X. Chaotica
+"Torus Chronicles #4: Fate of the Simulation", by F. X. Chaotica
+"Torus Chronicles #5: The Glichan Race Victorious", by F. X. Chaotica
+"Operation Fort Knox", by Sir Hugo Klebb
+"Dying Strike", by Sir Hugo Klebb
+"Dark Agent", by Sir Hugo Klebb
+"Agent Under Fire", by Sir Hugo Klebb
+"Nightfire", by Sir Hugo Klebb
+"Everything or Nothing", by Sir Hugo Klebb
+"Dangerous Protocol", by Albert Cant
+"The Dublin Confrontation", by Prince Cooper
+"The Istanbul Felicitation", by Prince Cooper
+"The Lisbon Swindle", by Prince Cooper
+"The Addis Ababa Injunction", by Prince Cooper
+"The Thursdoid Compendium", by Will Porter
+"Broken Jenkins", by B. Lair-Algol
+"Called to the Bar", by Scot Oakes
+"The Judge", by Scot Oakes
+"The Opening Argument", by Scot Oakes
+"The Objection", by Scot Oakes
+"The Tampered Witness", by Scot Oakes
+"The Settlement", by Scot Oakes
+"The Briefcase", by Scot Oakes
+"War Front", by Jason Whalen
+"The End of All Dangers", by Jason Whalen
+"Spectral Seven", by Jason Whalen
+"Eye of the Storm", by Jason Whalen
+"Scope", by Jason Whalen
+"Tango Delta", by Jason Whalen
+"The Reds Reborn", by Jason Whalen
+"The Pope's Spy", by Jason Whalen
+"The Seventh Trumpet", by Kate Marino
+"Germany by Train", by Hans N. Asko
+"The Beauty of Africa", by Eldon Kruse
+"China Revisited", by Eldon Kruse
+"The Emerald Isle", by Eldon Kruse
+"Carribbean Cruising", by Josiah English
+"My Outback Adventures", by Josiah English
+"A Year in Marseilles", by Josiah English
+"Istanbul to Cairo", by Alton Brogan
+"Chile: A Narrow Heaven", by Alton Brogan
+"Scottish Trails", by Alton Brogan
+"Hitchhiking Through Canada", by Alton Brogan
+"Route 66", by Alton Brogan
+"Medieval Monastery Murder: A True Story", by Andrea S. Maler
+"History's Most Baffling Mysteries", by Elvia-Dorothy Murillo
+"True Tales From Kentucky's Prisons", by Abdul Delvalle
+"Magical Woodland: A Shocking Investigation", by Ollie Calhoun
+"Search for the Zodiac", by Magdalena Lentz
+"Knox's Biker Gangs: Undercover", by Moses Silva
+"The Riverside Ripper", by Darcy D.L. Crisp
+"The Forest Cabin Massacre", by Cesar Weldon
+"The Corn Maze Slayings", by Evangeline Ethridge
+"Hunt for the Lakeside Strangler", by Madonna Lara Elkins
+"A Year on the Louisville Beat", by Sergeant Dixie De Witt
+"Death on the Food Court: The Crossroads Mall Killings", by India O'Neill
+"The Kidnapping of Katharine McMullen", by Jeremy Atkins
+"Made Man: Real Life in the Mafia", by Aurelio Covery
+"Crime in Cincinnati", by Captain Don Hough
+"Cold Cases of the Knox Region", by Captain Don Hough
+"Black Widow: The Kaitlin Ryan Murders", by Jorge Graf
+"Art of Robbery: The Louisville Gallery Heist", by Karrie Baca
+"On the Trail of Juan Sanchez", by Vern J. McCallan
+"Knox's Hidden Drug Labs", by Sergeant Dixie De Witt
+"Inside the Bondi Boys, Outside the Law", by Irwin Dundee
+"Railroaded", by Charlie Torres
+"Noon Showdown", by Charlie Torres
+"The Stagecoach Murders", by Charlie Torres
+"The Ghost Dance", by Little Crow
+"Custer's Comeuppance", by Hilooha McGrath
+"Mystery of the Pinefall Miners", by Lesley Johnson
+"The Leonard Brothers Duel", by Francis Papadakis
+"Saloon Showdown", by Francis Papadakis
+"Settlers, Ho!", by Francis Papadakis
+"The Sundown Sheriff", by Francis Papadakis
+"Six-Shooter and Little Green", by M. Ndukwe
+"Dodge City Tales", by Billy Kanawa
+"Nick Deathknell, Texas Ranger", by Billy Kanawa
+"Dastardly's Train Robbery", by Billy Kanawa
+"Chasing Cochise", by T. Panneerselvam
+"The Plains Slayings", by M. Ndukwe
+"Aim West, Boys!", by Eric Swift
+"The Shotguns of Rustlers Creek", by Eric Swift
+"Surrender of the Sioux", by Hilooha McGrath
+"The Choctaws of Mule Forest", by Hilooha McGrath
+"Jesse James and His Gang", by Olivia Flanders
+"The Legend of Wild Bill Hickok", by Letitia Jermaine
+"The Brave Lakota", by Little Crow
+"Lakota Romance: A Tragic Love Story", by Little Crow
+"Gold Rush at Dawnstruck Mountain", by Letitia Jermaine
+"The Mildest Saloon in the West", by Letitia Jermaine
+"Tales of the Earp Brothers", by Edmund Edmundsson
+"Pistols at Midnight", by Edmund Edmundsson
+"Hair Extensions and You", by Missy Finney
+"Nail Polish Done Right", by Lamont Hopper
+"The Supermodel Manual", by Jo Deluca
+"Paris Runway Diaries", by Jo Deluca
+"Versailles '73: The Night that Changed Fashion", by Rob Joy
+"Dressing Tastefully", by Karl Schilling
+"Suits and Top Hats", by Karl Schilling
+"Secrets of Everyday Clothes", by Karl Schilling
+"Hollywood Makeup", by Jay Flanagan
+"Hollywood Hairstyle Manual", by Jay Flanagan
+"Men's Hair Done Right", by Lamont Hopper
+"Lipstick Done Right", by Lamont Hopper
+"The Little Black Dress", by Alice Holloway
+"101 Beautiful Outfit Ideas", by Kirk Cleveland
+"101 MORE Beautiful Outfit Ideas", by Kirk Cleveland
+"Fashion That Never Goes Out of Style", by Adriana Wing
+"Fashion Icons of the '60s", by Lucius Wolfe-Joy
+"Fashion Icons of the '70s", by Lucius Wolfe-Joy
+"Fashion Icons of the '80s", by Lucius Wolfe-Joy
+"Space: Is it Too Big?", by Alfonzo Osgood-Keys
+"Watching the Stars", by Cecilia T. Gerard
+"Origins of the Moon", by Luna E. Clips
+"Journey Through the Earth's Crust", by Cedric Low
+"Lava and Magma: Don't Touch Them", by Sylvia Blair
+"The Ozone Layer: Our Cosmic Shield", by Sarah Wilkes
+"Lasers and Light", by Prof. Stacy Brantley
+"The Quantum Zone", by Prof. Stacy Brantley
+"Deep Time, Deep Space", by Prof. Stacy Brantley
+"Our Green Earth", by Nell Worth
+"Choked with Plastic: The State of Our Oceans", by Nell Worth
+"Understanding the Ozone Layer", by Nell Worth
+"Apes With Tools: Humanity's Story", by Megan Bronson
+"We're Made From the Milky Way", by Dr. Wilson Bock
+"Atoms and Molecules", by Danny Jacoby
+"What Sound Is", by Felicia Jenkins
+"How Physics Controls Our Lives", by Dr. Mamie Hawthorn
+"The Human Body: Our Insides", by Dr. Lillian Latham
+"A Quick Look at Time", by Prof. Shannon Haas
+"Humans: A History Of Selfishness", by Dr. Pasquale Roden
+"The Lazarus Gene", by Heath R. L. Pellegrino
+"America in Statistics", by Odessa Mueller
+"My Sweet Boy", by Joy Avarsarala
+"The End Of Other Lives", by Rudy Cunningham
+"Living With Fear: My Story", by Lynn Webber
+"I'll Never Forget You, Mom", by Thea Burgess
+"Looking for the Light", by Alta Hughes
+"Illegal, Unbowed", by Cynthia Isom
+"The Car Crash That Changed My Life", by Merlin Amos
+"Wear Your Safety Belt", by Scott Donaldson
+"A Grief Filled Heart", by Joy Avarsarala
+"Find Roses in the Thorns", by Joy Avarsarala
+"Galways Gallows", by Arthur A. Franklin
+"Why did God let it happen?", by Clark Finn
+"Secrets of a Perfect Marriage", by Hans and Addie Lott
+"Taurus Meets Leo: An Astrological Guide to Love", by Rhea Parnell
+"The Secret Love Language", by Rhea Parnell
+"Louisville Singles Directory July '93", by Knox Dating Agency
+"Louisville Singles Directory June '93", by Knox Dating Agency
+"Louisville Singles Directory May '93", by Knox Dating Agency
+"Bag the Babe of your DREAMS", by Hans Lott
+"What Women ACTUALLY Want", by Genaro Cortez
+"How the Female Brain Works", by Genaro Cortez
+"How to Be Single", by Addie Stuart
+"How I Bagged the Perfect Husband", by Addie Lott
+"Five Ways to Catch His Eye - For Good!", by Conrad Gordon
+"Five More Ways to Catch Him - And Keep Him!", by Conrad Gordon
+"Fifty Signs She's Cheating", by Hans Lott
+"How To Stop a Wife from Leaving", by Hans Lott
+"Trading Her In For a Younger Model", by Hans Lott
+"Divorce: How To Do It Right", by Hans Lott
+"Are You Married to a Cheater?", by Addie Lott
+"Patient Care", by Laura Paloma
+"Long Term Illness Management", by Laura Paloma
+"Addiction and Substance Abuse", by Laura Paloma
+"End-of-Life Care", by Dr. Ben Rivers M.D.
+"Pediatrics", by Dr. Ben Rivers M.D.
+"Pregnancy and Newborn Baby Guide", by Samantha J. Kelly
+"Pregnancy Care", by Dr. Derek Davies M.D.
+"Family Planning", by Dr. Derek Davies M.D.
+"Teenage Pregnancies", by Dr. Derek Davies M.D.
+"Cancer Care", by Samantha J. Kelly
+"Heart Conditions", by Dr. Karl Mortner M.D.
+"Diseases of the Organs", by Dr. Karl Mortner M.D.
+"Caring, Illness and Loss", by Samantha J. Kelly
+"Managing Expectations and Breaking Bad News", by Dr. Olive Vanton M.D.
+"Neurology", by Virginia Ripoli
+"Plastic Surgery", by Gareth and June Watt
+"Mental Health Management", by Samantha J. Kelly
+"Old Age and Senility", by Dr. Olive Vanton M.D.
+"Pathology of Common Viruses", by Gareth and June Watt
+"The Virologist and Disease", by Virginia Ripoli
+"The Immune System", by Virginia Ripoli
+"Sexually Transmitted Diseases", by Dr. Karl Mortner M.D.
+"Diet and Lifestyles", by Samantha J. Kelly
+"The Blood", by Dr. Karl Mortner M.D.
+"Copulation", by Maria Dionne
+"HottieZ: The Inside Story", by Suzie Goldberg
+"Erotic Techniques of the East", by Rosaline Bledsoe
+"Leather and Chains", by Bessie M. Wise MD
+"Forbidden Secrets of Lovemaking", by Sung Landry
+"Sexy Secrets of the Stars", by Stephanie O'Donoghue
+"TV's Hottest Carpenters", by Denny Cavazos
+"World's Tightest Beachware", by Isabel Fairchild
+"Mrs. Muscles", by Charlotte Barnhart
+"Exotic Dancing: The Full Truth", by Freddie Magee
+"Heighten Your Pleasure", by Sung Landry
+"Fiveplay", by Marcie Huynh
+"Three's a Crowd, Four's a Party", by Kristina Reagan
+"Twice a Night", by Patti Marrero
+"Ooh Matron! A True Story of Lust", by Alexandria Metzler
+"Seeing to Their Every Need", by Annabell Alonzo
+"Giving as Good as You Get", by Annabell Alonzo
+"Genuine's Book of Global Records '92"
+"Genuine's Book of Global Records '91"
+"Genuine's Book of Global Records '90"
+"Genuine's Book of Global Records '89"
+"Genuine's Book of Global Records '88"
+Encyclopedia Hibernia A-B
+Encyclopedia Hibernia C
+Encyclopedia Hibernia D-F
+Encyclopedia Hibernia G-J
+Encyclopedia Hibernia K-L
+Encyclopedia Hibernia M-N
+Encyclopedia Hibernia O-P
+Encyclopedia Hibernia Q-S
+Encyclopedia Hibernia T-Z
+"Fifty Days Without Water", by Bennie Santana
+"Trapped in the Ice", by Rusty Kane
+"Lost at Sea: How I Lived", by Angelo Schiller
+"Falling Down Everest", by Emanuel Knoll
+"How to Survive a Tiger Attack", by Toya Beattie
+"Out of the Airlock", by Ione Lafleur-Torres
+"Real Life Shark Attacks", by Charlotte Peak
+"Why Some Live and Some Died", by Douglas Novak
+"Surviving Tornadoes", by Kerrie Tally
+"Cannibal Plane Crash: A Horrific True Story", by Douglas Novak
+"World's Unlikeliest Plane Crashes", by Charlotte Peak
+"East and West: The Great Schism", by Matthew Hogue
+"Lives of the Apostles", by Bishop Peter Watts
+"Beloved Hymns", by Bishop Peter Watts
+"Praise Through Song", by Abraham Isaac Bethel Sr.
+"A History of Heresy", by Krista Carrington
+"Bible Study Guide", by Sheryl Swann
+"Biblical Fathers: From Adam to Joseph", by Kurtis Granger
+"Biblical Mothers: From Eve to Mary", by Kurtis Granger
+"Blessings From the Bible", by Sheryl Swann
+"Gifts of the Magi", by Kurtis Granger
+"How God Created Life", by Kurtis Granger
+"Revelations: Past or Future?", by Pastor Colin Samuels
+"Seeing the Holy Spirit", by Abraham Isaac Bethel Sr.
+"Select Bible Passages", by Bishop Peter Watts
+"Sermon on the Mount", by Barb McCormick
+"Small Blessings: Life in a Convent", by Sr. Michelle Pruitt
+"Suffering and Sin: What is God's Plan?", by Pastor James Hartnell
+"The Lord in Everyday Life", by Pastor James Hartnell
+"The Monastic Life", by Br. Geoffrey Neville
+"The Wonder of Prayer", by Sheryl Swann
+"Alchemy: Theory and Practice", by Merrill Roy
+"American Magick", by Florine Coffey
+"Baphomet's Grimoire", by Ulysses LaRoy
+"Black Magic And How to Fight It", by Tami O'Leary
+"Clairvoyance and Telekinesis", by Rosario Sanders
+"Contacting the Otherworld", by Lena Willis
+"Crowley's Secrets", by Merrill Roy
+"Magick Rituals and Daemons", by Lena Willis
+"MindFire: True Stories From a Pyrokinetic", by Rosario Sanders
+"Necromancy: The True Art of Raising the Dead", by Dennis Daly
+"Rituals of Lucifer", by Ulysses LaRoy
+"Speak to the Angels", by Lena Willis
+"The Black Arts", by Merrill Roy
+"The Hermetic Philosophy", by Dr. Meg Murrell
+"The Satanist Commandments", by Ulysses LaRoy
+"White Magic: Uses and Dangers", by Tami O'Leary
+"The Highways of Knox Country", by Dallas Isaac
+"A Final Dance in Louisville", by Dallas Isaac
+"The Feeling of Love", by Gina Arevalo
+"With Love and Kisses", by Gina Arevalo
+"Bejeweled with Kisses", by Gina Arevalo
+"Love, at Last", by Gina Arevalo
+"Holding You", by Gina Arevalo
+"Rampant", by Gina Arevalo
+"Affairs", by Gina Arevalo
+"Beyond Magic", by Gina Arevalo
+"Love Rhombus", by Richard Farmer
+"Tennessee Temptation", by Sammy Sommers
+"Texas Turmoil", by Sammy Sommers
+"Rhode Island Romance", by Sammy Sommers
+"Chaoasis - Finding Peace in Times of Trouble", by Monroe Penny
+"How To Be Good and Nice", by Lela T. Merrill
+"Just Breathe! A Meditation Guide", by Monroe Penny
+"The Magic of Doing Nothing", by Bella Olivarez
+"Thinking Small, Living Big", by Bella Olivarez
+"Eastern Thoughts, Longer Lives", by Milo Nowell
+"You Can Be Normal AND Cool", by Ivette Gilian
+"Running Your Troubles Away", by Tasha Metzger and Teddy Holly
+"How To Crush Your Enemies", by Lela T. Merrill
+"Suited and Booted: Succeed With the Right Clothes", by Wilson Keaton
+"Making Honey: Lessons from Bees", by Bella Olivarez
+"Stop Crying, Start Living", by Ivette Gilian
+"God Smiled at Me", by Cob Blonton
+"Near Death: New Perspectives", by Tamra T. Adamson
+"Battles in the Jungle", by Henry Kent
+"Bloody Redcoats: The Revolutionary War", by Henry Kent
+"Collapse of the Soviet Union", by Carina Caro
+"D-Day: In Their Words", by Vickie Gibbes-Ingalls
+"Final Days of the Third Reich", by Carina Caro
+"North v. South: The Civil War", by Henry Kent
+"Severed Wigs: The French Revolution", by Henry Kent
+"Special Forces: The Sharp Edge of Freedom", by Freeman Nunn
+"The Battle of the Somme", by Vickie Gibbes-Ingalls
+"The Eastern Front", by Henry Kent
+"The French Resistance", by Vickie Gibbes-Ingalls
+"War in the West", by Henry Kent
+"Nuclear Weapons: Relics of History?", by Alton Dunlap
+"Beyond the Wall: Stories from East Berlin", by Andrea Maupin
+"Dying For Freedom", by Morgan Henry
+"Forgotten Pioneers", by Leland Dickson
+"How The Railroads Shaped America", by William Goodwin
+"Japan: A New History", by Tammi Steel
+"Life and Death in the Postbellum South", by Hilton Kay
+"Louisville in the Nineteenth Century", by Sheree Farrington
+"Minutes From Armageddon: The Cuban Missile Crisis", by Andrea Maupin
+"Old New York", by Brandon Sutherland
+"One Small Step: The Apollo Story", by Geraldo Louis
+"Our False Histories", by Emilia Lobnard
+"Paths to Freedom: The Underground Railroad", by Erika Coffey
+"Roma Invicta", by Jo-Jo Mount
+"The Americas Before Columbus", by Alana Mary Hairston
+"The Birth of Modern Hate", by Del Dixon
+"The Life and Death of the British Empire", by Dee T. Roush
+"The Past, Present, and Future of Gender", by Hailey Burden
+"The Story of Oil", by Alba Herrmann
+"The Turbulent Sixties", by Aldo Cosgrove
+"African Invertebrates", by Jung C. McClure
+"America's Cutest Dogs", by Jay Boxer
+"Creatures of the Amazon", by Gayle Atkins
+"Jungles and Tundra", by Gayle Atkins
+"Life in the Arctic Circle", by Gayle Atkins
+"Life in the Lakes", by Gayle Atkins
+"Lovely Dogs", by Dr. Penelope Schreiner
+"Mammals of Europe", by Jung C. McClure
+"Nice Cats", by Dr. Penelope Schreiner
+"Shellfish of the Atlantic", by Gayle Atkins
+"Spiders and Snakes", by Gayle Atkins
+"The Mighty Oak", by Judson Burleson-Hoyt
+"The Mojave", by Judson Burleson-Hoyt
+"The Moments of Darius", by Ignas
+"Walking Through America", by Hector Lampkin
+"Futureman: How We Might Evolve", by Dolores Stratton
+"Life Before Man", by Dolores Stratton
+"Best Bands of the '80s", by Janie Brewster
+"Brass Instruments for Beginners", by Dirk Poole
+"Guitar for Beginners", by Dirk Poole
+"How Rock'n'Roll Took Over the World", by Davis Gann
+"Los Angeles's Insane World of Music", by Bennie Monaghan
+"Music Revolution!", by Hollis Bermudez
+"Musical Poetry: Some Tips for Lyrics", by Joseph Beauregard
+"On Tour With Joe Johnson", by Bennie Monaghan
+"Piano for Beginners", by Dirk Poole
+"Raps 'n' Rhymes", by Ione Ma
+"Sing Like the Pros", by Deanne Baron
+"The Brits are Back", by Bennie Monaghan
+"America 2000: Our Nation in the 21st Century", by Shona Wilkins
+"Big Government Meltdown", by Maxine Arroyo
+"Congress: How It Works", by Earnest Tirado
+"Corruption on Pennsylvania Avenue", by Sylvia Duncan
+"Crimes of the Rich", by Luis Cecil
+"Death and Tears: The True Story of America", by Kimberley Hildreth-Sampson
+"Election '92", by Phil Hartup
+"A True History of Conservatives", by Priscilla G. Harwell
+"Failures of Government", by Herman Souza
+"Foundations of a Sound Economy", by Tony Truman
+"How to Fix America", by Senator Lynne Hickman
+"Kentucky State Senators", by Robyn Brower
+"Lies of the Right", by Luis Cecil
+"My Vision for Kentucky", by Governor Cal Fairweather
+"NetUS: How the Internet Will Revolutionize Democracy", by Luther Robinson
+"Nothing to Lose But Our Chains", by Stephen S. Chun
+"One Street At a Time", by Senator Lynne Hickman
+"Our Failing Infrastructure", by Shona Wilkins
+"Polls and Colleges: How Elections Work", by Luther Robinson
+"Smile Across The Aisle", by Daniel Mahoney
+"Thank God for Unions", by Stephen S. Chun
+"The Coming Political Crisis", by Mathew Porterfield
+"Our Liberal Founding Fathers", by Priscilla G. Harwell
+"The Military-Industrial Complex", by Cornelius Spangler
+"War and Diplomacy", by Vida Thomson
+"Washington From the Inside", by Phil Hartup
+"Founding Fathers: Voices of Reason", by Judge Matt Hass
+"From Me to Shining Me", by Judge Matt Hass
+"Embracing the Flag", by Judge Matt Hass
+"Let's Get One Thing Straight", by Judge Matt Hass
+"The Voice of Reason", by Judge Matt Hass
+"What About Civil Wrongs?", by Judge Matt Hass
+"Why I Oughta...", by Judge Matt Hass
+"Why I'm RIGHT", by Judge Matt Hass
+"Analysing Suspect Profiles", by Lt. Harry Scallion
+"Criminal Behavior", by Francine Dreyfuss
+"DNA Testing: A Revolution", by Prof. Hank Oakes
+"Eyewitnesses: Dos and Don'ts", by Captain Don Hough
+"Forensics", by Prof. Hank Oakes
+"Gathering Evidence", by Prof. Hank Oakes
+"Good Interview Techniques", by Lt. Harry Scallion
+"Holding Cells", by Ted Oliva
+"Officer Mental Health Guide", by Chief Kevin Byrne
+"Police Reforms", by Mary Huffington
+"Reporting Corruption", by Captain Don Hough
+"Searching for Evidence", by Captain Don Hough
+"Securing the Evidence", by Mary Huffington
+"Seeing Through Stereotypes", by Francine Dreyfuss
+"SWAT: A New Approach", by Chief Kevin Byrne
+"The American Justice System", by Ted Oliva
+"Custodial Sentencing", by Ted Oliva
+"Policing and the Constitution", by Ted Oliva
+"Aircraft Carriers", by Alton Dunlap
+"Blood or Glory", by Dion Wiggins
+"Confessions of a Tank Commander", by Sgt. Earl Cole
+"Helicopters and Artillery", by Alton Dunlap
+"How Computer Games Shape Tomorrow's Soldiers", by General Amos Slaughter
+"Life in the Screeching Condors", by Freeman Nunn
+"Maintaining Morale", by George Hitchcock
+"Saddam's Forces", by SMMC Loyd Triplett
+"Say Can You See", by Dion Wiggins
+"Ships and Guns", by Alton Dunlap
+"Stealth Aircraft: A History", by Alton Dunlap
+"Tales From the Frontlines", by Sgt. Emery Felix
+"Tanks and Planes", by Alton Dunlap
+"The Shape of Future Wars", by Edmond Moseley
+"Empty Quiver: The Real Threat of Nuclear Hijack", by Jonathan Metzler
+"Eastern Thought", by Celestine Jane Whitfield
+"Philosophies of the Old World", by Celestine Jane Whitfield
+"Ethics: Am I a Good Person?", by Dr. Cyril Hanks
+"The Soul: A Scientific Study", by Naomi Hobson
+"My Only Goal is to Save Your Soul", by Reverend Enoch Quigley
+"Our Way: A New Community YOU Can Join", by Reverend Enoch Quigley
+"Satan's Puppets: The Truth Behind the Largest Churches", by Reverend Enoch Quigley
+"The Coming Cataclysm: Repent and Be Saved", by Reverend Enoch Quigley
+"The Fallacy of Modern Life", by Reverend Enoch Quigley
+"The Heir to Christ: My Story", by Reverend Enoch Quigley
+"Romeo and Juliet", by William Shakespeare
+"Hamlet", by William Shakespeare
+"Macbeth", by William Shakespeare
+"Othello", by William Shakespeare
+"King Lear", by William Shakespeare
+"Ben-Hur: A Tale of the Christ", by Lew Wallace
+"Black Beauty", by Anna Sewell
+"Heidi", by Johanna Spyri
+"Anne of Green Gables", by Lucy Maud Montgomery
+"Pride and Prejudice", by Jane Austen
+"Sense and Sensibility", by Jane Austen
+"Emma", by Jane Austen
+"War and Peace", by Leo Tolstoy
+"Anna Karenina", by Leo Tolstoy
+"The Adventures of Pinocchio", by Carlo Collodi
+"Adventures of Huckleberry Finn", by Mark Twain
+"Little Women", by Louisa May Alcott
+"The Adventures of Tom Sawyer", by Mark Twain
+" The Innocents Abroad", by Mark Twain
+"The Trial", by Franz Kafka
+"The Metamorphosis", by Franz Kafka
+"The Tale of Peter Rabbit", by Beatrix Potter
+"Walden", by Henry David Thoreau
+"The Great Gatsby", by F. Scott Fitzgerald
+"All Quiet on the Western Front", by Erich Maria Remarque
+"The Wind in the Willows", by Kenneth Grahame
+"The Divine Comedy", by Dante Alighieri
+"The Prophet", by Kahlil Gibran
+"The Sun Also Rises", by Ernest Hemingway
+"A Farewell to Arms", by Ernest Hemingway
+"Winnie-the-Pooh", by A.A. Milne
+"Crime and Punishment", by Fyodor Dostoevsky
+"The Brothers Karamazov", by Fyodor Dostoevsky
+"Chekhov's Short Stories", by Anton Chekhov
+"The Seagull", by Anton Chekhov
+"The Cherry Orchard", by Anton Chekhov
+"When We Dead Awaken", by Henrik Ibsen
+"The Red Room", by August Strindberg
+"Wuthering Heights", by Emily Bronte
+"Moby Dick", by Herman Melville
+"The Scarlet Letter", by Nathaniel Hawthorne
+"The Turn of the Screw", by Henry James
+"Alice's Adventures in Wonderland", by Lewis Carroll
+"Oliver Twist", by Charles Dickens
+"Dracula", by Bram Stoker
+"Far From the Madding Crowd", by Thomas Hardy
+"Great Expectations", by Charles Dickens
+"Heart of Darkness", by Joseph Conrad
+"The Island of Dr. Moreau", by H.G. Wells
+"Jane Eyre", by Charlotte Bronte
+"The Time Machine", by H.G. Wells
+"Vanity Fair", by William Makepeace Thackeray
+"The Count of Monte Cristo", by Alexandre Dumas
+"20,000 Leagues Under the Seas", by Jules Vernes
+"The War of the Worlds", by H.G. Wells
+"The Raven and Other Poems", by Edgar Allan Poe
+"The Masque of the Red Death", by Edgar Allan Poe
+"The Cask of Amontillado", by Edgar Allan Poe
+"Around the World in Eighty Days", by Jules Vernes
+"Frankenstein", by Mary Shelley
+"The Gods of Pegana", by Lord Dunsany
+"A Study in Scarlet", by Arthur Conan Doyle
+"The Sign of the Four", by Arthur Conan Doyle
+"The Hound of the Baskervilles", by Arthur Conan Doyle
+"The Call of Cthulhu", by H.P. Lovecraft
+"At the Mountains of Madness", by H.P. Lovecraft
+"The Shadow over Innsmouth", by H.P. Lovecraft
+"To the Lighthouse", by Virginia Woolf
+"Mrs Dalloway", by Virginia Woolf
+"The Waves", by Virginia Woolf
+"Ulysses", by James Joyce
+"Dubliners", by James Joyce
+"The Waste Land", by T.S. Eliot
+"The Poetry of William Butler Yeats", by W.B. Yeats
+"Tender Buttons", by Gertrude Stein
+"Treasure Island", by Robert Louis Stevenson
+"The Picture of Dorian Grey", by Oscar Wilde
+"Middlemarch", by George Eliot
+"Silas Marner", by George Eliot
+"The Murder of Roger Ackroyd", by Agatha Christie
+"The Call of the Wild", by Jack London
+"The Age of Innocence", by Edith Wharton
+"The Iliad", by Homer
+"The Art of War", by Sun Tzu
+"The Prince", by Niccolo Machiavelli
+"The Secret Garden", by Frances Hodgson Burnett
+"The Odyssey", by Homer
+"Robinson Crusoe", by Daniel Defoe
+"Peter Pan", by J.M. Barrie
+"Gallic Wars", by Julius Caesar
+"The Aeneid", by Virgil
+"Orations of Cicero", by Cicero
+"The Fall of the Roman Empire", by Edward Gibbon
+"Leviathan", by Thomas Hobbes
+"The Republic", by Plato
+"Politics", by Aristotle
+"Capital", by Karl Marx
+"The Wealth of Nations", by Adam Smith
+"Beyond Good and Evil", by Friedrich Nietzsche
+"New Voyages to North America", by Louis Armand
+"A Vindication of the Rights of Woman", by Mary Wollstonecraft
+"A Treatise of Human Nature", by David Hume
+"Woman in the Nineteenth Century", by Margaret Fuller
+"The Four Books", by Confucius
+"I Ching"
+"Critique of Pure Reason", by Immanuel Kant
+"The Anti-Federalist Papers"
+"On the Origin of Species", by Charles Darwin
+"Anarchism and Other Essays", by Emma Goldman
+"Candide", by Voltaire
+"New Atlantis", by Francis Bacon
+"An Essay Concerning Human Understanding", by John Locke
+"Looking Backward: 2000-1887", by Edward Bellamy
+"Shipwrecks and Commentaries", by Álvar Núñez Cabeza de Vaca
+"The Isle of Pines", by Henry Neville
+"The Purple Cloud", by M. P. Shiel
+"The Federalist Papers"
+"The Autobiography of Benjamin Franklin", by Benjamin Franklin
+"Discourse on Inequality", by Jean-Jacques Rousseau
+"The Social Contract", by Jean-Jacques Rousseau
+"The American Crisis", by Thomas Paine
+"Common Sense", by Thomas Paine
+"Rights of Man", by Thomas Paine
+"Democracy in America", by Alexis de Tocqueville
+"Tao Te Ching", by Lao Tzu
+"Constitution of Kentucky"
+"Meditations", by Marcus Aurelius
+"The Meccan Illuminations ", by Ibn Arabi
+"The Muqaddimah", by Ibn Khaldun
+"The Book of Ingenious Mechanical Devices", by Ismail al-Jazari
+"The Book of Healing", by Avicenna
+"Divan-i Kebir", by Rumi
+"The Vision of Tundale", by Brother Marcus
+"Fear and Trembling", by Søren Kierkegaard
+"Self-Reliance, and Other Essays", by Ralph Waldo Emerson
+"Leaves of Grass", by Walt Whitman
+"The Prisoner of Chillon", by Lord Byron
+"The Last Man", by Mary Shelley
+"Ozymandias, and Other Poems", by Percy Shelley
+"Kubla Khan, and Other Works", by Samuel Taylor Coleridge
+"The Rime of the Ancient Mariner", by Samuel Taylor Coleridge
+"After London", by Richard Jefferies
+"Principal Doctrines", by Epicurus
+"Stalin: The Red Conqueror", by Marianna Martins
+"Turing: Bletchley's Genius", by Twila Salcedo
+"We Will Fight Them: The Life of Churchill", by Jay Warden
+"JFK: From Harvard to Dallas", by Wes John Sawyer
+"LBJ: Texan Titan", by Wes John Sawyer
+"Lives of the Founding Fathers", by Wes John Sawyer
+"Nixon and Watergate", by Wes John Sawyer
+"Reagan: Acting President", by Wes John Sawyer
+"Einstein", by Diana Britt
+"The Folklore of Knox", by Robert John Ellis
+"A Military For the Modern Age", by General John McGrew
+"The New World Order", by General John McGrew
+"Heading for the Heat: From Rosewood Prison to Stardom", by Old Billy Shanklin
+"How The Bojangles Were Made", by Kirsten Wells
+"Moon Madness: The Jerry Jones Story", by Kirsten Wells
+"Sinsilla: The Greatest Metal Band of All Time", by Charisse Mount
+"Steamship Hurricane: An Inside Look", by Maurice Ferraro
+"Singing Through the Pain", by Toni Williams
+"Lemmy in the Land of Npcwhen", by C.S. Lemmon
+"Napoleon's England", by Jonah Woodpigeon
+"Red Europe: A Novel From Another History", by Jonah Woodpigeon
+"The Cuban Missile War", by Jonah Woodpigeon
+"Conmen, Scam Artists and Grifters: A Short History", by Prof. Henriette Stapleton
+"Jackie O: In Her Words", by Brianna Greenwood
+"A Real History of American Witches", by Elise Lutz
+"Female Leaders Throughout History", by Mable Merrick
+"Greatest Speeches of All Time", by Jade Cutler
+"Lincoln: The Kentucky President", by Marie Andrews
+"Suffragettes: Deeds Not Words", by Jerry Leboeuf
+"The Islamic Golden Age", by Robbie Wingate
+"The People's Princess", by Jefferson Christie and Kurt Maples
+"Apocalypse Cow", by Prof. Peter Endsleigh
+"Hidden Research: The Finnegan Insider", by Anonymous
+"Secrets of the Raleigh Incident", by Harold J. Maldonado
+"The Glowing Ohio: Radioactive Waste in Our Water", by Edith Corral
+"The Ozone Hole Hoax", by Sol Wallis
+"What's in the Beef? The Truth About Spiffo's", by Nikki Lugo Redman
+"Catastrophe: How to Stop the Population Explosion", by Dominic Mathews
+"Famine 1985!", by Dominic Mathews
+"Red Ring of Fire: The Coming Pacific Rim Disaster", by Caroline Cochran
+"Alien Astronauts: Mankind's True Origins", by Charles Foreman
+"Do Aliens Control Us?", by Don Beverage
+"True Fortean Tales", by Don Beverage
+"UFOs: A Psychic Connection", by Don Beverage
+"Insider Trading: A Shocking Tale of Corruption", by Margo D. Brinkman
+"Line Go Up: How Insider Trading Destroyed the Market", by Kelli Damico
+"Oil of Lies: The Gulf of Alaska Spill", by Ollie Calhoun
+"Jack the Ripper: A New Theory", by April Thomason
+"The Disappearance of Brenda and Colleen Bush", by Jaclyn Sheill
+"The Murder of Gwen Stahl", by Magdalena Lentz
+"What Happened To Arthur Michaud?", by Gene Michaud
+"DNA: The Future of Investigation", by Dara Hartley, NYPD
+"17 Times Humanity Almost Went EXTINCT", by Brett Gerald
+"History's Worse Epidemics", by Ines Sikes
+"Most Evil People in History", by Ines Sikes
+"The Worst Disasters of All Time", by Pedro Wheatley
+"Armed Cults and Militias: The Threat of the '90s", by Tanya Cochran
+"Red, White and Blown Up", by Dion Wiggins
+"War: The Necessary Evil", by Ollie Luckett
+"The Boy Band Handbook", by Lu Crowe
+"Ethnicity And Conflict", by Scot Monaghan
+"Policing Modern America", by Lt. Harry Scallion
+"America Under Siege", by Judge Matt Hass
+"Conservatives: The Real Liberals", by Judge Matt Hass
+"Liberal Totalitarianism", by Judge Matt Hass
+"Second Amendment, First Right", by Judge Matt Hass
+"Thinking Away Severe Illness", by Josephine Milburn
+"Hypnotism For Anyone", by Gerard Connors
+"Computer Games Lost Our Children", by Coy Ventura
+"Don't Trust Your Doctor", by Lou Grigsby
+"Gospel Truths: How The Bible Can Cure Us", by Elwood Unger
+"Green Tea Cured My Soul", by Jessie Carson
+"Healing Hands: My Story", by Randy Dupree-Johnson
+"Healing Through Jesus", by Elwood Unger
+"Holy Water: God's Medicine", by Herman Chang
+"How an Angel Fixed My Smile", by Chance Prewitt
+"Howling Woman: How Screaming Cured Me", by Aubrey Broussard
+"Secrets of the Surgeons", by Errol Whipple
+"Mind First, Body Second", by Salvador Wyatt
+"Rhino Horn: A Chinese Cure", by Manuel Ivory
+"The Remedies Big Pharma Hides", by Dante Moffitt
+"Surgery Through Your Guardian Angel", by Robert Tan IV
+"The Curing Prayer", by Elwood Unger
+"The REAL Cure for Baldness", by Concepcion Dowling-Lamont
+"Thinking Away Terminal Illness", by Josephine Milburn
+"The Truth About The CDC", by Lou Grigsby
+"Cults and Sects", by Pastor Samuels
+"Build Your Own Robot", by Hassan Stevens
+"Nanomachines: Danger of the Coming Century", by Pablo Gould
+"Solar Flares: An Apocalyptic Danger", by Sarah Book
+"The Coming Pandemic", by Pablo Gould
+"Earthquakes, Volcanoes, and Other Disasters", by Yong S. Honeycutt
+"The Birth of Numbers", by Danny Jacoby
+"America's Natural History", by Judson Burleson-Hoyt
+"The Angels Aren't There", by Heath R. L. Pellegrino
+"The Dark Side of Usenets", by Jared Dotson
+"The Science of Seduction", by Annabell Alonzo
+"Cool Kicks and Flips that Wow the Babes", by Darnell Howard
+"Haunted Knox: Local Ghost Stories", by Colombus Cameron
+"I Think I Know. Do You?", by Edward Stack
+"Louisville Lights: Aliens, or Mass Hysteria?", by Edward Stack
+"The Meaning of Dreams", by Emmanuel Rendon Jr.
+"Bravo Romeo Echo November", by Douglas Novak
+"Papa Alpha Tango", by Douglas Novak
+"Crushed Hope: The Story of My Childhood", by Rosanna Bataglia
+"Stop Cursing, Mommy", by Amalia Joseph
+"A Teenager's Guide to Being a Secret Agent", by Louis John
+"All About SATs", by Lesley Michaels
+"Be Proud of You!", by Wilton Castillo
+"Finding the Perfect College", by Edith Farley
+"Holding Hands and Kissing: A Simple Guide", by Syreeta Wilburn
+"Hot and Cold: A Young Person's Guide to Love", by Marciella Legg
+"Matt's Math Guide For Teens", by Matt Iturbi
+"Mullets and Curtains: A Cool Dude's Hair Guide", by Vicki Robison
+"Preparing For the Future", by Verna Poirier
+"Prom Outfits For Him and Her", by Marva Clevenger
+"Spots and Shaving: What I Wish I Knew!", by Lakesha Guerra
+"Study Less, Study Better", by Lesley Michaels
+"Study Notes From a Straight-A Student", by Reina Locklear
+"Surviving SATs", by Staci Beaver
+"Talking to Other Teens", by Jorge Stahl
+"Lester Thompson's Guide to Life", by Marc Jett
+"The Thompson's Family Annual '92: In 3D!", by Marc Jett
+"Make Up Guide For Girls", by Moira Langford
+"A Trip Through the Forest", by Shayne Gage-Staunton
+"The Life of Franz Kafka", by Josef K. Brod
+"The Life of Ernest Hemingway", by Nicholas Martz
+"The Bronte Sisters", by Kitty Santana
+"Virginia Woolf: A Room of Her Own", by Kitty Santana
+"Dear Sylvia: Her Life in Letters", by Kitty Santana
+"Shirley Jackson: Gothic Master", by Doreen Lindsay-Leigh
+The Bible
+"Ghosts", by Henrik Ibsen
+"The Doll House", by Henrik Ibsen
+"Hurry Up, Godat", by Jim Beckinsale
+"The Importance of Being Earnest", by Oscar Wilde
+"The Night Long Day", by Frank O'Scanlon
+"Door to Door ", by Charles Smith
+"Oedipus Rex", by Sophocles
+"Chicken on a Summer's Day", by Texas V. Victor
+"A Traincar Called Love", by Texas V. Victor
+"Indiscretion", by Karen Taylor
+"Both Sides of the Law", by Karen Taylor
+"The Playboy of the Western World", by J.M. Synge
+"Sing Once More!", by Justine Galloway
+"For Old Time's Sake", by Justine Galloway
+"Mother of Soldiers", by Bertold Brant
+"Montana!", by Brett Saxon and Anthony Goldfarb
+"The Grand Dame", by Anita Hollowhorn
+"Sing Away the War", by Brett Saxon and Anthony Goldfarb
+"Twist!", by Homer N. Williamson
+"Wigs... And More!", by Lauren Valentine
+"America the Coward", by Kelly Brandenburg
+"Middle Class Villains", by Kelly Brandenburg
+"Huddled Masses", by Lauren Valentine
+"The Marriage of Figaro", by Wolfgang Amadeus Mozart
+"La bohème", by Giacomo Puccini
+"Tosca", by Giacomo Puccini
+"The Barber of Seville", by Gioachino Rossini
+"Fidelio", by Ludwig van Beethoven
+"Tristan and Isolde", by Richard Wagner
+"The Ring Cycle", by Richard Wagner
+"Salome", by Richard Strauss
+"Carmen", by Georges Bizet
+"Our Lord, Celebrity", by Daryl King
+"The Modern Arts"
+"Scenic Vistas"
+"Fashions of the World"
+"America's National Parks"
+"Home Decoration"
+"Kentucky in the Old Days"
+"Sports Photography"
+"Cinema: A History"
+"The Renaissance"
+"Delicious Cocktails"
+"World Cities"
+"Incredible Vacation Spots"
+"Cute Critters"
+"Kentucky Sports Bible"
+"Life Under the Sea"
+"Safari"
+"Great Landmarks of the World"
+"Style Icons"
+"Celebrity Style"
+"World Leaders Atlas"
+"The Universe"
+"Photographing the Human Body", by Hans Lott
+"Nudity: An Artistic Guide"
+"The Incredibly Nauseous Butterfly", by Derek Kilkee
+"Find Frank!", by Martin Fenner
+"Find Frank! At the Beach", by Martin Fenner
+"Find Frank! In the Wild West", by Martin Fenner
+"Find Frank! In Britain", by Martin Fenner
+"The Messy Miss", by Sean Harrington
+"The Naughty Mister", by Sean Harrington
+"The Happy Miss", by Sean Harrington
+"The Clumsy Mister", by Sean Harrington
+"The Forgetful Miss", by Sean Harrington
+"The Hungry Mister", by Sean Harrington
+"Spot the Clues", by Ivy Valentine
+"Optical Illusions"
+"Who Stole the Cookies?", by Francis Hyland
+"Nosy Nate", by Nigel and J.C. Oliver
+"Nosy Nate Visits the Zoo", by Nigel and J.C. Oliver
+"Nosy Nate At the Hospital", by Nigel and J.C. Oliver
+100 Billion BC
+Absolute Hooey
+Atom Lizard Awakes!
+Atom Lizard Awakes Again!
+Atom Lizard Destroys Cities!
+Atom Lizard Far-Future Stories!
+Atom Lizard The Dragon King! - Medieval Mayhem
+Atomman - Miniature Mayhem
+Blast Force
+Blast Force Unleashed!
+Blindman's Bluff
+Bloody Axe of Karn the Slayer
+Brat Pen's House of Ideas
+Bravely Into Peril
+Bricklayer
+Bride of The Cactus
+Bruiser
+Bruisers!
+Cactus ETERNAL
+Captain Woof - Canine Pilot!
+Child Detective Tales
+Chuckle
+Commando Raid
+Corpsebound
+Crimes of the Century
+Crypt of Insanity
+Curse Ryder
+Damsels & Dangers
+Danger Horse
+Darkdrive the Sorcerer Car
+Death of the Nightporter
+Dense Alloy
+Dino Trapper
+Dino Trapper VS Atom Lizard!
+Dr. Ape Jr. Gang Explores Space
+Dr. Ape - Science Vigilante
+Dr. Ape Battles Atom Lizard!
+Dr. Werewolf
+Dr. Werewolf & Dr. Ape - Technology Hospital Showdown
+Dr. Werewolf - Full Moon!
+Dr. Werewolf Returns!
+Dracula Hunters
+Dracula Hunters Against Atom Lizard!
+Dracula Hunters vs Queen Vampire
+Drake Steele - Escape From Dracula
+Drake Steele - Escape From The Dracula Hunters
+Drake Steele - Vampire Detective
+Encounter Critical!
+Escape From Peril
+Fall of the Steelman
+Fantasies Of Power
+Farrago
+Faster Than Lightspeed
+Forbidden Experiments
+Franken-Lad
+Franken-Lad & Franken-Mutt
+Freedom Enforcers
+From Out of the Shrieking Mortuary
+Furious Five and Scorpman
+Furious Five - Meltdown
+Futurelords
+Gamma Radiation Child
+Ghost Kids
+Gladiator Adventures
+Gore Ride!
+Gorilla Trucker
+Gorilla Truckers
+Greasy Biker Stories
+Green Hawk
+Gross-Out!
+He-Frankenstein
+Heavy Water
+Hisayo-san - Death is Life
+History Unbelieved
+Holy Witch
+Horseshoecrab!
+Humanman
+Humanman Meets Humanwoman
+Humanwoman
+Iceblaze
+Icky Tales!
+Imbroglio
+Jackie Jaye - Truthseeker!
+John Spiral - Nuclear Kerfuffle
+John Spiral - Spy at Large
+John Spiral - Torpedo Tube Tales
+Jungle Adventure
+Kazusa
+Kentucky Mutants!
+King Redwood
+King Redwood vs. Atom Lizard!
+Kit Sequoia's Two Fists
+Kit Sequoia Meets King Redwood
+Karn The Defeater
+Karn! Relentless!
+Karn The Savage - Sorcerer Slaying Special!
+Karn vs Merlin
+Lasso Lady
+Lasso Lady and Nightporter
+Lasso Lady and Steelman
+Lasso Lady vs. Cthulhu
+Lasso Lady - Fight to the Death
+Maiden Canada
+Mayor Academy
+Metal Spear Quest
+Millipede Kid
+Monster Presidents
+Needleface
+Nightporter 2020
+Nightporter Jr.
+Nightporter vs. Steelman
+Nightporter - Year Zero
+Ninja! Attack!
+Oily Revenger
+Omega Department - Haunted Hargrave
+Omega Department - Mysterious Mantell
+Peacedrivers
+P - Time Hunter
+Plasma Team
+Plasma Woman
+Pluto Man
+Professor Idiot
+Professor Idiot Bungles Again
+PUTRID
+Queen Thunora of Lemuria
+Queen Vampire
+Reanimated Green Berets
+Return of the Nightporter
+Revenge of the Stockbroker
+Riko to!
+RIP Scorpman
+Robobattles
+Robot Unit
+Santa's Secret Adventures
+Saucer Sorcery
+Scorpman and Blindman
+Scorpman and the Z-People
+Scorpman - Dangerville
+Scorpman - The Death of Dee Derry
+She-Frankenstein
+She-Frankenstein & She-Neanderthal - Team Up!
+Shikoku Monogatari
+Shoggoths Attack
+Shoggoths Attack - The Final War
+Shoggoths Attack - The Shoggoth War
+Shonen
+Shooting Irons
+Sidekick Adventures
+Sidekick Avengers
+Sidekick Cemetery
+Solar Calculator
+Soldierman
+Space Warlock
+Star Avengers
+Steelgranny Stories
+Steel-lady
+Steel-lady Goes to Mars
+Steelman Returns
+Steelman vs. Scorpman vs. The Nightporter
+Steelman vs. The Nightporter
+Steelman - Forged in Fire
+Steelman - The Impossible Sun
+Steelwedding
+Stipulator vs. Terminatrix
+Swords & Fireballs
+Tales of Misfortune
+Tales of The Jewel Throne
+Tank-taur!
+Technology Hospital
+Teen Steelman
+Teen Surgeons
+Terminatrix VS Atom Lizard
+The Bee People
+The Cactus
+The Ceres Invasion
+The Crypt of Pain
+The Curtain
+The Crimefighting Dogs
+The Darkest Nightporter
+The Flummoxer
+The Foreman!
+The Furious Five
+The Ghost Brawlers
+The Hyena
+The Impossible Steelman!
+The Incredible Scorpman
+The Leopard - Toothy Tales
+The Magic Hoodie
+The Moderators
+The Moderators - Beyond the Ice Palace
+The Moderators - Oldworld's New World
+The New Risque Adventures of Merlin
+The New Scorpman
+The Omega Department Archive
+The Scavenger
+The Seven Suns
+The Shortchanger
+The Spitfightin' Dames
+The Stipulator
+The Stockbroker - Dead Cat Bounce
+The Stockbroker - New Investments
+The Swordfighting Nurse
+The Pincushion
+The Terminatrix
+The Churl!
+The Thompsons - Herb's New Car
+The Thompsons - Lester Gets In Trouble
+The Thompsons - Marie The Train Driver
+The Uncouth Squad
+The Warlockhammer Of Tanglewood
+Thrilling Dinosaur Stories
+Thunora The She-Neanderthal
+Toddler Police
+Toilet Humor
+True Hauntings
+True Mercenary
+True Ninja History
+ÜMLÄÜT!
+Z-People
+Z-People At the North Pole
+Z-People - Out of Time
+Z-People - The Leopard
+Zoinks!
+Zoinks! - After Hours & Unabashed
+Air and Space News
+American Cyclist
+American Hobbies
+ArtAmerica
+Automobiles Monthly
+Bassline
+Beauty
+Belief
+Blocko Magazine
+Blues 'n' Jazz
+Boink!
+Brief
+Card Games
+Charm!
+Checkmate
+Christians Together
+Cigars & Caviar
+Classic Battles
+CodeWorld
+Collecting
+Compressed Books
+Congress Watcher
+Dark Tales
+Digital Adventure Power
+Drag Kings
+Economy
+Electron
+Elegant
+Elegant Girl
+Everyday Motorist
+Family Caring
+Figary
+Fine!
+Fine Wine Connoisseur
+Flying Saucer Journal
+Football Frenzy
+Forever Living
+Freewheelin'
+Fore!
+GameZ
+Ghostly Hauntings
+Greens
+Gruesome Crime Scenes
+Hey Sir!
+High Flyer
+Hollywood News
+Home Run
+Household Finance
+Improve Your House
+Incredible Heroes
+In Focus
+Inquire
+Jokes & Jokes
+Jump
+Kentucky Driver
+Kentucky Horse Racing
+Kentucky Liberal
+Kentucky Observer
+Kims Tanks and Armor Monthly
+Kirrus Computing
+Kool Kids
+Southern Literary Review
+Louisville Business Review
+Louisville Laughter
+Man's Health
+Markets Monthly
+Me
+Merc!
+Modern Dance
+Modern Trains
+Mossy Rock
+Motorcycle Enthusiast
+Movies Monthly
+National Celebs
+Nature Facts
+Newsday
+Newton
+Numismatics
+Old West Life
+Open Mind
+OSCC Insider
+Parentage
+Paws
+Philately Lately
+Photospread
+Piledriver!
+American Poet
+Police Files
+Proletariat
+Readings Monthly
+Real Estate Investment
+Revelations
+Running Life
+Rock Out
+Screen Shriek!
+Silver Screen
+Sixteen
+Skeptical
+Song and Dance
+Sorbe's
+Sports Stats
+St. Patrick's Journal
+Stock Trends
+Style
+Take a Life!
+Telltale
+The Big Apple
+The Foreign Review
+The Nationalist
+The Wall Street Post
+The World Wars
+Trucking Heaven
+True Crime Stories
+True Serial Killings
+TTRPG!
+Twitching Monthly
+Unpopular Electronics
+Upper Crust
+Up to Eleven
+VHS Enthusiast
+VitimaniaRx
+World Geograph
+World Music
+World Trade
+WWC Insider
+Y
+Your Investment Guide
+Fowl Intentions
+Majestic Big Game
+Reeling-in and Gear
+Trailbeaters
+Watercraft and Bikes
+Unsold Stories
+Brash!
+Pale Gnome
+Andborg
+Future Paleontology
+Hospital Technology
+Labyrinths
+Thresher
+Executive Lounge
+Lifestyle
+Style - Life
+Hiking Footwear
+Backroad
+The Biclops
+T-Power
+Malpractice Insurance Monthly
+Monstrous Trucks!
+Custodial Operator
+Latest Forensics
+Cabin Fever
+Au Naturel
+Scoped
+Forces
+Running 'n' Gunning
+Stand Your Ground
+Big Biceps
+Sprinter
+Alt + F4
+Fire Safety News
+Extinguish!
+Second Amendment
+Today's Builder
+Veteran
+Shorts Illustrated
+Suspects and Witnesses
+Magazine: HunkZ
+Christian Bulletin
+Knox Knews
+Louisville Sun Times
+The National Dispatch
+Muldraugh Messenger
+The Kentucky Herald
+The Louisville Bear
+The Knox Frontline
+Brandenburg Bugle
+The National Dispatch
+The Louisville Student
+Louisville Sun
+The Cincinnati Times
+Bowling Green Post
+Owensboro Outsider
+The Lexington Voice
+Paducah Post
+Kentucky Observer
+National Finance
+Washington Herald
+Wall Street Insider
+The London Post
+The Kentucky Defender
+Evansville Post
+Knox Frontline
+Louisville Student
+May 1993
+June 1993
+July 1993
+June 29
+July 1
+July 2
+July 3
+July 4
+July 5
+July 6
+July 7
+July 9
+July 12
+July 13
+July 14
+July 15
+July 16
+%1 of %2
+%1 from %2
+%1 of %2
+a Pet
+a Family
+a Vacation
+a Christmas Dinner
+a Celebration
+a Party
+a Birthday Party
+an Artwork
+a Get-Together
+Thanksgiving
+a Baseball Game
+a Football Game
+a Soccer Game
+a Basketball Game
+an Ice Hockey Game
+Something Blurry
+Strange Blurry Shapes
+Something Overexposed
+Nature
+Mountains
+a Lake
+Children
+Teenagers
+a Baby
+a Child
+a Room
+an Empty Room
+a Car
+a Vehicle
+Soldiers
+Cops
+Co-workers
+a Meal
+Farm Animals
+a Wild Animal
+Wild Animals
+the Sky
+Clouds
+a Sunset
+a Sunrise
+a Famous Place
+a Landmark
+a Foreign Vacation
+Someone Working
+Someone Sleeping
+a Dead Animal
+Garbage
+Someone Smiling
+Flowers
+a Wedding
+a Wedding Reception
+a Couple in Front of a House
+an Engagement Ring
+a House
+a Building
+a Garden
+a Gun
+Gifts
+a Smiling Couple
+a Person
+a Road
+a Train
+Smiling People
+a Bride
+a Groom
+a Rainy Day
+a Sunny Day
+Someone in Hospital
+Someone Holding a Big Fish
+People Playing Sports
+a Crowd
+Someone Meeting a Famous Person
+a Famous Person
+Someone Playing Music
+Someone in a Strange Outfit
+a Classroom
+a Couple Kissing
+a Landscape
+Someone Sitting
+Someone Standing
+a Prom
+a Dance
+a Large Group of People
+an Old Car
+a Motorcycle
+a Street
+a Politician
+People
+Something Strange
+Something Horrible
+Someone Driving
+a Ship
+a Plane
+People Swimming
+a Smiling Family
+an Outing
+a Picnic
+Trick-or-Treaters
+People in Fancy Dress
+Something Rude
+Someone Using a Computer
+Someone Watching TV
+Someone Playing a Game
+People Playing a Game
+a Dog
+a Cat
+Puppies
+Kittens
+Lambs
+a Cow
+a Horse
+a Group of Horses
+Pets
+Animals
+People Hugging
+Someone Reading
+a Special Event
+a Reunion
+Campers
+Hunters
+People Dancing
+a Beautiful Vista
+People Partying
+a Bird
+Someone Posing with a Gun
+People Posing
+a Group of Students
+Someone Holding a Newborn Baby
+a Religious Service
+an Everyday Object
+Something Boring
+Nothing in Particular
+a Graduation
+a Farmer
+People Hanging Out
+an Elderly Couple
+an Old Man
+an Old Woman
+a Group of People
+Two People
+Three People
+Four People
+a Family with a Child
+a Family with Children
+a View from a Window
+a Cute Animal
+a Finished Project
+an Award Ceremony
+a Ceremony
+a Recital
+a Concert
+a School Play
+Something Spooky
+Something Nice
+People Drinking Together
+People Having a Good Time
+a Political Meeting
+a Political Rally
+a Busy Street
+an Empty Street
+a Religious Leader
+a Leader
+a Boat
+Someone Showing Off
+a Parade
+a Couple Cutting Their Wedding Cake
+Someone Who Clearly Hates Photos
+a Fussy Child
+an Old Lady in Her Best Hat
+Someone With Their Eyes Shut
+a Bride and Groom Exchanging Rings
+Someone Giving a Wedding Speech
+a Neatly Dressed Child
+a Group, With a Person Cut Out
+a Wedding, With a Person Cut Out
+a First Birthday Party
+a Second Birthday Party
+a Third Birthday Party
+a Small Child's Birthday Party
+a Crying Child
+a Laughing Child
+a Child's Birthday Party
+a Teenager's Birthday Party
+a Young Man's Birthday Party
+a Young Woman's Birthday Party
+a Well-Dressed Old Man
+Well-Dressed Old People
+Well-Dressed People
+Children Playing on a Swing
+Children Playing on a Slide
+Children in a Playground
+a Wedding Car Arriving at a Church
+a Horse-drawn Carriage Arriving at a Church
+a Bride Getting Ready For Her Wedding
+a Groom Getting Ready For His Wedding
+Bridesmaids
+Groomsmen
+Someone Proposing
+a Couple Having a Romantic Dinner
+a Couple Having a Romantic Picnic
+Something Too Faded to Make Out
+Something Too Stained to Make Out
+a Young Couple
+a Pair of Teenagers in Love
+a Newly Married Couple Kissing
+a Newly Married Couple Holding Hands
+a Couple Holding Hands
+a Sports Car
+People Waiting in an Airport
+a Sleeping Child
+a Pair of Sleeping Children
+Sleeping Children
+a Couple With a Baby
+a Woman With a Baby
+a Man With a Baby
+a Baby Learning to Walk
+a Crawling Baby
+a Smiling Baby
+a Child Playing Chess
+a Child Playing With a Toy Car
+a Child Playing With a Doll
+Two Children Playing
+a Child Playing With a Toy Rocket
+a Child Playing Dress-up
+Children Playing Baseball
+Children Playing Soccer
+Children Playing Football
+Children Playing Basketball
+Someone Posing with a Big Truck
+Someone Posing with a Motorcycle
+a Child Playing With a Dog
+a Child Playing With a Cat
+Dogs Playing
+People Standing Together Awkwardly
+a Newly Married Couple Dancing Together
+People Dancing at a Wedding
+a Camera-Shy Old Lady
+a Camera-Shy Old Man
+an Embarrassed Old Lady
+an Embarrassed Old Man
+a Darkly-Dressed Teenager
+an Embarrassed Teenager
+a Child Wearing a Uniform
+a Young Man Wearing a Uniform
+a Young Woman Wearing a Uniform
+a Man Wearing a Uniform
+a Woman Wearing a Uniform
+a Beautiful Young Woman
+a Handsome Young Man
+a Lonely-Looking Child
+a Messy Baby
+a Sleeping Baby
+a Baby With a Teddy Bear
+a Baby Playing With Toys
+Two People Kissing
+People at a Barbecue
+People Celebrating Independence Day
+People Celebrating Something
+Wedding Guests
+Grandparents and Grandchildren
+Grandparents With a Grandchild
+a Sleeping Grandfather
+a Sleeping Grandmother
+an Old Couple Dancing
+a Couple Dancing
+a Young Couple Dancing
+a Man on a Bicycle
+a Woman on a Bicycle
+a Group of Cyclists
+a Child Visiting Santa
+a Crying Child Visiting Santa
+Santa Claus
+a Dog and a Cat
+a Puppy
+a Kitten
+a Sleeping Cat
+a Sleeping Dog
+a Sleeping Puppy
+a Sleeping Kitten
+Someone Dressed as a Ghost
+Someone Dressed as a Vampire
+Someone Dressed as a Monster
+Someone Dressed as an Elf
+Someone Dressed as a Cowboy
+Someone Dressed as a Cowgirl
+Two People Wearing Matching Halloween Costumes
+a Family Wearing Matching Halloween Costumes
+a Couple Wearing Matching Outfits
+a Family Wearing Matching Outfits
+a Man Laughing
+a Woman Laughing
+a Couple Laughing
+a Group of People Laughing
+a Bride with a Bouquet
+a Bride Walking Down the Aisle
+an Awkward Young Couple
+Someone Making a Rude Gesture at the Camera
+a Band
+a Teenage Band
+Someone Speaking on a Stage
+Someone Receiving an Award
+Someone Receiving a Large Check
+Someone Cooking
+Someone Doing Carpentry
+Someone Doing DIY
+Someone Working on a Car
+a Fox
+a Deer
+a Wild Bird
+Wild Birds
+a Rabbit
+a Group of Hunters
+a Hunter Posing with Their Kill
+a Raccoon
+an Old Tree
+a Forest
+a River
+the Ohio River
+a Vacation to the Grand Canyon
+a Vacation to New York
+a Vacation to Europe
+a Vacation to Asia
+a Vacation to South America
+a Vacation to Florida
+a Beachside Vacation
+Hikers
+a Vacation to California
+a Vacation to Las Vegas
+a Vacation to Washington D.C.
+People Relaxing on Vacation
+a Vacation to Hawaii
+a Skiing Vacation
+a Vacation to London
+a Vacation to Paris
+a Road Trip
+a Bear
+a Baby with a Puppy
+a Baby with a Kitten
+a Beach Party
+a Snake
+a Hamster
+a Couple Relaxing on a Beach
+a Family Relaxing on a Beach
+People Relaxing on a Beach
+Something Saucy
+a Person in a Compromising Position
+Someone Receiving a Briefcase
+Someone Consuming a Suspicious Substance
+Two People in Bed
+Three People in Bed
+Someone Handing Over an Envelope
+Someone Committing Ill Deeds
+Someone Unclothed
+an Unclothed Couple
+a Group of Unclothed People
+a License Plate
+Some Dubious Documents
+an Illicit Nature
+a Suspicious Person
+a Nervous Person
+Someone Trying to Hide
+a Wanted Fugitive
+a Paternity Test
+a Romantic Nature
+Someone Being Arrested
+a Mugshot
+a Missing Person
+Cash
+a Pile of Cash
+an Article About a Crime
+a Group of People in Bed
+Security Footage
+Someone Receiving a Package
+a Group of Unusual Plants
+Two People Shaking Hands
+a Suspicious Meeting
+a Person with Crosshairs on Their Face
+a Dead Body
+a Car Crash
+Someone Firing a Gun
+a Birth Certificate
+a Death Certificate
+a Marriage Certificate
+a Building on Fire
+a Person Who's Tied Up
+a Suspicious Object
+a Suspicious Group of People
+a Person With Their Face Crossed Out
+Two Men Kissing
+Two Women Kissing
+a Street of Wooden Buildings
+People on a Horse-Drawn Buggy
+a Horse Drawing a Plow
+a Nineteenth Century Family
+a Man
+a Woman
+Louisville
+a Town
+a City
+a Paddle Steamer on the Ohio
+People Sitting Together
+People Standing Together
+People Farming
+a Cowboy
+a Native American
+a Group of Cowboys
+a Group of Native Americans
+a Steam Train
+a Train Station in the Old Days
+a Frontiersman
+a Frontier Family
+a Civil War Soldier
+a Group of Civil War Soldiers
+a Sailing Ship
+a Steamship
+a Homesteader Family
+a Hunter
+a Group of Men
+a Group of Women
+People With an Early Motorcar
+a Civil War Battlefield
+a Fort
+a Military Camp
+a Group of Protestors
+a Group of Suffragettes
+a Group of Abolitionists
+a Group of Prohibitionists
+a Group of Spiritualists
+a Group of Pacifists
+a First World War Soldier
+a Second World War Soldier
+a Korean War Soldier
+a Group of First World War Soldiers
+a Group of Second World War Soldiers
+a Group of Korean War Soldiers
+a Battlefield Nurse
+a Battlefield Medic
+a Big House
+a Small House
+a Cabin
+a Well-Built Cabin
+a Rugged Cabin
+a Gentleman
+a Lady
+People Working in a Factory
+Miners
+People Working
+a Police Officer
+a Typical Western Scene
+a Circus
+a Carnival
+an Outlaw
+a Famous Outlaw
+a Saloon
+Someone's Ancestors
+a Wagon Train
+a Gruesome Scene
+a Cattle Drive
+a Sheriff
+a Busy Market
+a House Being Built
+a Building Being Built
+a Landmark Being Built
+a Horse Race
+a Large Public Event
+a Flood
+a Sports Game
+Immigrants
+a Camp
+a Group of Schoolchildren
+Children Playing
+a Group of Children
+Prisoners
+a Famous Person From a Long Time Ago
+Someone Forgotten
+Immigrants in their Native Dress
+a President
+an Outdated Piece of Technology
+People Dressed Up
+a Séance
+a "Ghost"
+People Playing Baseball
+People Playing Football
+a Teenager
+a Young Man
+a Young Woman
+a Group of Young People
+a Military Officer
+Someone Holding a Very Large Vegetable
+a Man with a Large Mustache
+a Man with a Long Beard
+a Woman with a Huge Hat
+a Group of Schoolboys
+a Group of Schoolgirls
+a Family Having Christmas Dinner
+a Family Celebrating Thanksgiving
+a Loved One
+a Smiling Woman
+a Smiling Man
+a Happy Family
+an Old Couple
+a Soldier
+a Couple
+a Boy
+a Girl
+a Religious Figure
+a Father and Son
+a Mother and Son
+Parents with a Son
+Parents with a Daughter
+a Father and Daughter
+Parents with Young Children
+Parents with Teenagers
+a Mother and Children
+a Father and Children
+a Large Family
+a Family with a Pet
+a Married Couple
+a Man with a Baby
+a Woman with a Baby
+a Family with a Baby
+Children and a Baby
+Children and Babies
+a Deceased Loved One
+Adventure Manager Imagination Rulebook
+Adversary Compendium
+Crater World
+Creature Directory
+Damsels & Dangers
+Fantasies of Power
+John Spiral: Action & Intrigue
+Legends of Ironsand Bog
+Loot Lords: The Tan Goblin
+Metalspear 600K
+Planet Masters
+Planet Masters - Aliens Reference
+Record Sheets for Enchantments and Battles
+Swords & Fireballs
+Trials of Tanglewood
+Vampire Hackers
+Acceptance Letter
+Application Letter
+Bank Letter
+Bill
+Business Letter
+Charity Letter
+Child's Letter
+Condolence Letter
+Employment Letter
+Friendly Letter
+Government Letter
+Invitation Letter
+Legal Letter
+Official Letter
+Overdue Bill
+Rejection Letter
+Resignation Letter
+Romantic Letter
+Rude Letter
+Sad Letter
+Scam Letter
+Thank You Letter
+Threatening Letter
+Letter
+draws
+rolls
+one
+two
+three
+with
+a
+Percentile Dice
+Loser
+Winner
+Space Available
+Eggs: %1
+Your hands need to be empty to collect eggs.
+Grab Eggs
+Grab
+Close Egg Hatch Doors
+Open Egg Hatch Doors
+Egg Laying Boxes
+Coop Roosting
+Clean
+Mating Season
+Too young.
+Too soon to have another baby.
+Baby
+Juvenile
+Juvenile (Weaned)
+Adolescent
+Adult
+Geriatric
+Attitude
+Calm
+Unnerved
+Stressed
+Agitated
+Food Container
+Egg Container
+Display Zone
+Livestock Zone
+Width
+Length
+Total Size
+Invalid Size
+Nearby Livestock Zones
+Size: %1
+No assigned Zone. Will wander.
+Livestock Zone
+Create this zone?
+Set Position
+Animals: 
+Corpses: 
+Dead
+Feeding Troughs: 
+Hutches :
+In hutch
+Available Food: 
+Available Water: 
+Roofed Area: 
+Near river tiles: 
+Animals will not leave their designated Zone as long as it's safe.
+They will leave if too stressed, thirsty, or if zombies are near.
+<CENTRE> <SIZE:medium> Animal Info <LINE> <LINE> <LEFT> <SIZE:small> Animals need a Livestock Zone, created using the "designation" icon on the left. Any zones that touch form a bigger zone. More detailed information can be found on the Zone info panel, and in the Survival Guide. <LINE> <LINE> Build a trough using the Carpentry menu. The trough has to be in the animal's designation zone to work properly. <LINE> More detailed information can be found on the trough info panel. <LINE> <LINE> Add food by placing it in the trough's container. <LINE> Add water in the trough by right clicking it. <LINE> <LINE> Animals get stressed by loud noises, being near zombies, and by people running near them. <LINE> <LINE> Males usually attack each other during their mating season. <LINE> Babies that need milk need access to their mothers.
+<LINE> <LINE> Cow: <LINE> Calves need milk from their mother. <LINE> Mating season is all year round. <LINE> Cows start to produce milk a few days after becoming pregnant. <LINE> You can milk a cow with a bucket. <LINE> When the pregnancy is over, if not milked or the calf does not feed from its mother, the cow will stop producing milk after few days. <LINE> Can eat Hay, Grass, Vegetables, Fruits, and Animal Feed.
+<LINE> <LINE> Bull: <LINE> Calves need milk from their mother. <LINE> Mating season is all year round. <LINE> From adolescence, bulls will fight other bulls. <LINE> Can eat Hay, Grass, Vegetables, Fruits, and Animal Feed.
+<LINE> <LINE> Pig: <LINE> Piglets need milk from their mother. <LINE> Their mating season is September to February. <LINE> Sows start to produce milk a few days after becoming pregnant. <LINE> When the pregnancy is over, if not milked or a piglet doesn't feed from the sow, the sow will stop producing milk after a few days. <LINE> Can eat Hay, Grass, Vegetables, Fruits, and Animal Feed.
+<LINE> <LINE> Boar: <LINE> Piglets need milk from their mother. <LINE> Their mating season is September to February. <LINE> Males don't fight each other. <LINE> Can eat Hay, Grass, Vegetables, Fruits, and Animal Feed.
+<LINE> <LINE> Ewe: <LINE> Lambs need milk from their mother. <LINE> Mating season is September to February. <LINE> Ewes start to produce milk a few days after becoming pregnant. <LINE> You can milk a sheep with a bucket. <LINE> When the pregnancy is over, if not milked or a lamb doesn't feed from the ewe, the ewe will stop producing milk after a few days. <LINE> The ewe starts producing wool from adolescence. <LINE> You can shear an animal that has enough wool with a Shears. <LINE> Can eat Hay, Grass, Vegetables, Fruits, and Animal Feed.
+<LINE> <LINE> Ram: <LINE> Lambs need milk from their mother. <LINE> Mating season is September to February. <LINE> From adolescence, rams will fight other rams. <LINE> Rams start producing wool from adolescence. <LINE> You can shear an animal that has enough wool with a Shears. <LINE> Can eat Hay, Grass, Vegetables, Fruits, and Animal Feed.
+<LINE> <LINE> Hen: <LINE> Hens will go into a hutch at night. Animals inside a closed hutch will be protected from predators. <LINE> Animals will leave the hutch in the morning. <LINE> Chicken lays one egg per day. <LINE> Only a hen that has been fertilized by a cockerel will lay eggs that will hatch. <LINE> Mating season is all year round. <LINE> Can eat Hay, Grass, Vegetables, Fruits, Seeds, Nuts, and Animal Feed.
+<LINE> <LINE> Cockerel: <LINE> Cockerels will go into a hutch at night. Animals inside closed hutch will be protected from predators. <LINE> Animals will leave the hutch in the morning. <LINE> Only a hen that has been fertilized by a cockerel can lay eggs that will hatch. <LINE> Mating season is all year round. <LINE> From adolescence, cockerels will fight other cockerels. <LINE> Can eat Hay, Grass, Vegetables, Fruits, Seeds, Nuts, and Animal Feed.
+<CENTRE> <SIZE:medium> Hutch <LINE> <LINE> <LEFT> <SIZE:small> Chickens will go inside the hutch from night until morning if the doors are opened to allow them to do so. Close the doors once all animals are inside to protect them from predators. <LINE> <LINE> Hutches get dirty over time, and get dirtier quicker with more animals inside. Clean a hutch with Water and a Mop or Towel. A dirty hutch will have a negative impact on its occupants' health. <LINE> <LINE> Hens will lay eggs in the nest boxes inside hutches. If the boxes are full, hens will lay eggs outside.
+<CENTRE> <SIZE:medium> Trough <LINE> <LINE> <LEFT> <SIZE:small> To add food to a trough, place it inside the trough's container. <LINE> To add water, right click the trough, and select "Add Water = "", <LINE> Troughs can only contain food or water, not both. <LINE> <LINE> A trough needs to be placed in a Designation Zone so your animals can find it.
+Horse trailer
+Livestock Trailer
+<CENTRE> <SIZE:medium> Animal Trailer <LINE> <LINE> <LEFT> <SIZE:small> To put an animal inside a trailer, bring it near the rear door and right click the trailer. <LINE> You can also do so with a small animal you are carrying. <LINE> <LINE> The animals can eat from the food container inside a trailer. <LINE> You can also directly feed or give water to an animal inside a trailer by right clicking on the trailer. <LINE> Trailers have a nest box, which chickens will lay eggs inside. <LINE> Each trailer has a total capacity, with each animal adding to this capacity depending on their type and size. <LINE> Animals in trailers will slowly gain stress when the trailer is moving.
+<CENTRE> <SIZE:medium> Livestock Zones <LINE> <LINE> <LEFT> <SIZE:small> An animal needs to be inside a Livestock Zone to stop it from wandering away. <LINE> Click on the Zoning icon in the upper left, click "Add Zone", then drag a rectangle to create a new Zone. Zones that touch will be considered as a single Zone by the animal. <LINE> <LINE> Animals will tend to stay in their designated Zone, but will flee if stressed. To avoid that build an enclosure around the Zone. <LINE> <LINE> Right click on any of a Zone's squares and select "Check Zone" to see its current animals, hutches, food, and other information. <LINE> <LINE> Animals will also recognize roofed areas in their Zone and tend to stay under them during rain.
+Animal Tracks
+Droppings
+Broken Twigs
+Fur
+Grazing Area
+Flattened Plant
+Large
+Small
+Medium
+Deer
+Rabbit
+Tracking
+Wild
+Turkey
+Mouse
+Sheep
+Deer
+Dead Deer
+Cow
+Raccoon
+Pig
+Rat
+Chicken
+Rabbit
+No catch
+Type:
+Species:
+Freshness:
+Less than 12 hours
+Less than 24 hours
+1 to 2 days
+2 to 3 days
+3 to 4 days
+More than 4 days
+Very recent
+Recent
+Last couple of days
+Old
+Direction
+%1 with a Photo of %2
+a Stick Figure
+Stick Figures
+a Tree
+a House with a Family
+a Smiling Sun
+a Family in a Car
+a Family on the Beach
+a Family in a Garden
+a Nice Day
+People Walking
+People Smiling
+People Crying
+Someone Crying
+a Rainbow
+Fireworks
+Christmas
+Butterflies
+Insects
+a Cartoon Character
+Squiggly Lines
+Something Indiscernible
+Hearts
+a Pattern
+a Scary Monster
+a Friendly Creature
+an Angry Teacher
+a Nice Teacher
+a Map
+a Friendly Alien
+a Scary Alien
+an Oddly Proportioned Person
+Grandparents
+Parents
+an Oddly Colored Scene
+Random Crayon Lines
+Random Marker Lines
+Random Lines
+Random Colors
+Spiffo
+the Magical Woodland
+Nothing Much
+a Dead Stick Figure
+Dead Stick Figures
+Stick Figures Fighting
+Random Shapes
+a Weird Face
+a Man's Face
+a Face
+a Woman's Face
+an Angry Man
+an Angry Woman
+an Angry Person
+a Battle
+Weird Faces
+Something Crude
+a Nature Scene
+a Logo
+Text
+a Monster
+a Movie Character
+an Attractive Lady
+a Handsome Man
+a Funny Scene
+a Violent Scene
+Funny Characters
+a Surreal Scene
+a Space Scene
+an Alien
+a Cartoon
+Buildings
+Food
+an Exotic Animal
+Symbols
+Numbers
+Shapes
+a Religious Scene
+Come on %1
+Hey...
+Come on
+Able to mate
+Able to mate in
+Clutch Size
+Small
+Medium
+Large
+Laying Egg Period
+Males will attack other males of the same species.
+Getting stressed from being above ground level.
+Beginning
+Gestating
+Almost Ready
+About to Give Birth
+No
+Yes
+None
+Handful
+A Little
+Moderate
+Abundant
+Not enough
+Baby can't find its mother.
+Need a baby first.
+Do you really want to kill %1?
+%1 Skeleton
+Dead %1
+Bob
+Casey-Jo
+Chris
+Hank
+James
+Janine
+Kate
+Maryanne
+Mysterious Person
+Repair
+Damage
+Undamaged
+Minor damage
+Visibly damaged
+Severely damaged
+Almost broken
+Too damaged, impossible to repair
+Not Thumpable
+Not Repairable
+**Failed to repair object**
+Not Scrappable
+Do you really want to remove "%1"?
+Click and drag to create a Livestock Zone.
+Use the D-pad to select the starting position.
+Use the D-pad to select the ending position.
+Reveal Location on Player Map
+Ben
+Sam
+Toby
+Max
+Lady
+Penny
+Lucy
+Sally
+Rocky
+Prince
+Holly
+Molly
+Bess
+Spot
+Jack
+Orchid
+Orca
+Harry
+Boxer
+Pancho
+Coco
+Charlie
+Bruno
+Mister
+Mr Waffles
+Pancake
+Spiffo
+Jacques
+Boris
+Fluffyfoot
+Freddy
+Furbert
+Bruce
+Goblin
+Scott
+Rex
+Daisy
+Bailey
+Rosie
+Teddy
+Rover
+Ginger
+Shadow
+Ruca
+Vic
+Sandy
+Blossom
+Bubbles
+Buttercup
+Trixie
+Shep
+Polly
+Fifi
+Bella
+Bud
+Buddy
+Beanie
+Blondie
+Ed
+Sid
+Niko
+Jay
+Chronos
+Lovely
+Chocolate
+Coffee
+Spiral
+Larry
+Bagel
+Hazel
+Dylan
+Joker
+Lester
+Mantell
+Hargrave
+Herb
+Ranger
+Scout
+Honey
+Fluffy
+Tiger
+Plonkie
+Snowie
+Mayo
+Marge
+Biscuit
+Cookie
+Muffin
+Pumpkin
+Santa
+Cupcake
+Sweetie
+Flora
+Pike
+Sugar
+Bacon
+Frosty
+Cloud
+Mango
+Pepper
+Avocado
+Rosemary
+Violet
+Primrose
+Lavender
+Gunner
+Nugget
+Dot
+Fudge
+Ted
+Willow
+Sparky
+Princess
+River
+Lulu
+Clover
+Duke
+Louis
+Louise
+Jenny
+Griffin
+Acorn
+Bubble
+Rainbow
+Sammy
+Baby
+Laz
+Rua
+Roman
+Cooper
+Copper
+Silver
+Goldie
+Ruby
+Poppy
+Whiskey
+Brandy
+Misty
+Dude
+Badger
+Ace
+Archie
+Romeo
+Juliet
+Moon
+Luna
+Toffee
+Tommy
+Tammy
+Claude
+Woody
+Laddie
+Madame
+Doctor
+Lily
+Elle
+Maria
+Buck
+Crockett
+Lincoln
+Washington
+Roosevelt
+Yorkie
+Liberty
+Freedom
+Patriot
+America
+Kentucky
+Magnum
+Revolver
+Pistol
+Sniper
+Soldier
+Bullet
+Siren
+Chopper
+Katana
+Laser
+Pointer
+Machete
+Cleaver
+Gravy
+Chaplin
+Rada
+Belle
+Jilly
+Jill
+Moss
+Roy
+Squeak
+Pipsqueak
+Beans
+Nicki
+Katja
+Odin
+Thor
+Whimbly
+Sage
+Zuko
+Bandit
+Kai
+Tia
+Chief
+Cally
+Rodney
+Dakota
+Wally
+Bert
+Berserker
+Puppers
+Mauler
+Lord Puddington
+Pudding
+Milkshake
+Buckshot
+Waterfall
+Terry
+Raspberry
+Strawberry
+Twinkle
+Tinkler
+Joss
+Josh
+Joshie
+Oscar
+Little Gray
+Fraidy
+Pauly
+Mr. Cheese
+the Grand Canyon
+New York
+Europe
+Asia
+South America
+Florida
+Canada
+California
+Las Vegas
+Washington D.C.
+South Africa
+London
+Paris
+Los Angeles
+Kenya
+an African Safari
+Ireland
+England
+Scotland
+Mount Kilimanjaro
+Shanghai
+Beijing
+China
+Hong Kong
+Taiwan
+Mount Rushmore
+Spiffo World
+France
+Berlin
+Germany
+Switzerland
+Austria
+Rome
+Florence
+Venice
+Italy
+Puerto Rico
+Athens
+Greece
+Bermuda
+Monaco
+Australia
+New Zealand
+Sydney
+Brazil
+Rio de Janeiro
+Hawaii
+Honolulu
+Bali
+Indonesia
+Thailand
+Haiti
+Jamaica
+San Francisco
+Aspen
+the Bahamas
+Istanbul
+Turkey
+Tokyo
+Japan
+Spain
+Madrid
+Barcelona
+Malta
+Maldives
+Prague
+Czechoslovakia
+Czech Republic
+Moscow
+Russia
+the Soviet Union
+Ukraine
+Yugoslavia
+Dublin
+Edinburgh
+South Korea
+Seoul
+Gibraltar
+Martha's Vineyard
+the Caribbean
+Montserrat
+Mount Everest
+India
+Calcutta
+Argentina
+Buenos Aires
+Egypt
+Cairo
+the Pyramids at Giza
+Vietnam
+Ho Chi Minh City
+Hanoi
+Mexico
+Tijuana
+New Orleans
+Louisiana
+Iceland
+Alaska
+Toronto
+Vancouver
+Montreal
+Quebec
+Cambodia
+Morocco
+Uruguay
+Costa Rica
+Malaysia
+Saudi Arabia
+Tanzania
+the Forbidden City
+Vatican City
+the Palace of Versailles
+Copenhagen
+Saint Petersburg
+the Taj Mahal
+Niagara Falls
+Killarney
+Yosemite
+the Statue of Liberty
+Portugal
+Lisbon
+Yellowstone
+West Virginia
+the Appalachian Trail
+Pompeii
+Machu Picchu
+the Galapagos Islands
+Mount Rainier
+the Rockies
+the Andes
+the Himalayas
+Mount McKinley
+Mount Williamson
+Monument Valley
+Lake Como
+Lake Garda
+Zion National Park
+Glen Canyon
+Lake Mead
+the Hoover Dam
+the Great Smoky Mountains
+Times Square
+Pisa
+Newcastle
+the Klamath Mountains
+Sierra Nevada
+the Alps
+the Appalachians
+the Great Wall of China
+Mont-Saint-Michel
+Easter Island
+Neuschwanstein Castle
+Victoria Falls
+Buckingham Palace
+Stonehenge
+Newgrange
+Mount Fuji
+Tibet
+Roswell
+Hollywood
+Kingsmouth Island
+Land Between the Lakes
+Texas
+the Alamo
+Nashville
+Tennessee
+Richmond
+Virginia
+Ohio
+Indiana
+Illinois
+Chicago
+Missouri
+Baton Rouge
+Raleigh
+Minnesota
+Milwaukee
+Wisconsin
+Oklahoma
+Cumberland Falls
+the Chevalier Museum
+My Old Kentucky Home Park
+the National Air and Space Museum
+Mesa Verde
+the Everglades
+Brooklyn
+the Bronx
+Manhattan
+Miami Beach
+Cape Cod
+Key West
+Monticello
+the Louvre
+the Uffizi
+Mount Vernon
+the White House
+the Lincoln Memorial
+the Washington Monument
+Pearl Harbor
+Lake Tahoe
+Red Rock Canyon
+Fort Sumter
+Fort Independence
+Route 66
+the Pacific Coast Highway
+San Diego
+Montana
+Colorado
+Maui
+Seattle
+Big Sur
+Boston
+Massachusetts
+Gettysburg
+Mountain Lion Pictures Studio
+Beacon Hill
+Salem
+the Mojave
+Death Valley
+Santa Catalina Island
+Amsterdam
+Joshua Tree National Park
+Venice Beach
+Griffith Observatory
+Alcatraz
+the RMS Queen Mary
+Marengo Cave
+Cleveland
+Monroe Lake
+Monroeville
+Atlanta
+Lake Placid
+Coney Island
+Valley Forge
+Sedona
+Cape Canaveral
+Lake Superior
+Loch Ness
+Lake Lucerne
+the Red Sea
+the Dead Sea
+the Matterhorn
+Miami
+Mont Blanc
+Mount Olympus
+El Capitan
+the Amazon
+the Hagia Sophia
+the Empire State Building
+Jerusalem
+the North Pole
+Lapland
+Finland
+Sweden
+Norway
+Petra
+Ha Long Bay
+Great Barrier Reef
+Antarctica
+Ayers Rock
+the Australian Outback
+Lake Titicaca
+Lake Baikal
+Mongolia
+the British Museum
+Galleria dell'Accademia
+the National Natural History Museum
+the Zócalo
+Golden Gate Park
+Faneuil Hall
+the Colosseum
+Cyprus
+Malibu
+the Cinque Terre
+Philadelphia
+Jamestown
+Ellis Island
+the US Capitol
+Colonial Williamsburg
+Dallas
+the American History Museum
+the National Baseball Museum
+the National Basketball Museum
+the National Football Museum
+the OSCC Hall of Fame
+the Austin Parker Mansion
+Carnegie Hall
+the American Music Hall of Fame
+the National Car Museum
+the American Gun Museum
+Memphis
+the Modern Art Museum
+Singapore
+the Virginia Patterson Museum
+the Frankie Monro Museum
+the Hank Gilman Museum
+the American Media Museum
+the National Art Gallery
+the California Science Museum
+the American WWII Museum
+Liquor License: Twiggy's
+Send to chat
+Write to file
+Build
+Craft
+Cancel
+Cancelling craft will lose any progress.<br>Consumed items will be returned.
+Real time taken:
+Outputs
+Crafting on 
+Manual ingredients
+Required Items
+seconds
+Surface
+Search recipes...
+Tools
+L
+R
+List view
+Has
+Requires
+Level
+Keeps
+You have not learned this recipe.
+You have learned this recipe.
+Has learned:
+No recipes to show.
+Object
+Unit
+Units
+Requires light.
+Requires surface.
+Can craft while walking.
+Must be worn.
+Must not be worn.
+Must be full.
+Must be empty.
+Must not be full.
+Must not be empty.
+Must be damaged.
+Must be undamaged.
+Can be used if frozen.
+Cannot be used if frozen.
+Can be used if rotten.
+Can still be used for crafting if damaged/broken.
+Must be empty.
+Must be a whole instance of the food item.
+Must not be cooked (or burnt).
+Must be cooked (or burnt).
+The handle, haft, or shaft part of the tool or weapon being crafted.
+The head or blade part of the tool or weapon being crafted.
+The primary component of the hafted item being crafted.
+Must have Sharpness that is lower than its condition/head condition. <br> If the condition is too low, the blade must be repaired before it can be sharpened.
+Cannot craft with dull tool.
+May damage tool.
+Slight chance of damaging tool.
+High chance of damaging tool.
+May dull tool.
+%1 with %2
+a Tree
+a Stick Figure
+Stick Figures
+a Kitten
+a Puppy
+a House with a Family
+a Smiling Family
+a Smiling Sun
+a Family in a Car
+a Family on the Beach
+Children Playing
+a Family in a Garden
+a Nice Day
+a Garden
+a Forest
+People Walking
+People Smiling
+People Crying
+Someone Crying
+a Rainbow
+Fireworks
+Christmas
+Flowers
+Butterflies
+Insects
+a Cartoon Character
+Squiggly Lines
+Something Indiscernible
+Hearts
+a Pattern
+a Scary Monster
+a Friendly Creature
+an Angry Teacher
+a Nice Teacher
+a Map
+a Friendly Alien
+a Scary Alien
+an Oddly Proportioned Person
+Grandparents
+Parents
+an Oddly Colored Scene
+Random Crayon Lines
+Random Marker Lines
+Random Lines
+Random Colors
+Spiffo
+the Magical Woodland
+Franklin Valuline
+Race Car
+Race Car
+Race Car
+Race Car
+%1 %2
+Venison
+Beef
+Steak
+Pork
+Pork Chop
+Mutton
+Rabbit Meat
+(Prime Cut)
+(Average Cut)
+(Poor Cut)
+Player Acceptance:
+Zone Acceptance:
+No hutch found in the zone.
+Zone Editor
+Non-PVP
+Safehouse
+ADD ZONE
+RENAME ZONE
+REMOVE ZONE
+Increases your chance of catching a fish, the quality of your catches, and makes your fishing equipment less likely to break.
+Increases your chance of hitting a target with firearms, and of doing extra damage.
+Increases the speed you reload firearms and magazines. Trained by reloading firearms.
+Increases attack speed and damage when using axe-type weapons, and reduces their muscle strain.
+Increases attack speed and damage when using long blunt weapons, and reduces their muscle strain.
+Increases attack speed and damage when using short blunt weapons, and reduces their muscle strain.
+Increases attack speed and damage when using long blade weapons, and reduces their muscle strain.
+Increases attack speed and damage when using short blade weapons, and reduces their muscle strain.
+Increases attack speed and damage when using spear-type weapons, and reduces their muscle strain.
+Decreases the chance of melee weapons being damaged. Trained through melee combat.
+Allows the building of wooden constructions.
+Allows the creation of small wooden objects.
+Allows the creation of more nutritious and delicious food.
+Allows the creation and maintenance of electrical devices.
+Allows the creation of glass and glass objects.
+Allows the creation of small stone objects.
+Allows the creation of better and stronger brick and stone constructions.
+Allows the creation of metal items and objects.
+Increases the effectiveness of vehicle repairs.
+Allows the creation of clay and pottery objects.
+Increases the quality of clothing repairs, and defensive padding of clothes.
+Allows the building of crude metal barricades and objects.
+Increases the available information for crops. Trained by harvesting crops planted yourself.
+Increases the available information for animals and the number of resources harvested from them.
+Increases the quality of meat harvested from animals.
+Increases melee attack speed, and speed and success chance of climbing. Decreases exhaustion rate.
+Increases melee attack damage and knockback and your inventory encumbrance limit. Reduces muscle strain.
+Decreases the noise of your footsteps, whether running, walking, or crouching.
+Increases how quickly you move when in a "combat stance", and decreases footstep noise.
+Increases how quickly you move when running.
+Decreases the distance at which zombies spot you and the sound of your footsteps while crouching.
+Increases the available information for injuries, and the quality of medical treatments.
+Increases the quality of items found using Search Mode, available search categories, and the search radius.
+Increases the available information on wild animal clues found in Search Mode, and allows smaller clues to be found.
+Increases the chances of catching an animal in a trap, and allows better traps to be crafted.
+Default
+Spring
+Early Summer
+Late Summer
+Autumn
+Winter
+DEBUG MENU
+Main
+Dev
+Add
+Apply Changes
+Avg
+Boolean
+Change
+Close
+Disabled
+Enabled
+Exit
+Float
+Load
+Max
+Min
+Options
+Play
+Refresh
+Remove
+Save
+Search
+String
+Copy
+Paste
+General debuggers
+Cheats
+Climate debuggers
+Craft Recipes
+Player's Stats
+Items List
+Fluids
+Entities
+Script Manager
+XUI Debugger
+Recipe Monitor
+Sandbox Settings
+Audio
+IsoRegions
+Zombie Population
+Stash debuggers
+Anim monitor
+Zomboid Radio
+Animation Viewer
+Attachment Editor
+Chunk Debugger
+Global Objects
+Map Editor
+Vehicle Editor
+World Flares
+Global Mod Data
+New UI
+Unit Tests
+Character Debug
+Forget Recipes
+Seam Editor
+General Debuggers
+Game
+Body
+Blood
+Search Mode
+Bullet Tracer Effect
+General Game Options
+Game Speed
+Get the choppah!
+Remove the choppah!
+Stop current weather
+Disable radio/tv broadcasting
+Disable media line registering
+Player Stats and Body
+(morale can only be adjusted when stress > 0)
+(pain and sickness cannot be adjusted manually)
+Hunger
+Thirst
+Fatigue
+Endurance
+Fitness
+Intoxication
+Anger
+Fear
+Pain
+Panic
+Morale
+Stress
+Stress From Nicotine Withdrawal
+Eaten Food Timer
+Time Since Last Smoke
+Boredom
+Unhappiness
+Sanity
+Discomfort
+Wetness
+Temperature
+Cold Damage Stage (Hypo 4)
+Overall Body Health
+Catch a Cold Strength
+Sickness
+Zombie Infection
+Zombie Fever
+Food Sickness
+Calories
+Weight
+Infected
+Fake Infected
+On Fire
+Ghost
+God Mod
+Invisible
+Idleness
+Poison
+Blood on Body, not Clothes
+Zero All
+Add Random
+Bullet Tracer Effect
+Reset To Default
+Start Radius
+End Radius
+Length
+Speed
+Red
+Green
+Blue
+Alpha
+SearchMode Debug
+SearchMode Overlay
+SearchMode Activated
+Debug Icons
+Debug Icons Locations
+Debug Icons Extended Info
+Debug Icons Vision Info
+Debug Icons Vision Radius
+Debug Search Window Info
+General Variables
+Fade Time (Seconds)
+Overlay Configuration
+Target Radius (Ext.)
+Target Radius (Int.)
+Target Gradient Width (Ext.)
+Target Gradient Width (Int.)
+Target Blur (Ext.)
+Target Blur (Int.)
+Target Desaturation (Ext.)
+Target Desaturation (Int.)
+Target Darkness (Ext.)
+Target Darkness (Int.)
+Overlay Overrides
+(Requires Override Tickbox Enabled, Disables SearchMode Targets)
+Override
+Radius (Ext.)
+Radius (Int.)
+Gradient Width (Ext.)
+Gradient Width (Int.)
+Blur (Ext.)
+Blur (Int.)
+Desaturation (Ext.)
+Desaturation (Int.)
+Darkness (Ext.)
+Darkness (Int.)
+Discoveries Possible In This Region:
+Nothing To Find Here.
+Nothing Here
+Urban Area
+Vegetation
+Forest
+Deep Forest
+Birch Forest
+Birch Mixed Forest
+Organic Forest
+Acidic Forest
+Acidic Mixed Forest
+Primary Forest
+Managed Forestry
+Farmland Forest
+Farmland
+Farmland
+Trailer Park
+Road
+Road
+Materials
+Medicinal Plants
+Animals Tracks
+Animals
+Food
+Other
+Firewood
+Stones
+Berries
+Mushrooms
+Insects
+Trash
+Fruits
+Vegetables
+Crops
+Junk
+Weapons
+Ammunition
+Packaged Food
+Clothing
+Medical Items
+Medicinal Plants
+Wild Herbs
+Wild Plants
+Vision Effectiveness
+Search Radius
+Bonus Radius
+Weather Effect
+Darkness Effect
+Clothing Effect
+Movement Effect
+Aiming Bonus
+Crouching Bonus
+Trait and Profession Bonuses
+Foraging Tips
+Click To Show/Hide Tips
+Foraging Tips
+These tips unlock as you level up! Click the (?) icon to show these tips at any time.
+Foraging Skill
+Some items are harder to identify. Your Foraging skill level affects what you can find. Keep leveling!
+Finding Items
+To find items, search areas regularly. Traveling while searching will reveal more items. Avoid walking in circles!
+Visibility
+To find an item you must be able to see it. Moving through trees risks injury. Try searching clearings and paths!
+Darkness
+It is difficult to forage in the dark. Bring a torch to light up the night!
+Situational Awareness
+Check relevant and logical locations for items. For example, Chipped Stones are often found in cracks and potholes on roads!
+Weather
+Fog, snow, clouds, and rain affect your ability to find items. An umbrella helps when searching in the rain.
+Mushrooms
+Mushrooms are most common in forests, and after it rains. The Herbalist skill helps identify safe to eat varieties!
+Berries
+Berries are most common in forests. The Herbalist skill helps identify safe to eat varieties!
+Insects
+Insects can be found everywhere. They are more commonly found at night!
+Sticks and Stones
+Firewood can be gathered in forests, stones are most commonly found on roads!
+Medicinal Herbs
+Healing herbs are more common during, and after, rain in deep forest! A wider range of herbs can be found with the Herbalist skill.
+Categories
+More loot categories become visible on the search window tooltip at higher Foraging levels. You'll become better at spotting unlikelier objects.
+Wild Plants
+Wild fruits and vegetables are most common in vegetation and farmland. Some varieties might only become evident in Winter.
+Wild Crops
+Wild crops are most common in farmland, and all have a chance to be seed-bearing.
+Seasons
+All naturally occurring items are governed by month and season. What you can find depends on the time of year!
+Hover over to view
+Invisible
+Can't be seen or heard by other players.
+God Mode
+Makes you immune to all damage.
+Ghost Mode
+Can't be seen or heard by zombies.
+No Clip
+Move through walls and collision tiles.
+Fast Move
+Fast move: <LINE> Move - arrow keys <LINE> Floor Up/Down - PageUp/PageDown keys
+Timed Action Instant
+Instantly complete all timed actions.
+Unlimited Carry
+Carry an infinite encumbrance.
+Unlimited Endurance
+Never run out of breath.
+Unlimited Ammo
+Never run out of ammo.
+Know All Recipes
+Instantly learn all crafting recipes.
+Build Cheat mode
+Build anything without materials.
+Agriculture Cheat mode
+Enable debug options for crop farming.
+Health panel Cheat mode
+Get exact health statistics on the Health screen, and cure or create injuries.
+Mechanics Cheat mode
+Enables cheats relating to vehicle maintenance.
+Moveable Cheat
+Lets you move anything Moveable object regardless of tools or skills.
+LootZed
+Show distribution list<LINE>Click on container icon in loot menu to show
+LootLog
+Output all loot spawn to console.txt
+Brush Tool
+Place any tile you want.
+Animal Cheat
+Enables cheats for animals.
+Animal Extra Values
+Show extra values for animal testing.
+See All Recipes
+See all recipes while crafting anywhere, not just in an appropriate interface.
+Fishing Cheat mode
+Enables cheat for fishing.
+Can See Everyone
+See all players on the map and in the world.
+Can Hear Everyone
+See all players in the voice chat.
+Zombies Don't Attack.
+Zombies wouldn't attack player.
+Debug Context Menu
+Enables debug context menu.
+Always Day
+Enables permanent daytime for the local player only.
+Climate Control
+Climate
+New fog
+Colors
+Weather
+Puddles
+Other
+Climate floats
+Desaturation
+Global Light Intensity
+Night Strength
+Precipitation intencity
+Temperature
+Fog Intensity
+Wind Intensity
+Wind Angle Intensity
+Cloud Intensity
+Ambient
+View Distance
+Daylight Strength
+Humidity
+Climate colors
+Global Light
+New Fog Color
+Climate booleans
+Is Snow
+Exterior Red:
+Exterior Green:
+Exterior Blue:
+Exterior Alpha:
+Interior Red:
+Interior Green:
+Interior Blue:
+Interior Alpha:
+Climate Colors
+Exterior
+Interior
+Edit
+Night Without Moon
+Night With Moon
+Fog
+Legacy Fog
+New Fog
+Storm Tinted Fog
+Tropical Tinted Fog
+Red-ish Weather
+Green-ish Weather
+Blue-ish Weather
+Purple-ish Weather
+Tropical Weather
+Blizzard
+Dawn
+Day
+Dusk
+Summer
+Fall
+Winter
+Spring
+Bright
+Normal
+Cloudy
+Write Color Config File To User Dir
+Edit color
+The following options are for convenience only.
+They are not included in the configuration saves.
+Fog Intensity
+Render Only One Row
+Render Debug Colors
+Render Current Layer Only
+Color R
+Color G
+Color B
+High Quality
+Enable Locked Editing
+Locked Parameters
+Base Alpha
+Render Every Xth Row
+Render X Rows From Center
+Second Layer alpha
+Top Alpha Height
+Bottom Alpha Height
+Cutout Circle Alpha
+Cutout Circle Radius
+Other
+Min X Offset
+Max X Offset
+Max Y Offset
+Render End Only
+Puddle Control
+Rain
+Wet Ground
+Muddy Puddles
+Puddle Size
+Rain Ripple Intensity
+Forecaster
+WeatherFx Panel
+Player Temperature
+Thermoregulator
+Daily values
+Climate plotter
+Weather plotter
+Thunderbug
+Wind Tick Debug
+Perform simulation test (Current Settings)
+Perform simulation test (Most Dry)
+Perform simulation test (Dry)
+Perform simulation test (Normal)
+Perform simulation test (Wet)
+Perform simulation test (Most Wet)
+Note, may cause a small freeze
+Climate forecaster debugger
+[Today]
+Offset
+Day
+Dawn
+Dusk
+Daylight Hours
+Wind direction
+Wind Speed (KpH)
+Cloudiness
+Min/Max
+Mean
+Day Min/Max
+Day Mean
+Night Min/Max
+Night Mean
+Has Fog
+Fog Strength
+Fog Duration
+Airfront Type (at day start)
+Chance of Snow
+Heavy Rain
+Storm
+Tropical Storm
+Blizzard
+Today's Weatherstage Types
+Stage %1
+Weather Starts
+Weather Overlap: True
+Start Date
+Start Time
+Duration
+Strength
+Front Type
+Cold
+Warm
+Full Weather Pattern
+WeatherFX
+Wind Angle
+Precipitation type
+Debug Bounds
+Climate
+Night Vision Goggles
+Launch Test Flare
+God Mode
+Trigger 48 Hour Storm
+Trigger 48 Hour Tropical Storm
+Trigger 48 Hour Blizzard
+Main
+Metabolic Target
+Base Metabolic Rate
+Real Metabolic Rate
+Body Heat IO Raw
+Body Heat IO
+Body Heat Delta
+Core Set Point
+Core Heat Delta
+Core Rate of Change
+Core Celcius
+Primary Total
+Secondary Total
+Body Resources
+Energy
+Energy Drain Multiplier
+Fluids
+Fluid Drain Multiplier
+Other
+Catch-a-Cold Delta
+Timed Action Mod
+Thermal Damage
+Climate
+Base Air Temperature
+Air & Wind Temperature
+Multipliers
+Simulation Multiplier
+Default
+Metabolic Rate Increase
+Metabolic Rate Decrease
+Body Heat
+Core Heat Expand
+Core Heat Contract
+Skin Celcius
+Stats
+Body
+Catch a Cold
+Nutrition
+Weight
+Read Values
+Up Stream
+Down Stream
+Distance from Core
+Skin Surface
+Is Core
+Insulation
+Wind Resist
+Celcius
+Skin Celcius
+Heat Delta
+Primary
+Secondary
+Clothing Wetness
+Body Wetness
+Body Response
+UI Skin Celcius
+UI Heat Delta
+UI Primary
+UI Secondary
+UI Insulation
+UI Wind Resist
+UI Clothing Wetness
+UI Body Wetness
+UI Body Response
+Climate Values
+Season
+Progression
+Day Mean Temperature
+Weather Strength
+Color Influence
+Weather Color Influence
+Final Color
+Desaturation Value
+Relatively very warm
+Relatively warm
+Relatively slightly warm
+Relatively slightly cold
+Relatively cold
+Relatively very cold
+Extremely cloudy
+Very cloudy
+Cloudy
+Slightly cloudy
+Mostly clear sky
+Extremely windy
+Very strong wind
+Very windy
+Windy
+Slightly windy
+Minor breezes
+Minute
+Hour
+Day
+Toggle
+Night
+Air Mass Daily
+Air Mass
+Front Strength
+Wind Power
+Mean Temperature
+Air Mass Temperature
+Snow Strength
+Weather Noise
+Current Strength
+Rain Threshold
+Precipitation Final
+Wind Noise Base
+Wind Noise Final
+Wind Tick Final
+Craft Recipe Debugger
+Craft Recipes
+Tags
+Test Query
+Icon List
+Tags Debug
+Test
+Toggle View Runtime Object Dump
+Toggle View Script
+Entity Debugger
+Instances
+Scripts
+Options.Entity.DebugUI
+Reload All Entity Related Scripts
+Reload (Save & Load) All Instanced Entities
+Test Save & Load Entity
+Reload Entity From Script
+Script Title
+Subtitle
+View Entity Object Runtime Dump
+View Entity Object Runtime Dump
+View Component Object Runtime Dump
+View Entity Script
+View Entity Script
+View Entity Script
+View Entity Script Runtime Dump
+View Entity Script Runtime Dump
+View Component Script Runtime Dump
+Build Selected Entity
+Fluids Debugger
+Fluid Definitions
+Categories
+Items
+Fluid Mixer
+View Fluid Object Runtime Dump
+View Fluid Script
+View Fluid Script Runtime Dump
+Create Item in Inventory
+Add %1
+Clear All Fluids
+Cannot mix this fluid with existing contents
+Disabled On Client
+Cannot debug mix fluids on client.
+Usage: Enable monitor and craft a recipe.
+Show Recipe
+Enable Monitor
+Options.Tooltip.Attributes
+Save To File
+Logs are saved to:
+Script Types:
+Reload All '%1' Scripts
+View Script
+Open in Test Window
+Open in Custom Test Window
+Reload All XUI Scripts
+Elements:
+Variables:
+System Defined Colors
+Custom Defined Colors
+Animator Debug Monitor
+Toggle Charracter Monitor
+Show Layers
+Show Variables
+Active Nodes
+Anim Tracks
+Show Tick Stamps
+Add Variables
+Key
+Value
+Add Variable
+Edit Variables
+Clear Variable
+Set Variable
+Float Variables
+Selected float: %1 [Min: %2, Max: %3]
+No monitor attached.
+Animal Model
+Seconds:    %1 / %2
+Fraction:    %1
+Frame:    %1 / %2
+Speed Scale:    %1
+Add Model
+Remove From Scene
+Player Model
+Player Animation
+Vehicle Model
+New
+Delete
+Offset
+Translate
+Rotate
+Scale
+Global
+Local
+Audio Debuggers
+Intensity Events
+Threat Status
+FMOD Event Player
+Loop
+Follow Player
+%1 seconds
+volume %1
+%1 ms
+Play
+Stop
+Clear
+Remove all events from the list
+Reload
+Reload media/lua/client/Music/MusicIntensityConfig.lua
+Intensity
+Reload media/lua/client/Music/MusicThreatConfig.lua
+Local player
+Remote player
+Zombie
+Animal
+Dead Body
+Owner
+Position
+Prediction
+State
+State variables
+Animation
+Variables
+Hit
+Desync
+Objects On Square
+Object Details
+Rendering
+Overlay Sprite
+Attached Anim Sprite
+Mod Data
+Sprite Properties
+Details
+Properties
+Collide / Path / Vision
+Nav
+Reachable
+Collision
+Path
+Vision
+Systems
+Global Objects
+System Mod Data
+Global Object Mod Data
+IsoObject Mod Data
+IsoGenerator
+Activated
+Condition
+Fuel
+Connected Locations
+Connected Building
+Cell X
+Cell Y
+Building ID
+Teleport Here
+Square Details
+Unset Selection
+Edit
+Z Level
+Display
+Other
+Recalculate Chunks Surrounding Player
+Open Logs
+Can't do this while dragging a corpse
+Data Files
+Bounds
+Style
+Annotations
+Maps
+Stashes
+Streets
+Lua to Clipboard
+Zoom
+Position
+Draw New Bounds
+Reset
+Snap to Cell
+Snap to Chunk
+Snap to Square
+None
+Line
+Polygon
+Pyramid
+Text
+Texture
+Min Zoom
+Building X
+Building Y
+Place
+Clear
+Filter
+Fill
+Font
+Key
+Value
+File
+Resize to Texture
+World Bounds From Texture
+Scale
+Size Is Locked
+Use World Bounds
+Stretch
+Repeat
+Create Street
+LMB to place points. RMB to finish.
+Edit Street
+LMB to select a street.<br>LMB+Drag to move a point.<br>LMB to insert a point.<br>DEL key to delete the point under the mouse pointer.<br>CTRL+LMB to split a street at the point under the mouse pointer.
+Remove Street
+Removes the currently-selected street.
+Save Streets
+Write streets.xml in the selected map directory only.
+Name:
+Width:
+Newspaper
+Brochure
+Flier
+Spawn
+Reinitialize
+Container is locked.
+Vehicle door is locked, or the lock is broken.
+Vehicle door is closed
+Player already holds this.
+Drop Corpse Into
+Grab Corpse From
+Drop Corpse Into 
+Grab Corpse From 
+Server Statistics
+Toggle Statistics Monitor
+Period
+Last Report
+Update Period
+Server Cell Disc Operations
+Memory
+Used
+Free
+Connections
+IP
+Access
+Username
+Ping
+Player Count
+Teleport
+Governs the floor level you are on. Default 0 (Ground floor)
+Zombie Count
+FPS
+Players
+Incoming Packets
+Outgoing Packets
+Timed Actions
+Run All Tests
+Stop
+Run
+Untested
+Started
+Fail
+Success
+Chassis
+Areas
+Attachments
+Parts
+Passengers
+Physics
+Wheels
+Reload All
+Align To Extents
+Add Box
+Add Sphere
+Add Mesh
+[Debug] Show Range
+Lifetime
+Range
+Windspeed
+Exterior Color
+Interior Color
+Add Flare
+Delete All Flares
+Flare
+Intensity
+Max Lifetime
+Percent
+Lerp
+Dist Mod
+Flare Color
+Final Color
+Clear Zombies
+Set Time To Zero
+Spawn Now
+World Sound (100)
+Teleport Here
+Display
+Effective Population
+Target Population
+Last Repop Time
+Intensity
+Zombies
+Zomboid Radio Debugger
+View Channel Script
+GUID
+Frequency
+Is TV
+Category
+Players Listening
+Has Active Script
+Has Active Broadcast
+Current Script Loop
+Max Loops
+Channel Script Debugger
+Name
+Start Day Stamp
+Start Day
+Loop Min
+Loop Max
+-- Exit Options --
+Script
+Start Delay
+Generate Loot
+Small House
+Medium House
+Large House
+Only Junk
+[DEBUG]
+Main
+UIs
+Players
+Vehicles
+Objects
+Zombies
+Animals
+Teleport Players here
+Remove Item Tool
+Spawn Vehicle
+Add Vehicle
+Remove Vehicle
+Horde Manager
+Show Player Model
+Hide Player Model
+Show Cursor
+Hide Cursor
+Missing 3D Items
+Missing Clothing Items
+Missing Non-Clothing Items
+Debug Interpolation UI
+Debug Player UI
+Tile Picker
+Generate Loot UI
+Running UI
+Spawn Survivor Horde In Chunk
+Attached Items
+Extended Anims List
+Randomized Road Story
+Randomized Zone Story
+Randomized Zone Story Disabled Due To Fence in Vicinity
+Make Noise
+Spawn Points
+Radius
+Remove All Vehicles On Zone
+Get Building Key
+Remove All
+Disable Animal Cheat
+Enable Animal Cheat
+Add Enclosure
+Avatar UI
+Select Area
+Items
+Corpses
+Real Names
+Normal Cars
+Burnt Cars
+Smashed Cars
+Get Key
+Repair
+Spawn At
+Change Spawn Location
+Number Of Zombies (maximum 500)
+Radius
+Height Offset
+Zombie Outfit
+Male Only
+Female Only
+Knocked Down
+Crawler
+Fake Dead
+Fall On Front
+Invulnerable
+Sitting
+Animations Recording
+Ragdolling
+Health
+Remove Zombies
+Remove All Zombies
+Remove Bodies
+On Fire
+Useless
+Start Timer
+Stop Timer
+Restore Endurance
+Roadtrip
+Real Time
+Endurance Used
+Total Distance
+Tiles
+Running Variables
+Base Speed
+Clothing Speed Modifier
+Injuries Speed Modified
+Total Current Speed
+Click on Start Timer to start the trip, and on Stop Timer to stop. <br> When you're done, you should click on Restore Endurance to start from scratch as endurance regenerates over time. <br><br> The total current speed variable is updated only when running/sprinting, so could show incorrectly when idle/walking.
+Allows player to login to server.
+Player get preferential treatment when logging into a full server. The player can also create an unlimited number of accounts.
+Player won't be kicked for lag issues.
+Allows player to switch god mode on and off. Use /godmod or /godmode console command.
+Allows player to toggle their visibility to others. Use /invisible console command.
+Allows player to walk through walls. Option can be enabled by /noclip console command.
+Allows player to a list of all currently connected players and active connections. Use /players and / connections console commands.
+Allows player to instantly teleport to the location of another player. Use context menu option in MiniScoreboard UI or button in Player List window.
+Allows player to teleport to any specific coordinates on the map. Use context menu option in MiniScoreboard UI or button in Player List window.
+Player can view the server options in Admin Panel.
+Player can open normally inaccessible doors.
+Player have access to safehouses that are typically locked.
+Player can always join a server, even if it's full.
+Player can see other players who are invisible.
+Allows player to receive messages sent by players for administrators.
+Allows player to use PVPLogTool in the Admin panel.
+Player can see the statistics and information of other players. Use Player Stats button in Admin Panel.
+Player will not be kicked by the anti-cheat system.
+Player will not be banned by the anti-cheat system.
+Player can't be kicked by other users.
+Player can't be banned by other users.
+Allows player to see other players on the world map.
+Allows player to use MedicalCheats, which are enabled in the AdminPowers window.
+Allows player to execute console commands.
+Player can toggle god mode for all players on the server.
+Player can make other players invisible. Use /invisible command or context menu in MiniScoreboard window.
+Player can enable noclip functionality for everyone on the server. Use /noclip console command.
+Allows the player to teleport any player to any location. Use context menu option in users list UI or button in players list.
+Allows the player to trigger in-game sound events. Use commands /alarm, /gunshot, /thunder, and /chopper.
+Allows the player to start or stop raining events. Use command /startrain, /startstorm, /stoprain, /stopweather, and /thunder.
+Allows the player to add an item to their inventory or other players inventory. Use command /additem and /addkey or items list UI.
+Allows the player to add experience points to themselves or other players. Use command /addxp.
+Player can see all connected network users information
+Player can spawn hordes of zombies at a desired location. Use /createhorde and /createhorde2 console commands.
+Player can create custom storylines or scenarios within the game. Use Randomized Zone Story and Randomized Road Story context menu options.
+Player can kick other players from the server. Use /kick or /kickuser console commands.
+Player can broadcast messages to all players on the server. Use /servermsg console command.
+Player can modify player stats. Use Player Stats button in the Admin Panel.
+Player can modify player body stats. Use Body section from General Debuggers in the Debug Menu panel.
+Player have access to a separate chat channel for administrators.
+Player can make themselves invisible from other players in the Users List window on Steam servers.
+Player role will be displaying above him.
+Player have the ability to ban and unban users from the server. Use commands /banuser, /unbanuser, /banid and /unbanid.
+Player have the ability to modify shared map symbols. Use commands /removemapsymbolsforuser.
+Allows player to add or remove players from the whitelist. Use commands /setpassword, /adduser, /addusertowhitelist, /addalltowhitelist and /removeuserfromwhitelist.
+Player can change the access level of other players on the server. Use command /setaccesslevel.
+Player can create and configure safe houses within the game world. Use context menu and commands /addtosafehouse, /kickfromsafehouse and /releasesafehouse.
+Player can establish areas on the map where PvP combat is disabled. Use Non PVP Zone button in the Admin Panel.
+Allows player to manage factions. Use button in the Admin Panel.
+Allows player to see and manage the list of in-game tickets raised by other players. Use See Tickets button in the Admin panel.
+Player can view the roles and permissions assigned to other players on the server. Use Roles List button in the Admin Panel.
+Allows player to use UnlimitedEnduranceCheats, which are enabled in the AdminPowers window.
+Allows player to use UnlimitedCarryCheats, which are enabled in the AdminPowers window.
+Allows player to use MovablesCheats, which are enabled in the AdminPowers window.
+Allows player to use FastMoveCheat, which is enabled in the AdminPowers window.
+Allows player to use BuildCheats, which are enabled in the AdminPowers window.
+Allows player to use FarmingCheats, which are enabled in the AdminPowers window.
+Allows player to use FishingCheats, which are enabled in the AdminPowers window.
+Allows player to use HealthCheats, which are enabled in the AdminPowers window.
+Allows player to use MechanicsCheats, which are enabled in the AdminPowers window.
+Allows player to use TimedActionInstantCheats, which are enabled in the AdminPowers window.
+Allows player to use UseZombieDontAttackCheat, which are enabled in the AdminPowers window.
+Allows player to use /roll and /card console commands. Also allows to remove vehicles.
+Allows player to add, kick, ban, unban users using console commands.
+Player can change properties or attributes of items in the game world. Use inventory context menu option.
+Allows player to use mini scoreboard in Admin panel.
+Allows player to access detailed server, connections and packets statistics. Use Packet Counts and Show Statistics buttons in Admin panel.
+Allows player to change sandbox options. Use Sandbox Options button in Admin panel.
+Player can view the logs of other players on the server. Use context menu in Users List window.
+Player can add their own entries to logs of other players on the server. Use context menu in Users List window.
+Player can remove entries from logs of other players on the server. Use context menu in Users List window.
+Player can control and alter environmental factors like the weather on the server. Use Climate Control button in Admin Panel.
+Player can view the inventory contents of any other player on the server.
+Allows player to use AnimalCheats, which are enabled in the AdminPowers window.
+Player have access to a console command interface for debugging and testing purposes. Use commands /log and /clear.
+Allows player to spawn and remove zombies. Use Zombie Population button in Debug panel.
+Allows player to spawn vehicles in the game world. Use /addvehicle console command.
+Player can update installed mods within the game. Use /checkModsNeedUpdate command.
+Allows player to remove zombies by console command or set them don't attack player. Use option in Admin Powers window.
+Allows player to see other players regardless of obstacles. Use option in Admin Powers window.
+Player can hear all voice conversations occurring on the server. Use option in Admin Powers window.
+Allows player to use BrushToolManager, which is enabled in the AdminPowers window, and can be activated by button in map context menu.
+Player can save the current state of the game world, preserving changes and progress.
+Player can make themselves invulnerable to damage. Use option in Admin Powers window.
+Allows player to immediately close server. Use /quit console command.
+Player can modify and reload server options on-the-fly. Use commands /changeoption and /reloadoptions.
+Player can reload Lua scripts used by the game server. Use /reloadlua command.
+Checksum verification for Lua files is disabled for player, allowing for potentially unauthorized modifications.
+Allows player to modify and assign roles and permissions to other players on the server. Use Roles List button in the Admin Panel.
+Player have access to a debugging connection with specific permissions. Use commands /debugplayer and /setTimeSpeed.
+Item
+Location
+Item Type
+Add To Zombie
+Remove From Zombie
+This Profession Only
+All Professions
+Change Selected Point To Player's Position
+Remove Selected Point
+Copy All To Clipboard
+Direction
+Zoom
+X Offset
+Y Offset
+Avatar Width
+Avatar Height
+You need to have either door or eggs door open.
+Hutch is full.
+<CENTRE> <SIZE:medium> Farm animals needs a Livestock Zone to know where to stay. <LINE> <LINE> Animals in a Zone will never leave it unless they're stressed, hungry or thirsty. <LINE> <LINE> A fence is needed only to protect them from predators. <LINE> <LINE> If two or more Zones touch, they are considered as one Zone. <LINE> <LINE> Troughs and Hutches should be inside an animal's Zone so the animal can find them.
+Show All Building Qualities
+Designated Zones
+Building
+Sort by:
+Frequently Used
+Recently Used
+Alphabetical (A-Z)
+Sort by most frequently used recipe.
+Sort by most recently used recipe.
+Sort by crafting recipe name.
+Recipe Name
+Required Items
+Output Items
+Search by crafting recipe name.
+Search by all possible ingredient items and tools for each crafting recipe.
+Search by the results of each crafting recipe.
+Crafting
+missing required item(s)
+player is moving
+recipe not learned
+too dark to craft
+requires surface
+Can't craft: 
+Will be used up by recipe.
+Will consume %1 unit(s).
+Will be kept.
+Can perform, due to readable recipe in inventory.
+You have learned this recipe and could perform it with readable recipe in inventory.
+Requires:
+or
+Primitive or better Forge
+Simple or better Forge
+Advanced Forge
+Primitive or better Furnace
+Simple or better Furnace
+Advanced Furnace
+Primitive Kiln
+Advanced Kiln
+Hand-Operated Press
+Pottery Bench
+Pottery Wheel
+Butter Churn
+Large Leather Drying Rack
+Medium Leather Drying Rack
+Small Leather Drying Rack
+Tannin Barrel
+Softening Beam
+Softening Beam
+Spinning Wheel
+Coffee Machine
+Toaster
+Charcoal Burning Barrel or Pile
+Dome Kiln
+Large Plant Drying Rack
+Small Plant Drying Rack
+Stone Quern
+Stone Mill
+Heckle Comb
+Ripple Comb
+Scutching Board
+Loom
+Loom
+Metal Bandsaw
+X Axis
+Y Axis
+Z Axis
+Mode
+Incrementation
+Rotation
+Movement
+Revert
+Largemouth Bass usually prefers minnows and worms. The best bait is a maggots.
+Smallmouth Bass usually prefers minnows and worms. The best bait is a worm.
+White Bass usually prefers leeches and worms. The best bait is a tadpole.
+Spotted Bass usually prefers leeches and worms. The best bait is a crayfish.
+Striped Bass usually prefers minnows and worms. The best bait is a leech.
+Bluegill usually prefers leeches and worms. The best bait is a cricket.
+White Crappie usually prefers minnows and leeches. The best bait is a tadpole.
+Black Crappie usually prefers minnows and leeches. The best bait is a tadpole.
+Redear Sunfish usually prefers insects and leeches. The best bait is a grasshopper.
+Yellow Perch usually prefers insects and leeches. The best bait is a snail.
+Sauger usually prefers leeches and worms. The best bait is a crayfish.
+Bait fish usually prefers insects, plants and worms. Can't be catch by artificial bait.
+Paddlefish has no Preferred bait.
+Aligator Gar usually prefers minnows and flesh. The best bait is a bait fish.
+Muskellunge usually prefers minnows and flesh. The best bait is a bait fish.
+Flathead Catfish usually prefers flesh and worms. The best bait is a dog food.
+Channel Catfish usually prefers flesh and worms. The best bait is a dog food.
+Blue Catfish usually prefers flesh and worms. The best bait is a dog food.
+Freshwater Drum usually prefers plants and worms. The best bait is a dough.
+Walleye usually prefers insects, minnows and leeches. The best bait is a leech.
+Green Sunfish usually prefers insects and worms. The best bait is a worm.
+Bad
+Wind
+Connect to %1
+Test Random Ambient Sound
+Slow Mode Enabled
+Building/Rooms Editor
+Buildings
+Rooms
+Add Building
+Remove Building
+Add Room
+Remove Room
+Add Rectangle
+Remove Rectangle
+Apply
+Remove the selected building?
+%1 with %2 rooms.
+Remove the selected room?
+Apply changes to buildings?
+Set start location
+A building has no rooms.
+A room has no rectangles.
+Use this to let the game know where the different rooms in your player-made buildings are. <LINE> <LINE> Only rooms on the player's current level are shown. <LINE> <LINE> Rooms named 'emptyoutside' represent areas hanging off of exterior walls.
+With a %1
+%1 - Winner %2
+%1 - Loser
+Dev Mode
+%1: %2
+%1 (%2)
+%1: %2 (%3)
+%1: %2 %3
+%1: %2
+%1: %2
+Filming Tools
+Show All Recipes
+Show Animation Text
+Stop Anim Recording
+Start Anim Recording
+Left Click
+Right Click
+Mouse Btn 2
+Mouse Btn 3
+Mouse Btn 4
+Mouse Btn 5
+Mouse Btn 6
+Mouse Btn 7
+Mouse Btn 8
+Left Shift
+Right Shift
+Left Alt
+Right Alt
+Left Control
+Right Control
+Left Command
+Right Command
+Space
+Search...
+Assembly
+Armor
+Blade
+Carving
+Cooking
+Cookware
+Electrical
+Fishing
+Glassmaking
+Knapping
+Medical
+Metalworking
+Packing
+Repair
+Tailoring
+Tools
+Weaponry
+Barricades
+Blacksmithing
+Carpentry
+Debug
+Farming
+Furniture
+Masonry
+Miscellaneous
+Outdoors
+Pottery
+Wall Coverings
+Welding
+Last Time Milked
+%1 %2
+Worn
+ L
+ mL
+Quantity:
+Time Required:
+Force Action
+Favourites
+-- ALL --
+Reload Translations
+Stiffness in %1 (%2)
+(health=%1)
+Acceptance
+Beverage
+Alcoholic
+Hazardous
+Medical
+Industrial
+Colors
+Dyes
+Hair Dyes
+Paint
+Fuel
+Poisons
+Water
+Custom
+Command Console
+Output Log
+Lua Command Line
+Toggle Bleeding
+Toggle Bullet
+Toggle Burned
+Toggle Burn Needs Wash
+Toggle Deep Wound
+Toggle Fracture
+Toggle Glass Shards
+Toggle Infected
+Toggle Scratched
+Toggle Laceration
+Toggle Bite
+Toggle Muscle Strain
+Health Full
+Health Full (Body)
+DisplayCategory
+LootCategory
+#spawn
+<Any>
+<No category set>
+Alarm Clock
+Alarm Clock Clothing
+Animal
+Clothing
+Container
+Drainable
+Food
+Key
+KeyRing
+Literature
+Map
+Moveable
+Normal
+Radio
+Weapon
+WeaponPart
+Author
+ID
+Viewed
+Message
+Overwrite %1?

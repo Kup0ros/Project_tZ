@@ -1,0 +1,2243 @@
+LAST STAND
+OPTIONS
+DEBUG
+CHALLENGES
+SANDBOX
+SURVIVAL
+MODS
+JOIN SERVER
+MULTIPLAYER
+PLAYERS
+INVITE FRIENDS
+RESUME
+QUIT
+Error loading savefile
+This savefile can't be found or is invalid.
+Savefile: %1
+HOST
+Version %1
+Version %1 (Steam)
+Seed: %1
+Invites can't be accepted while playing a game.
+Please return to the main menu before accepting an invite.
+The host must invite you using the Invite Friends screen in-game.\n\n%1
+Your -nosteam client can't join a Steam server.
+The tutorial currently does not work with a controller. <LINE> <LINE> Start the tutorial anyway?
+HOST GAME
+Account username:
+Server name:
+Manage settings...
+Server memory:
+Server has stopped during launch (%1)
+SOFT RESET
+Soft-resetting the server does all these things:\n\nKeeps buildings and constructions.\nRemoves items from containers and on the ground.\nRemoves corpses, zombies and zombified players.\nRemoves blood splatter.\nResets the game clock.\nResets building alarms.\n\nThis can take several minutes.\nSoft-reset the server?
+Soft-resetting the server
+DELETE WORLD
+You are about to delete the server savefile.\nThe whole world will be deleted!\n\nThese folders will be deleted:\n%1\n%2\n\nDelete the world?
+DELETE PLAYER
+This player will be deleted from the database:\n%1\n\nDelete the player?
+START
+ABORT
+Cancelled.  Waiting for the server to exit.
+GAME OPTIONS
+DISPLAY & PERFORMANCE
+USER INTERFACE (UI)
+Pause on Focus Loss
+Pauses the game if the game's window is minimised or alt-tabbed away from.
+Fullscreen
+Display Mode
+Fullscreen
+Borderless Windowed
+Windowed
+Vertical Sync
+Video Memory
+Multi-core
+Lock Framerate
+UI Offscreen Rendering
+Render the UI into an offscreen image at a lower framerate than the rest of the game to improve performance.
+UI Rendering FPS
+The number of times per second the offscreen image of the UI is refreshed.
+Texture Compression
+Compress textures to save graphics card memory. Requires restart after changing.
+Maximum Texture Size
+Limit the maximum size of non-vehicle-model textures.\nLower values use less graphics memory.
+Maximum Vehicle Texture Size
+Limit the maximum size of vehicle-model textures.\nLower values use less graphics memory.
+256
+512
+1024
+2048
+Simple Clothing Textures
+None
+Zombies Only
+Players and Zombies
+Blood, decals, holes and patches are not added to clothing textures. Turning this on saves texture memory and may improve performance.
+Simple Weapon Textures
+Blood is not added to weapon textures. Turning this on saves texture memory and may improve performance.
+Screen Filter
+Specifies texture filtering applied when drawing the scene.
+Linear
+Nearest
+Model Texture Mipmaps
+Use lower-resolution textures on models when zoomed out. This may improve performance but uses more memory. Requires restart after changing.
+Lighting Quality
+Lighting Updates
+Number of lighting updates per second.
+Roof Hiding
+Controls how upper levels of buildings that obscure the player are hidden.<br><br>Yes: Hide upper levels of individual buildings.<br>Looks better, increases memory usage, performs worse.<br><br>No: Hide upper levels of all buildings.<br>Looks worse, uses less memory, performs better.
+Cannot be changed while in game.
+Requires restart after changing.
+Post-processing
+Unsupported by hardware
+Resolution
+Enable Zoom
+Zoom Levels
+Auto-zoom
+Pan Camera While Aiming
+Pan Camera While Driving
+Chat Transparency
+Transparency of the multiplayer chat window when the mouse isn't over it.
+Player 1
+Player 2
+Player 3
+Player 4
+Font Size
+16px
+19px
+26px
+33px
+38px
+Scale with window height
+Context Menu Font
+Inventory Font
+Tooltip Font
+Inventory Container Button Size
+Action Progress Bar Size
+100%%
+200%%
+300%%
+400%%
+Moodle Size
+Show Crafting XP
+Changes the display size of the Moodles
+32
+48
+64
+80
+96
+128
+Scale with font size
+Sidebar Icon Size
+Changes the display size of the sidebar icons on the left
+Clock Format
+Month/Day
+Day/Month
+Clock display size
+Small
+Large
+Clock 24/12
+24-hour
+12-hour
+Fog Quality
+View Cone Opacity
+Legacy (Build 40)
+Language
+KEY BINDINGS
+AUDIO
+Sound Volume
+Music Volume
+Music Library
+Official
+Early Access
+Random
+Music Action Style
+Official
+Legacy
+Current Track
+%1 (%2)
+Flies Volume
+The sound of flies buzzing around corpses.
+Heart Volume
+The two major sounds heard in the normal heart sound like "lub dub". <BR> The "lub" is the first heart sound, commonly termed S1, and is caused by turbulence caused by the closure of mitral and tricuspid valves at the start of systole. <BR> The second sound, "dub" or S2, is caused by the closure of aortic and pulmonic valves, marking the end of systole.
+Jump-scare SFX Volume
+Vehicle Engine Volume
+Vroom! Vroom! VROOM!
+Streamer Mode
+Changes vehicle sirens to avoid copyright claims.
+CONTROLLER
+Check each controller the game should use.
+Reload .config files
+3D Corpses
+RELOADING
+Easy
+Normal
+Hardcore
+Show Rack Progress
+Displays the action progress bar when racking.
+Enable Radio/TV Community Translation
+Dynamic Skybox
+Water Quality
+Puddles Quality
+Dynamic Puddles
+Environment Reflections
+Display 3D Items
+High-resolution Placed Items
+Melee Target Outline
+Highlights melee targets.
+Tiered Zombie Updates
+Improves performance by updating out-of-sight zombies less frequently.
+Show overhead progress bars for all player actions.
+Show Welcome Message
+Restart Project Zomboid to apply changes.
+All
+Ground with Ruts
+Ground Only
+None
+Default language.
+No Radio/TV Community Translation currently available
+Temperature Display
+Celsius
+Fahrenheit
+Video Effects
+Wind Sprite Effects
+Door Shaking on Hit
+Single Context Menu
+Cycle Container Key
+Control
+Shift
+Control+Shift
+Command
+Command+Shift
+Modifier key(s) held down while scrolling the mouse wheel over the inventory or loot lists, to cycle between containers.
+Toggle Map
+Show mod info in item tooltip
+Controller Button Style
+Xbox
+PlayStation
+SteamDeck
+Show the Survival Guide on startup
+Enable left joystick radial menu
+MacOS: Ignore Mouse-Wheel Acceleration
+MacOS: Treat Horizontal Mouse Wheel As Vertical
+Use Physics Hit Reactions
+Automatically unchecked in multiplayer, as ragdolls are not (yet) available in MP.\nDon't forget to toggle them when returning to single player!
+Maximum Active Ragdolls
+Sets the maximum number of concurrent active ragdoll simulations. Lower values may improve performance.
+Keep these screen settings?
+Reverting in %1 seconds.
+SELECT MAP
+Save Name:
+SELECT SPAWN LOCATION
+Random
+Server SpawnPoint Option
+Safehouse
+With Player 1
+With Player 2
+With Player 3
+With Player 4
+SELECT SAVED GAME
+Mods:
+No mods used.
+This savefile has no mods.txt, so it will use all currently-enabled mods.
+Choose Mods...
+You may change which mods this savefile uses. Changing mods now may break your game. Adding or removing maps is not supported.
+Choose player 1.
+NONE
+Open File Location
+Show this savefile's contents on your Desktop.
+MORE...
+FILES
+NEW PLAYER
+Choose a new name for this savefile.  Press the button to rename the folder.
+RENAME FILE
+Disabled in A Really CD DA.
+NEW GAME
+Are you sure you want to delete that save ?
+A map is missing.  Check that the needed mod is installed.
+Mods are missing.  Loading may damage your save. Load anyways?
+Savefile appears to be corrupt.  World Version is zero.
+This savefile is too old to be loaded.
+Please check PZ Steam betas for version 41.50.
+Savefile is from a newer version of the game.
+Savefile World Version: %1 <LINE> Current World Version: %2
+Continuing disabled in A Really CD DA.
+Desura Key:
+Username:
+Purchase Method:
+Desura
+Google Checkout/PayPal
+Password:
+LOG IN
+LOG IN FAILED
+LOGGED IN SUCCESSFULLY
+CUSTOMISE CHARACTER
+SELECT OCCUPATION AND TRAITS
+Forename
+Surname
+Gender
+Body
+Body Type
+Hair
+Hair Type
+Color
+Beard
+Beard Type
+Add Trait >
+< Remove Trait
+Points to Spend
+Negative Trait Offset Points
+Occupation
+Available Traits
+Chosen Traits
+Description
+Cost
+Major Skills
+Clothing
+None
+Top
+Bottom
+Footwear
+You'll need to balance out positive traits with negative traits before playing.
+Voice
+Voice Type
+Voice Pitch
+Voice Preview
+Hue
+Saturation
+Brightness
+Type
+Security Guard
+Construction Worker
+Park Ranger
+Police Officer
+Firefighter
+Rancher
+Custom Occupation
+Mechanic
+Familiar with the maintenance and repair of all vehicle models on the roads of Kentucky.
+Tailor
+Can hotwire vehicles. Bonuses to forcing open doors and windows.
+Sewer
+Vehicle Knowledge
+Has knowledge of common and commercial vehicle models, and repairs.
+Ax-pert
+Keen Cook
+Welder
+Welder
+Can weld foraged metal to create items and barricades.
+Blacksmith
+Can build a stone furnace and work metal.
+Welder
+Can weld foraged metal to create items and barricades.
+Knows cooking recipes.
+Blacksmith Knowledge
+Can use an anvil to create metal items.
+Whittler
+Can carve wood and bone items.
+Mason
+Better at building stone and brick constructions.
+Artisan
+Better at pottery and glass crafts.
+Inventive
+Has lower skill level requirements to research recipes from items or auto learn recipes.
+Crafty
+Increased XP gains for Crafting skills.
+Better at chopping trees.<br>Faster axe swing.
+Handy
+Faster and stronger constructions.
+Thick-skinned
+Lower chance of being scratched or bitten.
+Brave
+Less prone to becoming panicked.
+Speed Demon
+Drives very fast.
+Sunday Driver
+Drives very slow.
+Cowardly
+Especially prone to becoming panicked.
+Clumsy
+Makes more noise when moving.
+Graceful
+Makes less noise when moving.
+Short Sighted
+Smaller view distance.<br>Slower visibility fade.<br>Weapon sights less effective.
+Hard of Hearing
+Smaller perception radius.<br>Smaller hearing range.
+Keen Hearing
+Larger perception radius.
+Eagle Eyed
+Faster visibility fade.<br>Higher visibility arc.<br>Weapon sights more effective at long range.
+Hearty Appetite
+Needs to eat more regularly.
+Light Eater
+Needs to eat less regularly.
+Athletic
+Faster running speed.<br>Can run for longer without tiring.
+Slow Metabolism
+Permanent tendency to gain weight. Starts with High Weight trait.
+Fast Metabolism
+Permanent tendency to lose weight. Starts with Low Weight trait.
+High Weight
+Reduced running speed, low endurance and prone to injury.
+Low Weight
+Low strength, low endurance and prone to injury.
+Very Low Weight
+Very low strength, very low endurance and prone to injury.
+Emaciated
+Low strength, low endurance and prone to injury.
+Out of Shape
+Low endurance, low endurance regeneration.
+Unfit
+Very low endurance and endurance regeneration.
+Nutritionist
+Can see the nutritional values of any food.
+Strong
+Extra knockback from melee weapons.<br>Increased carrying weight.
+Stout
+Extra knockback from melee weapons.<br>Increased carrying weight.
+Puny
+Far less knockback from melee weapons.<br>Extremely small carrying weight.
+Weak
+Less knockback from melee weapons.<br>Decreased carrying weight.
+Resilient
+Less prone to disease.<br>Slower rate of zombification.
+Prone to Illness
+More prone to disease.<br>Faster rate of zombification.
+Agoraphobic
+Gets panicked when outdoors.
+Claustrophobic
+Gets panicked when in small indoor rooms.
+Marksman
+Improved gun accuracy and damage.<br>Quicker reload.
+Night Owl
+Requires little sleep.<br>Stays extra alert even when sleeping.
+Outdoorsy
+Less affected by harsh weather conditions.
+Deaf
+Can't hear sound.
+Fit
+Very High Weight
+Reduced running speed, very low endurance and prone to injury.
+BACK
+SAVE
+NEXT
+PLAY
+DELETE
+NEW
+ACCEPT
+APPLY
+CANCEL
+CLOSE
+INSTALL
+DISCONNECT
+Yes
+No
+Cancel
+High
+Medium
+Low
+Lowest
+CHALLENGES
+SELECT PLAYER
+Played time : %1
+XP : %1
+Are you sure you want to delete that player?
+RANDOM
+RESET TRAITS
+[--Select to load--]
+Save
+Del
+Name:
+Delete "%1"?
+Click to Start
+Start
+Loading
+Possible save corruption. Unable to read save world version from map_ver.bin
+This save version is too old and can not be converted.
+Converting world to new version, this could take some time during the first load of an old save.
+Favorite name
+Server Password:
+Required for all users joining this server. (optional)
+Description (opt)
+Account Username:
+Seen by other players on the server.\nIncluded in the savefile name.
+Account Password:
+Stops others using your account username.\nDo not use an important password.
+You use direct connection. This may make it possible for server administrators to obtain your IP address.
+You use connection via steam relay. This will prevent server administrators from obtaining your IP address.
+Remember password
+Authentification type:
+Password
+Google Auth
+Two factor
+Connection Options
+Use Steam Relay
+Account already exist.
+Username is too short.
+%1 is not allowed as a username.
+Enter the password for %1
+ERASE
+ADD
+QUICK JOIN
+JOIN SERVER
+DELETE
+REGISTER QR
+Send
+Scan QR code and send it to the server
+Close
+QR key registered successfully
+Registration failed. Google key already exists
+Sending key...
+Connecting...
+FAVORITES
+Add Server
+SAVE
+CLOSE
+Server filters
+Please enter a user name.
+Please enter a password for your account.
+Please enter an IP address.
+Please enter a server port.
+A favorite with that name already exists.
+Server version (%1) does not match the client (%2).
+Contacting server...
+Getting Server Info...
+Trying direct connection...
+Trying Steam connection...
+Authorizing with Steam...
+Connecting...
+The server failed to respond
+Failed to establish P2P connection with server
+Already authenticated
+Testing TCP download port...
+Joining game...
+Disconnecting...
+Disconnected
+Wrong server password given
+Your Steam ID is banned
+The host must allow you to join
+Connection Failed
+IP:
+Port:
+Map:
+Local IP:
+Server's LAN IP address (optional)
+Port:
+Name filter
+Sort by:
+Players count
+Ping
+Name
+CONNECT
+FAVORITES
+REFRESH
+REFRESH %1
+FILTERS
+INTERNET
+Add to favorites
+Please enter a username
+Players :
+Version :
+Mods :
+The server is not responding.
+Ping : %1
+Whitelist : On
+Whitelist : Off
+Server queue empty. Connecting.
+Please make your connection to the server
+BACK
+Streamer Mode
+Hides all IP addresses on screen. Turn ON before Streaming to avoid DDOS.
+Remove from Favourites
+Add to Favourites
+Time played
+min
+Last logout
+Add New Account
+Delete account
+Servers: %1 / %2
+EDIT
+DELETE
+CONNECT
+Last Update:
+minutes ago
+Last Wipe:
+%1 days ago
+Today
+Unknown
+Filter...
+Remove server from favorites
+John Smith
+CANCEL
+Account name:
+Username:
+Authentication Type:
+Password:
+Server name:
+IP/Domain:
+Server password:
+Server Connection Queue
+You occupy position %1 in the connection queue
+Player population %1/%2
+No zombie killed on this server today.
+1 zombie killed on this server today.
+%1 zombies killed on this server today.
+No survivor turned into shambling corpses on this server today.
+1 survivor turned into shambling corpses on this server today.
+%1 survivors turned into shambling corpses on this server today.
+No zombie corpses burned on this server today.
+1 zombie corpses burned on this server today.
+%1 zombie corpses burned on this server today.
+Current data: %1:%2
+Temperature: %1 ºC
+Humidity: %1 %%
+Wind: %1, %2 knots, %3 kph
+Calm wind. Smoke rises vertically with little if any drift.
+Direction of wind shown by smoke drift, not by wind vanes. Little if any movement with flags. Wind barely moves tree leaves.
+Wind felt on face. Leaves rustle and small twigs move. Ordinary wind vanes move.
+Leaves and small twigs in constant motion. Wind blows up dry leaves from the ground. Flags are extended out.
+Wind moves small branches. Wind raises dust and loose paper from the ground and drives them along.
+Large branches and small trees in leaf begin to sway. Crested wavelets form on inland lakes and large rivers.
+Large branches in continuous motion. Whistling sounds heard in overhead or nearby power and telephone lines. Umbrellas used with difficulty.
+Whole trees in motion. Inconvenience felt when walking against the wind.
+Wind breaks twigs and small branches. Wind generally impedes walking.
+Structural damage occurs, such as chimney covers, roofing tiles blown off, and television antennas damaged. Ground is littered with many small twigs and broken branches.
+Considerable structural damage occurs, especially on roofs. Small trees may be blown over and uprooted.
+Widespread damage occurs. Larger trees blown over and uprooted.
+Severe and extensive damage. Roofs can be peeled off. Windows broken. Trees uprooted. RVs and small mobile homes overturned. Moving automobiles can be pushed off the roadways.
+Calm
+Light Air
+Light Breeze
+Gentle Breeze
+Moderate Breeze
+Fresh Breeze
+Strong Breeze
+Near Gale
+Gale
+Strong Gale
+Whole Gale
+Storm Force
+Hurricane Force
+There's no fog
+There's medium fog
+There's medium heavy fog
+Season: Spring
+Season: Summer
+Season: Late Summer
+Season: Autumn
+Season: Winter
+Moon Phase: New
+Moon Phase: Waxing crescent
+Moon Phase: First quarter
+Moon Phase: Waxing gibbous
+Moon Phase: Full
+Moon Phase: Waning gibbous
+Moon Phase: Third quarter
+Moon Phase: Waning crescent
+[local]
+Clear
+Chest Hair
+Stubble
+Skin Color
+Ok
+Last played:
+World version:
+Maps:
+Loading Lua
+Loading Scripts
+Loading Clothing
+Loading %1 texture pack
+Loading models and animations
+Press any key to assign to "%1".\nYou can also use Shift, Ctrl or Alt modifier.\nOr press one of these buttons:
+The key %1 is already assigned to "%2".\nChoose what to do with "%2":
+Assign No Key
+Reset To Default
+Keep Both
+Reload Difficulty
+Reloading handguns refills the weapon provided there is ammunition available.
+Reloading handguns ejects or inserts a magazine. The magazine must be reloaded separately.\nWeapons must be racked before firing to ensure a round is chambered.
+Reloading handguns ejects or inserts a magazine. The magazine must be reloaded separately.
+RECOMMENDED
+%1 (CURRENT)
+3D Models
+None
+Player Only
+Player
+All
+NOT SUPPORTED BY HARDWARE
+Large
+Medium
+Small
+Options were changed.  Apply the changes?
+Blood Decals
+Corpse Shadows
+Automatically drink water when thirsty
+Leave key in ignition
+Auto walk to clicked container
+When enabled, you will automatically move to a clicked container if it is close
+Auto reveal print-media map locations
+Mark locations on the world map after reading a brochure or flier.  When disabled, locations are marked after clicking a button in the brochure or flier window.
+Iso Cursor Visibility
+Show Mouse Cursor While Aiming
+By default, the mouse cursor is hidden when the Iso Cursor is visible.
+None
+10%%
+20%%
+30%%
+40%%
+50%%
+60%%
+70%%
+80%%
+90%%
+100%%
+Borderless Window
+Requires restart after changing.
+Lock Cursor to Window
+Keep the mouse cursor inside the window. When enabled, the system cursor is hidden and the game renders its own cursor.
+Resume normal speed when timed actions complete
+Pause game when viewing map
+Single Player mode only
+Shoulder Button Container Switching
+Left Button: Inventory, Right Button: Loot
+Left Button: Up, Right Button: Down
+Left + D-pad: Inventory, Right + D-pad: Loot
+Animal Radial Menu
+Sneak
+Sit On Ground
+Forward
+Backward
+Left
+Right
+Aim
+Toggle %1 key to Aim
+Shove/Stomp
+Rack Firearm
+Manual Floor Attack
+Reload Weapon
+Sharpen Weapon
+Run
+Interact
+Rotate Building
+Toggle Mode
+Sprint
+Cancel Action
+Change Graphics
+Toggle UI
+Toggle Crafting UI
+Toggle Building UI
+Main Menu
+Toggle Inventory
+Toggle Skill Panel
+Toggle Health Panel
+Toggle Clothing Protection Panel
+Toggle Info Panel
+Toggle Moveable Panel Mode
+Audio
+Toggle Music
+Take Screenshot
+Toggle Survival Guide
+Display FPS
+Pause
+Normal Speed
+Fast Forward x1
+Fast Forward x2
+Fast Forward x3
+Pan Camera
+Zoom In
+Zoom Out
+Equip/Unequip Handweapon
+Equip/Unequip Firearm
+Equip/Unequip Stab weapon
+Equip/Turn On/Off Light Source
+Drop Both Held Items
+Drop Primary Held Item
+Drop Secondary Held Item
+Drop Worn Bag
+Drop Held Items And Worn Bag
+Let Go of Rope Being Climbed
+Grab Corpse
+Toggle Safety
+Toggle Chat
+Alt Toggle Chat
+Switch Chat Stream
+Shout
+Toggle Lua Debugger
+Toggle Lua Console
+Toggle God Mode and Invisible
+Toggle Models Enabled
+Toggle Animation Text
+Toggle Old Renderer
+Translated by
+Player Control
+Combat
+UI
+Hotkeys
+Multiplayer
+NPC Interaction
+Debug
+Vehicle
+Start Vehicle Engine
+Brake
+Cruise Control
+Toggle Vehicle Headlights
+Vehicle Heater
+Vehicle Info
+Vehicle Radial Menu
+Switch Seat
+Walk To
+Attack/Click
+Last Update:
+Users:
+Log as:
+DONE
+Put your mods in
+Get Mods here!
+Click to open this mod's page in your web browser
+ID: %1
+Location:
+Requires:
+SELECT MODS
+Enable
+Disable
+Enabled
+Disabled
+Options...
+This mod requires game version %1 or newer.
+This mod doesn't work with game versions newer than %1.
+Click this button to open the Indie Stone Mods forum in your web browser.<br>There are more mods available in the Steam Workshop.
+ABOUT MODS
+Mods are created by members of the Project Zomboid community. <BR> Mods created for earlier version of the game may not work with newer versions.  This is especially true when playing the "Unstable" beta branch. <BR> If you encounter bugs playing Project Zomboid, please try playing a game without using any mods before reporting issues on our forums.
+SANDBOX OPTIONS
+Kick
+Invisible
+God Mode
+Ban IP
+Ban
+Teleport
+Mute
+Unmute
+Voice Mute
+Voice Unmute
+CLOSE
+%1 connected
+Steam Name: %1
+Steam ID: %1
+Ping: %1 ms
+WARNING: SERVER HAS PORT %1 CLOSED. PERFORMANCE MAY BE SEVERELY AFFECTED
+THESE ARE THE END-TIMES
+THERE WAS NO HOPE OF SURVIVAL
+THIS IS HOW YOU DIED
+BEGINNER
+Fast Healer
+Recovers quickly from injuries and illness.
+Fast Learner
+Increased XP gains.
+Fast Reader
+Takes less time to read books.
+Adrenaline Junkie
+Moves faster when highly panicked.
+Inconspicuous
+Less likely to be spotted by zombies.
+Wakeful
+Needs less sleep.
+Cat's Eyes
+Better vision at night.
+Organized
+Increased container inventory capacity.
+Low Thirst
+Needs less water to survive.
+Self Defense Class
+First Aider
+Angler
+Gardener
+Runner
+Slow Healer
+Recovers slowly from injuries and illness.
+Slow Learner
+Decreased XP gains.
+Slow Reader
+Takes longer to read books and other literature.
+Sleepyhead
+Needs more sleep.
+Conspicuous
+More likely to be spotted by zombies.
+Disorganized
+Decreased container inventory capacity.<br>Affects world containers and bags, but not your main inventory.
+High Thirst
+Needs more water to survive.
+Illiterate
+Cannot read any books or in-world text.
+Restless Sleeper
+Slow loss of tiredness while sleeping.
+Reluctant Fighter
+Decreased combat XP gains.
+Thin-skinned
+Higher chance of being scratched or bitten by zombies.
+Tinkerer
+Target Shooter
+Dextrous
+Transfers inventory items quickly.<br>Faster rope climbing speed, and less chance of falling.<br>Faster weapon shouldering time.
+All Thumbs
+Transfers inventory items slowly. Can't craft anything while walking.<br>Slower rope climbing speed, and higher chance of falling.<br>Slower weapon shouldering time.
+Desensitized
+Far less prone to panic. <br>Ignore discomfort.
+Brawler
+Baseball Player
+Hiker
+Hunter
+Gymnast
+Weak Stomach
+Higher chance to have food illness.
+Iron Gut
+Less chance to have food illness.
+Fear of Blood
+Panic when performing first aid on self.<br>Cannot perform first aid on others.<br>Gets stressed when bloody.
+Short of Breath
+Faster endurance loss.
+Former Scout
+Start fires faster.
+Carpenter
+Burglar
+Chef
+DIY Expert
+Farmer
+Fishing Guide
+Doctor
+Blacksmith
+Veteran
+Lumberjack
+Nurse
+Fitness Instructor
+Burger Flipper
+XP boost for %1
+Big XP boost for %1
+Huge XP boost for %1
+Use free trait points to make a custom build for your character.
+Show Ping
+Electrician
+Can operate generators.
+Engineer
+Can make traps and explosives.<br>Can operate generators.
+Ah, we see you were infected quite recently. <LINE> <LINE> Do you want a tutorial, before the inevitable occurs?
+TUTORIAL
+SOLO
+JOIN
+Survival
+The full Project Zomboid experience. Hardcore and not for the faint of heart.
+Challenge
+Survive for as long as you can in fearsome (and unlikely) circumstances.
+First Bite
+Your first taste of the Zomboid world. Life here is a little less harmful.
+Custom Sandbox
+Customize your very own zombie apocalypse! Die in just the way you want...
+Press on controllers in-game to add co-op players.
+CONTINUE
+INVITE FRIENDS
+%1 invited!
+Allow
+Deny
+INVITE
+ALLOW
+DENY
+Offline
+Online
+Busy
+Away
+Snooze
+Looking to Trade
+Looking to Play
+Unknown
+WORKSHOP
+Choose item directory
+Put your content for each item in a separate directory here:
+Edit item details
+Title:
+Description:
+Edit description...
+Edit item description
+Tags:
+Edit tags...
+Edit item tags
+Visibility:
+Public
+Friends Only
+Hidden
+Unlisted
+Open Steam Overlay to this item
+Preview image:
+New or existing item?
+The workshop ID for this item is unknown.
+This is a new workshop item.\nCreate this item with a new workshop ID.
+This is an existing workshop item I want to update.\nLet me enter the workshop ID.
+Enter item's workshop ID
+Workshop ID:
+Prepare to publish item
+A new workshop ID will be created
+Edit Change Notes
+Edit Change Notes
+Upload to Steam Workshop now!
+By submitting this item, you agree to the
+workshop terms of service
+Publishing item to Steam Workshop
+Errors in item
+Steam Workshop
+Open Steam Overlay to Spiffo's Workshop
+Open Steam Overlay to items I created
+View subscribed items
+Create and update items
+An unexpected I/O error has occured.
+There is no Contents/ folder in the folder you chose.\nAll the files and folders to upload must be inside a folder called Contents/.
+There are unrecognized folders in your Contents/ folder.\nThe following folders are the only ones permitted in Contents/:\n%1
+There are unrecognized files in your Contents/ folder.\nOnly folders are allowed in Contents/.
+Your item contains file types that are not allowed.\nThe following file extensions are not permitted:\n%1
+Your map is missing a map.info file.
+Your map.info file is invalid.
+Your mod is missing a mod.info file.
+Your mod.info file is invalid.
+Files are not allowed in the Contents/mods/ folder.\nOnly mod folders are allowed in Contents/mods/.
+Your Contents/ folder is empty.\nAt least one file or folder must be inside.
+Your Contents/mods/ folder is empty.\nAt least one mod folder must be inside.
+There is no preview.png file in the folder you chose.\nA 256x256 PNG preview image is required for all workshop items.
+The preview.png file must be no larger than 1000KB.
+The preview.png file must be exactly 256x256 pixels in size.
+The preview.png file could not be read.\nThe format appears to be invalid.
+Server Workshop Items
+The server you are joining requires these Steam Workshop items:
+Error: %1
+SubscribeItem() call failed
+DownloadItem() call failed
+GetItemInstallTimeStamp() call failed
+Workshop item version is different than the server's
+Possibly the server's version is outdated, requiring the server to be restarted.<br>If your version is outdated, try restarting Steam to get the latest version.
+Unknown item state
+Error subscribing to workshop item
+Error downloading workshop item
+File Size %1 MB
+Not Subscribed
+Downloading
+Update Required
+Installed
+Error
+Herbalist
+Can find medicinal herbs and craft medicines and poultices from them.
+Bushcrafter
+Can find medicinal herbs and craft medicines and poultices from them, and make simple stone and bone tools. <br> Start fires faster.
+Test Controller:
+Axis %1:
+Buttons:
+Directional pad:
+X:
+Y:
+<None>
+Tutorial
+The first place to go for all freshly-infected Project Zomboid survivors...
+Scenario
+Starting Conditions
+Initial Infection
+Starting Date: 9th July 1993 <LINE> <LINE> Training scenario for new Survivors. <LINE> <LINE> [NON-CANON] Small horde, recently infected zombies with reduced senses and limited migration.
+Easy
+XP Multiplier: x2 <LINE> Character Survival Needs: Very Low. <LINE> Inventory: Baseball bat, Saw, Schoolbag, Hammer, Water and Food.
+The First Week
+Starting Date: 9th July 1993 <LINE> <LINE> How it Begins. <LINE> <LINE> Moderate horde and unlooted homes. Water and electricity available for a limited period.
+Normal
+XP Multiplier: x1.5 <LINE> Character Survival Needs: Low. <LINE> Inventory: Baseball bat, Schoolbag, Hammer, Water and Food.
+Six Months Later
+Starting Date: 9th December 1993 <LINE> <LINE> How it Ends. <LINE> <LINE> Large horde, ransacked homes and an overgrown game world. Water and electricity shut off.
+Hard
+XP Multiplier: x1.2 <LINE> Inventory: Water and Food.
+Survival
+Starting Date: 9th July 1993 <LINE> <LINE> The Hardcore Experience. <LINE> <LINE> Huge horde, high stakes and death at every turn. How long can you survive?
+Hardcore
+XP Multiplier: None <LINE> Inventory: Nothing.
+Custom Sandbox
+Choose your own zombie apocalypse. A horde of custom options that impact the world, the undead and much more.
+Challenges
+Attempt to survive a variety of difficult and unique challenges on the Knox Country map.
+Some challenge maps have been temporarily disabled while we work on improving them.
+Please select a difficulty level to continue.
+Mods
+Choose Mods...
+LOAD
+Show Servers Running Different Versions
+Show Empty Servers
+Show Whitelist Servers
+Show Password Protected Servers
+Show Vanilla Servers
+Show Modded Servers
+Show Full Servers
+<H1> PUBLIC SERVICE ANNOUNCEMENT <BR> <TEXT> <IMAGECENTRE:media/ui/spiffoWarning.png> <LINE><LINE> <CENTRE> <SIZE:large> Servers with over 32 players will potentially result in poor map streaming and desync. Proceed with caution. <LINE><LINE> <CENTRE> <SIZE:large> Please be understanding while we improve, fix and polish. <LINE><LINE>
+You are about to connect to:
+Connect
+Joining Co-op Game
+Server Invite
+Connect To Server
+Connect To Host
+Server Name:
+Server IP:
+Username:
+Reminder: This Steam client can only connect to Steam servers.<br>Connecting to a LAN or WAN server requires the server's public IP.
+Reminder: This non-Steam client can only connect to non-Steam servers.
+Enter google auth code:
+Send
+Ambient Volume
+Difficulty
+Unknown host
+Access denied
+User is already connected to the server
+Connection to the server was lost
+You are banned from this server
+You are banned from this server. Reason: %1
+Wrong server password given
+Client version (%1) does not match server version (%2)
+The server is full
+Invalid username given
+Username contains non-Ascii characters.
+Unknown account username given
+An account password is required
+An account with that username already exists
+Wrong username or password given
+No more accounts may be created for this client
+Failed connection to TCP download port %1
+Error getting Workshop item details
+Mod "%1" is not installed
+Connection queue was not found. Client could not be registered.
+Your ping is too high for connection to this server.
+Error loading player profile.
+Malformed packet or suspicious activity was detected.
+You have been banned from this server.
+You have been banned from this server for the following reason:
+You have been kicked from this server.
+You have been kicked from this server for the following reason:
+Sorry, an unexpected error occurred.
+The following file may contain useful information about this error:
+Press Escape or the left mouse button to exit the game.
+Failed to download map from the server.
+You have been kicked because your game files do not match the server's.
+Timed out waiting for the server to respond.
+MANAGE SERVER SETTINGS
+CREATE NEW SETTINGS
+EDIT SETTINGS: %1
+DUPLICATE SETTINGS: %1
+RENAME SETTINGS: %1
+DELETE SETTINGS: %1
+EDIT SPAWNPOINTS FILE: %1
+Create New Settings
+Edit Selected Settings
+Duplicate Selected Settings
+Rename Selected Settings
+Delete Selected Settings
+Settings saved in %1
+Enter a name for the new settings:
+These files will be created:
+Enter a name for the copy of the settings:
+These files will be affected:
+DUPLICATE
+REMOVE
+Enter a new name for these settings:
+RENAME
+will be deleted
+Workshop items used by this server:
+Add an installed Workshop item to the list:
+The server will install Workshop items when starting. Clients will be prompted to install Workshop items when joining the server.
+Add another Workshop item by ID to the list:
+Type a Workshop item ID, then hit Enter.\nUse this for Workshop items you haven't installed.
+Mods used by this server:
+Add an installed mod to the list:
+Clients will need these mods to join.
+Add another mod by ID to the list:
+Type a mod ID, then hit Enter.\nUse this for mods you haven't installed.
+Maps used by this server:
+Add an available map to the list:
+Maps from the game and chosen mods are shown here.
+Add another map to the list:
+Type a folder name, then hit Enter.
+Move Up
+Maps closer to the top of the list have higher priority than maps lower down. If two maps overlap in the game world, areas of the higher-priority maps will be used.
+Move Down
+Remove
+Professions:
+Spawn points for the selected profession:
+Add a profession:
+Professions not in the list above will use Unemployed spawnpoints. Professions from the game and active mods are shown here.
+Add another profession:
+Type a profession keyword, then hit Enter. Use this for custom mod professions.
+Add a spawn point:
+Type x,y,z world coordinates, then hit Enter.
+There must be at least one spawnpoint for the Unemployed profession, which is used as the default when a player's profession isn't in the list.  Other professions in the list must have at least one spawn point.
+Backups
+Details
+Steam
+Steam Workshop
+Map
+Spawn Regions
+Mods
+Players
+Admin
+Fire
+PVP
+Loot
+War
+Faction
+Safehouse
+Chat
+RCON
+Discord
+UPnP
+Other
+Vehicles
+Voice
+Add Region
+Remove Region
+Edit File
+Files in media/maps/ or other folders may not be edited.
+The filename must end with "spawnpoints.lua".
+Presets
+List of presets:
+Apply Preset
+Governs whether players bump (and knock over) other players when running through them.
+Default starting port for player data. If UDP, this is this one of two ports used.
+Name of the server displayed in the in-game browser and, if applicable, the Steam browser
+Description displayed in the in-game public server browser. Typing \n will create a new line in your description
+Shows the server on the in-game browser. (Note: Steam-enabled servers are always visible in the Steam server browser)
+Clients must know this password to join the server. (Ignored when hosting a server via the Host button)
+Game time stops when there are no players online
+Toggles global chat on or off.
+The first welcome message visible in the chat panel. This will be displayed immediately after player login. you can use RGB colours to chance the colour of the welcome message. You can also use < LINE>, without the space, to create a separate lines within your text. Use: \<RGB:1,0,0> This message will show up red!
+Enter the mod loading ID here. It can be found in \Steam\steamapps\workshop\modID\mods\modName\info.txt
+Enter the foldername of the mod found in \Steam\steamapps\workshop\modID\mods\modName\media\maps\
+Maximum number of players that can be on the server at one time. This excludes admins.<br>WARNING: Server player counts above 32 will potentially result in poor map streaming and desync. Please advance with caution.
+Ping limit, in milliseconds, before a player is kicked from the server. (Set to 0 to disable)
+Toggle fire spreading between tiles. True means it will not spread. (Zombie fire spread not impacted)
+All forms of fire are disabled - except for campfires
+If checked, every time a player dies a global message will be displayed in the chat
+If checked, every time an animal dies a global message will be displayed in the chat
+The port for the RCON (Remote Console)
+RCON password (Pick a strong password)
+Enables global text chat integration with a Discord channel
+Discord bot access token
+The Discord chat channel name
+The Discord logs channel name
+The Discord commands channel name
+The Slack incoming webhook URL
+List Workshop Mod IDs for the server to download. Each must be separated by a semicolon. Example: WorkshopItems=514427485;513111049
+Enable the Steam VAC system
+Steam networking send buffer size. (Use if having RakNetSendTo error)
+Reset ID determines if the server has undergone a soft-reset. If this number does match the client, the client must create a new character. Used in conjunction with PlayerServerID. It is strongly advised that you backup these IDs somewhere
+Limits the number of different accounts a single Steam user may create on this server. Ignored when using the Hosts button.
+Allow co-op/splitscreen players
+Force every new player to spawn at these set x,y,z world coordinates. Find desired coordinates at map.projectzomboid.com. (Ignored when 0,0,0)
+Item types new players spawn with.\nSeparate multiple item types with commas.\nExample: Base.Axe,Base.Bag_BigHikingBag
+ServerPlayerID determines if a character is from another server, or single player. This value may be changed by soft resets. If this number does match the client, the client must create a new character. This is used in conjunction with ResetID. It is strongly advised that you backup these IDs somewhere
+Clients may join without already having an account in the whitelist. If set to false, administrators must manually create username/password combos.
+Add unknown usernames to the whitelist when players join. Clients will supply their own username/password on joining. (This is for Open=true servers)
+Remove player accounts from the whitelist after death. This prevents players creating a new character after death on Open=false servers
+Display usernames above player's heads in-game.
+Display first & last name above player's heads.
+Kick players that appear to be moving faster than is possible. May be buggy -- use with caution.
+Players are allowed to sleep when their survivor becomes tired, but they do not NEED to sleep
+Players get tired and need to sleep. (Ignored if SleepAllowed=false)
+WIP: Activating this setting may cause visual desynchronization of player positions.
+Players can respawn in-game at the coordinates where they died
+Players can respawn in-game at a split screen / Remote Play player's location
+Players can hurt and kill other players
+PVP is logged to admin chat
+PVP is logged to file
+Players can enter and leave PVP on an individual basis. A player can only hurt another player when at least one of them is in PVP mode - as shown by the unobscured skull and crossbones on the left of the screen. When SafetySystem=false, players are free to hurt each other at any time if PVP is enabled.
+Display a skull icon over the head of players who have entered PVP mode
+The time it takes for a player to enter and leave PVP mode
+The delay before a player can enter or leave PVP mode again, having recently done so
+Show Steam usernames and avatars in the Players list.
+After X hours, all containers in the world will respawn loot. To spawn loot a container must have been looted at least once. Loot respawn is not impacted by visibility or subsequent looting.
+Containers with a number of items greater, or equal to, this setting will not respawn
+Items will not respawn in buildings that players have barricaded or built in
+Items will not respawn in buildings that players have claimed as a safehouse
+Maximum number of items that can be placed in a container.  Zero means there is no limit. (PLEASE NOTE: This includes individual small items such as nails. A limit of 50 will mean only 50 nails can be stored.)
+Number of hours after an item is dropped on the ground before it is removed. Items are removed the next time a relevant part of the map is loaded. Zero here will mean that items are not removed
+A comma-separated list of item types that will be removed after the HoursForWorldItemRemoval hours setting having been either placed or dropped. This includes items put down with the 'place 3D item' functionality. Example: Base.Vest,Base.Shirt,Base.Blouse,Base.Skirt,Base.Shoes,Base.Hat,Base.Glasses
+If true, any items NOT in the WorldItemRemovalList will be removed
+Only admins can claim safehouses
+Both admins and players can claim safehouses
+Allow non-members to enter a safehouse without being invited
+Allow fire to damage safehouses
+Allow non-members to take items from safehouses
+Players will respawn in a safehouse that they were a member of before they died
+Players must have survived this number of in-game days before they are allowed to claim a safehouse
+Players are automatically removed from a safehouse they have not visited for this many real-world hours
+Governs whether players can claim non-residential buildings.
+Attempt to configure a UPnP-enabled internet gateway to automatically setup port forwarding rules. The server will fall back to default ports if this fails
+VOIP is enabled when checked
+The minimum tile distance over which VOIP sounds can be heard.
+The maximum tile distance over which VOIP sounds can be heard.
+Toggle directional audio for VOIP
+Set the IP from which the server is broadcast. This is for network configurations with multiple IP addresses, such as server farms
+Governs how fast time passes while players sleep. Value multiplies the speed of the time that passes during sleeping.
+Safehouse acts like a normal house if a member of the safehouse is connected (so secure when players are offline)
+Safehouse acts like a normal house if an owner of the safehouse is connected (so secure when the owner is offline)
+Players can create factions when true
+Players must survive this number of in-game days before being allowed to create a faction
+Number of players required as faction members before the faction owner can create a group tag
+Semicolon-separated list of commands that will not be written to the cmd.txt server log. For example: \n-vehicle. Inputting * means do NOT write any vehicle command. Inputting: \n+vehicle.installPart means DO write that command
+Semicolon-separated list of actions that will be written to the ClientActionLogs.txt server log.
+Track changes in player perk levels in PerkLog.txt server log
+Disables radio transmissions from players with an access level
+Disables radio transmissions from players with 'admin' access level
+Disables radio transmissions from players with 'gm' access level
+Disables radio transmissions from players with 'overseer' access level
+Disables radio transmissions from players with 'moderator' access level
+Disables radio transmissions from invisible players
+Blood Splat Lifespan Days
+Number of days before old blood splats are removed.<br>Removal happens when map chunks are loaded.<br>Zero means they will never disappear
+Allow non-ASCII usernames
+Allow use of non-ASCII (cyrillic etc) characters in usernames
+The radius for which which the bulk update for zombies is sent, set to 0.0 for the old behaviour
+Disables vehicle towing
+Disables trailer towing
+Disables burnt vehicle towing
+Path to the file with the list of words to be prohibited. Each word must be on a separate line
+Path to the file with the list of words that should be allowed, even if they contain bad word. Each word should be on a separate line.
+What to do with the sender of a bad word in the chat: 1 - ban, 2 - kick, 3 - record the violation in the database, 4 - mute
+The symbol or piece of text that will replace the bad word
+VOIP Mode
+Enable VOIP
+Recording Device
+Voice Activity Detected Mode
+Automatic Gain Control Mode
+Voice
+Push-to-talk Key
+Push-to-talk
+Voice Activity Detected
+Listen Only
+Quality
+Low Bitrate
+Aggressive
+Very Aggressive
+Adaptive Analog
+Adaptive Digital
+Fixed Digital
+Microphone Boost
+Microphone boost.
+Incoming Voice Volume
+Governs the maximum volume of other players microphones.
+Signal from Microphone
+Signal from microphone.
+Kick clients whose game files don't match the server's.
+Allow players to destroy world objects with sledgehammers
+Allow players to destroy world objects only in their safehouse (require AllowDestructionBySledgehammer to true).
+Time in seconds to accept or refuse a war.
+Time in seconds before the war starts.
+War duration in seconds.
+Safehouse hit points limit.
+Remove corpses that are older than this set number of in-game hours
+The number of in-game minutes it takes to read one page of a book
+Loaded parts of the map are saved after this set number of real-world minutes have passed. (The map is usually saved only after clients leave a loaded area)
+If enabled, when HoursForCorpseRemoval triggers, it will also remove player's corpses from the ground.
+If true, player can use the "delete all" button on bins.
+If true, player can hit again when struck by another player.
+If true, players will have to mouse over someone to see their display name.
+If true, automatically hide the player you can't see (like zombies).
+Damage multiplier for PVP melee attacks.
+Damage multiplier for PVP ranged attacks.
+Modify the range of zombie attraction to cars. (Lower values can help with lag.)
+Alarm
+On
+Off
+Knows cooking recipes.
+<CENTRE> <SIZE:medium> This is the Inventory Panel. <LINE> <LINE> <LEFT> <SIZE:small> Right click on loot items to show their uses - whether they can be eat, drunk, equipped or used in crafting recipes. <LINE> <LINE> You'll also find a list of the different bags and containers you carry here. Using these reduces your overall carry-weight. Click on them to see what's inside, and drag and drop their contents if you so choose. <LINE> <LINE> Click on the small arrow to expand the list of carried items. <LINE>  <LINE> <IMAGE:media/ui/icon.png> This icon means an item is currently equipped.
+<CENTRE> <SIZE:medium> This is the Loot Panel. <LINE> <LINE> <SIZE:small> <LEFT> The Loot Panel shows every container and cupboard within arm's reach of your character. Clicking on each will reveal the items inside. <LINE> <LINE> Items that have been placed nearby on the floor will also be visible. <LINE> <LINE> Clicking "Take All" will move all the contents of a container into your inventory. You can also drag and drop stacks of items.
+<CENTRE> <SIZE:medium> This is the Health Panel. <LINE> <LINE> <SIZE:small> <LEFT> This screen shows injuries and the overall state of your body. <LINE> <LINE> To treat an injury: ensure you are carrying a relevant item (for example, a bandage) and right click on the wound before applying the dressing. (The bandage itself can also be selected and used.) <LINE> <LINE> <CENTRE> <SIZE:medium> Common Injuries <LINE> <LINE> <SIZE:small> Scratch/Burn: Apply bandage and wait. Wound infection can be avoided by dousing it in alcohol or disinfectant. <LINE> <LINE> Deep Wound: Stitch with suture needle, using a suture needle holder for best results. Apply bandage. <LINE> <LINE> Embedded Glass Shard: Remove shards with tweezers or a suture needle holder. Apply bandage. <LINE> <LINE> Bleeding: Apply bandage. Change bandage regularly to prevent it getting dirty, and your wound becoming infected. <LINE> <LINE> Fracture: Create a splint using a ripped sheet and a piece of wood (eg. a branch). Apply splint. Wait a long period before recovery. <LINE> <LINE> Infected Wound: Douse bandage in disinfectant or alcohol. Apply bandage. Take antibiotics to fight infection. <LINE> <LINE> Lodged Bullet: Remove bullet with tweezers or a suture needle holder. Stitch then bandage. Remember to disinfect dressing with alcohol or disinfectant. <LINE> <LINE> Bite: Apply bandage and pray.
+<CENTRE> <SIZE:medium> This is the Clothing Insulation Panel. <LINE> <LINE> <SIZE:small> <LEFT> This screen shows how well your body parts are insulated. <LINE> <LINE> When in cold environments a good insulation is required. <LINE> <LINE> Though in the heat of summer you might want to cool yourself.
+<CENTRE> <SIZE:medium> This is the Skill Panel. <LINE> <LINE> <SIZE:small> <LEFT> Every skill that you can learn is shown here. <LINE> <LINE> Learning speed depends on your chosen profession and traits. It can be accelerated by reading Skill Books - which provide an XP multiplier for that particular skill. <LINE> <LINE> XP is gained passively, through repeated actions throughout your survival experience, and improves the quality of your actions. <LINE> <LINE> Gaining skill XP also rewards you with a global XP. It is this that provides points to unlock the next level of each skill, once the previous level has been mastered.
+<CENTRE> <SIZE:medium> This is the Crafting Panel. <LINE> <LINE> <SIZE:small> <LEFT> All recipes available to you are shown here in tabs that correspond to various Skills. <LINE> <LINE> Items are crafted from the loot carried in the inventory, and also automatically taken from anything at your feet or any containers that are within arm's reach. <LINE> <LINE> Many recipes, particularly in Cooking, require multiple items. To make a sandwich, for example, take bread slices then add any of range of different foodstuffs. <LINE> <LINE> More complex crafting recipes are often locked to certain Professions. However, these can be also be learned from Skill Magazines if you are of a high enough level. <LINE> <LINE> Crafting recipes can be quickly searched using the name filter, or added to your own personal favorite list.
+<CENTRE> <SIZE:medium> This is the Character Creation screen. <LINE> <LINE> <SIZE:small> <LEFT> A survivor's positive and negative attributes must be balanced. Points lost through useful traits must be cancelled out by points gained through hindering traits. Double-click on a trait to add it to your character. <LINE> <LINE> Spending points on a Profession provides skill boosts and often unlocks appropriate crafting recipes. <LINE> <LINE> Character presets can be saved and loaded at the bottom of the screen.
+INFO
+ACCEPT
+REFUSE
+CANCEL
+CLOSE
+Slightly faster movement through forests and woodland.<br>Less muscle strain from chopping trees.
+Much faster movement through forests and woodland.
+Smoker
+Unhappiness rises when tobacco is not smoked.<br>Stress and unhappiness decrease after smoking tobacco.
+Stats
+ADMIN PANEL
+MULTIPLAYER
+Show your username
+Your username is always visible to others, but can be hidden on your own screen.
+Populate server list on start
+Server list is loaded on opening the multiplayer tab but can be set to loading on game start.
+Personal text color
+Creating backup
+Initializing server systems
+Terminated
+Server started
+Initializing
+Loading assets
+Initializing checksum
+Loading sandbox variables
+Downloading workshop items
+Requesting workshop items details
+WorkshopItemsCount %1
+Downloaded %1 of %2
+Reinstalling %1 of %2
+Loading world
+Launching...
+[click to change saved password]
+Replace it?
+Hold "Shift" key to increase step size.
+Use this command to add a new user to a whitelisted server. Use: /adduser "username" "password" -- password is optional
+Use this command to add a SteamID to a list of allowed SteamIDs on server. Use: /addSteamID "steamid"
+Use this command to remove a SteamID from a list of allowed SteamIDs on server. Use: /removeSteamID "steamid"
+Use this command to change password for a user. Use: /setpassword "username" "newpassword"
+Save the current world
+Save and quit the server
+Sound a building alarm at the Admin's position. (Must be in a room)
+Place a helicopter event on a random player
+Place a gunshot sound on a random player
+Starts raining on the server. Use /startrain "intensity", optional intensity is from 1 to 100
+Stop raining on the server
+Starts a storm on the server. Use /startstorm "duration", optional duration is in game hours
+Stop weather on the server
+Use /thunder "username", username is optional except from the server console
+Use /lightning "username", username is optional except from the server console
+Reload server options (ServerOptions.ini) and send to clients
+Ban a user. Add a -ip to also ban the IP. Add a -r "reason" to specify a reason for the ban. Use: /banuser "username" -ip -r "reason". For example: /banuser "rj" -ip -r "spawn kill"
+Unban a player. Use /unbanuser "username"
+Kick a user. Add a -r "reason" to specify a reason for the kick. Use: /kickuser "username" -r "reason"
+Add all the current users who are connected with a password to the whitelist, so their account is protected.
+Add a user connected with a password to the whitelist, so their account is protected. Use: /addusertowhitelist "username"
+Remove a user from the whitelist. Use: /removeuserfromwhitelist "username"
+Show the list of current server options and values.
+Change a server option. Use: /changeoption optionName "newValue"
+Make yourself invincible. Use: /godmode -value, ex /godmode -true (could be -false)
+Make a player invincible. Use: /godmodeplayer "username" -value, ex /godmodeplayer "rj" -true (could be -false)
+Make yourself invisible to zombies. Use: /invisible -value, ex /invisible -true (could be -false)
+Make a player invisible to zombies. Use: /invisibleplayer "username" -value, ex /invisibleplayer "rj" -true (could be -false)
+Give an item to a player. If no username is given then you will receive the item yourself. Count is optional. Use: /additem "username" "module.item" count. Example: /additem "rj" Base.Axe 5
+Remove items from yourself. Removes all items of type if count set to 0. Use: /removeitem "module.item" count. Example: /removeitem Base.Axe 5
+Give a key to a player. If no username is given then you will receive the item yourself. Key name is optional. Use: /addkey "username" "keyId" "name". Example: /addkey "rj" "7295
+Spawn a vehicle. Use: /addvehicle "script" "user or x,y,z", ex /addvehicle "Base.VanAmbulance" "rj"
+Spawn a horde near a player. Use : /createhorde count "username". Example /createhorde 150 "rj" Username is optional except from the server console. With no username the horde will be created around you
+List all connected players
+Get server statistics. Use /stats help to get the details
+Control full world generator. Use commands '/worldgen start', '/worldgen recheck', '/worldgen stop', and '/worldgen status'. Use
+Broadcast a message to all connected players. Use: /servermsg "My Message"
+Give XP to a player. Use /addxp "playername" perkname=xp -true. Example /addxp "rj" Woodwork=2 -true. The last argument is optional and is used to take xp multiplier into account
+Teleport to a player. Once teleported, wait for the map to appear. Use /teleport "playername" or /teleport "player1" "player2". Example /teleport "rj" or /teleport "rj" "toUser"
+Teleport a player to another player. Use /teleportplayer "player1" "player2". Example /teleportplayer "rj" "toUser"
+Toggle sending server performance info to this client. Use /sendpulse
+Makes a player pass through walls and structures. Toggles with no value. Use: /noclip "username" -value. Example /noclip "rj" -true (could be -false)
+Ban a SteamID. Use /banid SteamID
+Unban a SteamID. Use /unbanid SteamID
+Ban IP. Use /banip IP
+Unban IP. Use /unbanip IP
+Reload a Lua script on the server. Use /reloadlua "filename"
+Displays information on all connections
+Teleport to coordinates. Use /teleportto x,y,z. Example /teleportto 10000,11000,0
+Set access level of a player. Current levels: Admin, Moderator, Overseer, GM, Observer. Use /setaccesslevel "username" "accesslevel". Example /setaccesslevel "rj" "moderator"
+Changes your password. Use /changepwd "previouspassword" "newpassword"
+If you have dice, you can roll a random number - up to 100. Use: /roll 6
+If you have a card deck, you can draw a random card. Use: /card
+Block voice from user "username". Use /voiceban "username" -value. Example /voiceban "rj" -true (could be -false)
+Help
+Release a safehouse you own. Use /releasesafehouse
+Release a safehouse. Use /releasesafehouse "title"
+Adds player to a safehouse. Use /addtosafehouse "title" "username"
+Removes player from a safehouse. Use /kickfromsafehouse "title" "username"
+Record and play replay for moving player. Use /replay "playername" -record|-play|-stop filename. Example: /replay user1 -record stadion.bin
+Set log level. Use /log %1 %2
+Set and clear server statistics. Use /stats none|file|console|all period. Example /stats file 10
+Set the time multiplier on the server. Use /setTimeSpeed period. Example /setTimeSpeed 10
+-- This file was automatically generated when the server was first started.
+-- Clients connecting to the server can choose to spawn in one of the following spawn regions.
+-- The administrator can add as many different spawn regions as they want.
+-- Defines a custom spawn point that spawns the player in Twiggy's Bar in West Point.
+Uncomment the line below to add a custom spawnpoint for this server.
+Kicks a client according to their connection number. Connection numbers can be seen through /connections. Use /disconnect index. Example /disconnect 2
+Removes all shared in-game map symbols for a specific user. Use /removemapsymbolsforuser "username"
+Faction
+USER PANEL
+Push-To-Talk Key: %1
+Color of Highlighted Container
+Color of Highlighted World Items
+Highlight Selected Container/Crafting Station
+'Good' Highlight Color
+'Bad' Highlight Color
+Colorblind Patterns
+Use patterned textures for buildings in the in-game map.
+Enable Dyslexic Font
+When enabled, text will be written using the OpenDyslexia font if your language is supported.
+Disable Lightning During Storms
+When enabled, lightning will not be generated during storms.
+Tickets
+Teleport To You
+<CENTRE> <SIZE:medium> Use this UI to safely trade with others. <LINE> <LINE> <SIZE:small> <LEFT> You need to add items from your main inventory to the "Your offer" list to add items to trade. Items from your backpack or ground can't be added. <LINE> <LINE> When you're done with your offer, you have to click the tickbox "Seal your offer". When both players have clicked this box, one of you can click the "Accept Deal" button to transfer all the items. <LINE> <LINE> If the other player changes their offer while you have sealed yours, you'll have to seal it again.
+Unzoom
+Zoom
+Details
+Version
+World Select
+Experimental Vehicles
+Overlap conflict between %1 and %2 on cell %3
+MOD ORDER
+There are overlaps between your chosen custom maps. To prioritise which map appears on the overlap, click this button.
+Return to the Mods menu to resolve overlap conflicts between custom maps.
+Resolve mapping overlap conflicts by setting a priority order for your chosen custom maps. <LINE> <LINE> Higher priority map mods will not have areas removed when lower priority maps overlap them. <LINE> <LINE> Maps closer to the top of the list have higher priority than maps lower down. If two maps overlap in the game world, areas of the higher-priority maps will be used.
+Raise priority of the selected map.
+Lower priority of the selected map.
+Select Preset
+Default
+Reset all values to default as hard-coded. Movement axis to Walk+Run. RTrigger to PrecisionAim+Shoot.
+Original
+Set all bindings to 'original'. RTrigger to Run, B to Sprint. PrecisionAim with ranged weapons.
+Deadzone
+Select Gamepad
+None
+Aim
+Precision Aim
+Melee
+Attack
+Run
+Interact
+WalkTo
+Crouch
+Reload Weapon
+Rack Firearm
+Sprint
+Cancel Action
+Manual Floor Atk
+Zoom In
+Zoom Out
+Inventory
+Loot
+Close Panel
+Cycle Loot
+Cycle Inventory
+Cycle Tabs Left
+Cycle Tabs Right
+Transfer Item
+Interact Options
+Climb Through
+Smash Window
+Brakes
+Cruise Control
+Movement
+Aiming
+Left Trigger
+Right Trigger
+Left Stick
+Right Stick
+A
+B
+X
+Y
+Left Hat
+Right Hat
+Left Bump
+Right Bump
+Back
+Start
+Guide
+DPad Left
+DPad Right
+DPad Up
+DPad Down
+Press A and Y buttons for exit
+Close
+SELECT WORLD
+World %1
+Familiar with the maintenance and repair of all vehicle models on the roads of Kentucky.
+Start the vehicle or put keys in ignition to start heater.
+Open vehicle windows will counteract heater.
+Horn
+GAMEPLAY
+Enable Vehicle
+VEHICLES
+Can't parse arguments of command "%1"
+Player "%1" has not right to execute "%2" command
+Due to the extent of changes required to implement vehicles, saves from earlier versions are non-compatible. <LINE> <LINE> To continue this game: access the pre-vehicles Build 38.30 via the Steam betas tab. <LINE> <LINE> SavedGameWorldVersion: %1 CurrentWorldVersion: %2
+Due to the extent of changes required to implement animations, saves from earlier versions are not compatible. <LINE> <LINE> Savefile World Version: %1 <LINE> Current World Version: %2
+Save cannot be loaded. <LINE>
+- The Recommended Zomboid Experience
+One Week Later
+- For Casual Players
+- For Pro Players
+General
+Faction
+Safehouse
+Radio
+Admin chat
+General
+Faction
+Safehouse
+Radio
+Admin chat
+Local
+Server
+Private
+Chat command "%3" is not available in tab "%1". Use tab "%2" instead.
+Chat "%1" disabled. <LINE> Available chats: <LINE>
+General chat disabled by server. Contact admins for info
+You cannot send message to yourself
+Player "%1" not found
+Enable timestamp
+Disable timestamp
+Enable tags
+Disable tags
+Font size
+Small
+Medium
+Large
+Min opaque
+Max opaque
+Fade time
+Opaque on focus
+Disable
+Enable
+Please enter a password for your account to protect it.
+Username must be at least 3 chars long, 20 chars max and not contains any of the following: ; . ' ? \ / @ $
+Ammo Strap
+Ankle Holster
+Back
+Bandage
+Bathrobe
+Belly Button
+Belt
+Belt Extra
+Costume
+Coveralls
+Calf Left 1
+Calf Left 2
+Calf Right 1
+Calf Right 2
+Codpiece
+Cuirass
+Dress
+Ears
+Ear Top
+Elbow Left
+Elbow Right
+Glasses
+Fanny Pack Back
+Fanny Pack Front
+Forearm Left
+Forearm Right
+Helmet
+Full Robe
+Full Body
+Full Suit Head
+SCBA Head
+Full Top
+Gaiter Left
+Gaiter Right
+Glasses
+Gorget
+Gloves
+Hand Left
+Hand Right
+Hat
+Jacket
+Hooded Poncho
+Bulky Hooded Jacket
+Suit Jacket
+Bulky Jacket
+Poncho
+Jersey
+Knee Left
+Knee Right
+Arm Left
+Eye Left
+Wrist Left
+Finger Left Middle
+Finger Left Ring
+Legs
+Legs Extra
+Long Dress
+Long Skirt
+Eye Makeup
+Eye Shadow
+Full Face Makeup
+Lipstick
+Mask
+Mask Eyes
+Mask Full
+Neck
+Necktie
+Necklace
+Long Necklace
+Nose
+Outfit
+Pants
+Pants Extra
+Skinny Pants
+Arm Right
+Eye Right
+Wrist Right
+Finger Right Middle
+Finger Right Ring
+Satchel
+Scarf
+SCBA
+SCBA Without Tank
+Shirt
+Shoes
+Short Pants
+Short Sleeve Shirt
+Shorts
+Shoulder Holster
+Shoulderpad Left
+Shoulderpad Right
+Skirt
+Socks
+Shoulderpad Sports
+Shoulderpad Sports
+Sweater
+Sweater Hood Up
+T-Shirt
+Tail
+Vest
+Thigh Left
+Thigh Right
+Torso 1
+Torso And Legs
+Apron
+Vest Extra
+Protective Vest
+T-shirt
+Underwear
+Underwear Bottom
+Underwear Legs
+Underwear Legs Extra
+Underwear Top
+Vest
+Waistcoat
+Webbing
+Wound
+Zombie Damage
+Type %1
+Double tap %1 to Sprint
+If ticked, double-tapping %1 will start sprinting. \n Hold %2 to continue sprinting.
+Initialize public servers
+Game booting
+ACCESSIBILITY
+Playstyle
+Apocalypse
+The canon Zomboid experience. Take your time, be careful, and watch your back.
+Outbreak
+An accelerated experience for players with less gaming time. Less grind, more loot, same lethality.
+Extinction
+A brutal world. Everything wants you dead. Some zombies run. Not recommended for newer players.
+Rising
+A cozier environment for those who dream of the perfect survivor homestead. Less stress, tamer zombies.
+Tailor design your own difficulty and play style.
+<H1> WELCOME TO THE BUILD 41 PUBLIC BETA! <BR> <TEXT> <IMAGECENTRE:media/ui/spiffoCarpenter.png> <LINE><LINE> <CENTRE> <SIZE:large> This is a Work in Progress version of the biggest code update PZ has ever had. <LINE><LINE> <CENTRE> There will be bugs and balance issues. Optimization improvements are ongoing. <LINE><LINE> <CENTRE> Some features have been temporarily disabled. <LINE><LINE> <CENTRE> If you have issues: don't get mad, get involved. Let us know on our forums.
+TERMS OF SERVICE AND PRIVACY NOTICE
+Greetings doomed survivor! Before your infection sets in... <BR> By selecting ACCEPT, you agree to our Terms of Service and acknowledge the Privacy Policy.
+[Clicking these buttons will display a page in your web browser.]
+VIEW TERMS OF SERVICE
+VIEW PRIVACY POLICY
+ACCEPT
+QUIT
+LEGAL
+Reset Lua
+Report Bug
+Hotbar 1
+Hotbar 2
+Hotbar 3
+Hotbar 4
+Hotbar 5
+Hotbar 6
+Hotbar 7
+Hotbar 8
+Multiplayer is currently disabled.
+Uncapped
+Render Rain When Indoors
+Emotes Wheel (long press)
+Render Rain and Snow
+Always
+Outdoors only
+Never
+Precipitation Speed Multiplier
+Debug connection is not allowed for non admin.
+Wild
+Unknown Item
+Search Mode
+Toggle Search Mode
+Search Mode Overlay Effect
+Use Blur Only
+Use Desaturation Only
+Use Blur And Desaturation
+Use No Effect
+Foraging has changed! It is now based on searching for items. Click the magnifying glass icon on the left side of the UI. Use the End key to toggle searching on/off.
+Discarded
+Discard
+Investigate Area
+Investigate This Area
+Stop Investigating Area
+Toggle Area Info
+Toggle Vision Info
+Enable Search Mode
+Disable Search Mode
+Search Focus
+Search Focus
+No Search Focus
+Change Search Focus
+The word, letters or phrase %1 cannot be used during server creation. Please try again.
+Window
+Cursor
+Target Reticle
+Use Aim Texture
+Use Reticle Texture
+Use Valid Target Reticle Texture
+Reticle Mode
+Chance To Hit
+Aim Penalty
+Reticle Target Color
+Reticle No Target Color
+Max Crosshair Offset
+Reticle Camera Zoom
+Aim Texture
+Reticle Texture
+Valid Target Reticle Texture
+Crosshair Texture
+UI
+Textures
+Camera
+Fonts
+Clock
+Rendering and Performance
+Language
+32+ player server. Potentially unstable.
+Disables safety system anti-cheat protection.
+Disables character speed anti-cheat protection.
+Disables character no-clipping anti-cheat protection.
+Disables character hit anti-cheat protection.
+Disables packet exception checks anti-cheat protection.
+Disables player permissions anti-cheat protection.
+Disables player XP anti-cheat protection.
+Disables safehouse anti-cheat protection.
+Disables player anti-cheat protection.
+Disables checksum anti-cheat protection.
+ban
+kick
+log
+disabled
+Sets the multiplayer update period in seconds. Statistics is disabled if value is 0.
+Disables scoreboard.
+Hides admins in the player list.
+Sets the limit for processing network packets from each client on the server.
+Shows player character coordinates in the lower right corner.
+The worldgen seed used to generate the world.<br>If you want to change this, put a new value in and delete map_worldgen.bin in your save directory.
+with
+Change rod equip
+Controls display of remote players on the in-game map.\n1=Hidden 2=Friends 3=Friends and nearby players 4=Everyone
+Indicates whether a mod has been updated. Writes answer to log file
+Add bait to chum
+Weak
+Strong
+Normal
+Chum Base
+Ranch %1 %2
+with chum
+DEL
+SHARE
+ADD
+Help
+Save changes to a set of mods?
+Do you want to go to the mod's website?
+Save this mods preset
+-- Choose preset --
+-- Enable all --
+-- Disable all --
+Search
+Order for
+MOD LOAD ORDER
+AUTO
+Filter:
+"This is template for modders. Better not to use it.\nEnable mod?"
+Incompatible with:
+Title
+Changelog
+MAP ORDER
+Conflicts for
+MAP LOAD ORDER
+Show enabled mods
+Show unsupported mods
+Version modifications created for a version\nless than
+can only be run in debug mode.
+Missing mods:
+<H2> Important <LINE> <TEXT> Mods from Build 41 and older builds must be updated for Build 42. You need to enable the "Show unsupported mods" option in Debug mode to run older mods. <BR>
+<H2> List of mods and filters <LINE> <TEXT> On the left is a list of mods. You can filter them to only show enabled mods or your favorites, and search by name, ModID or WorkshopID. To enable a mod, click on its checkbox. To add a mod to your favorites, click on the star. <BR>
+<H2> Presets and sharing mod lists <LINE> <TEXT> To create a mod selection preset, turn on the mods you want to add to the preset, and click SAVE under the list of mods. The DEL button will delete the preset. <LINE> To share the preset you created, select a preset and click the SHARE button. After that, a line of text with the mods will be added to your clipboard. You can send the text to someone who can add the mods to their game with the ADD button. <BR>
+<H2> Mod description <LINE> <TEXT> On the right side of the screen is a description of the selected mod, which includes screenshots of the mod and a description of its parameters. It may also include links to sites that will open in your browser, and links to dependencies for the mod to work, or incompatibilities between this mod and others. <BR>
+<H2> Mod order <LINE> <TEXT> Using the Mod Order button, you can change the order in which mods are loaded. They can be ordered automatically, or moved using the mouse (by clicking on the move icon and dragging the mod) or a gamepad. Mods towards the top are loaded first. Changing the order of mods may help with errors. <BR>
+<H2> Map order <LINE> <TEXT> In the case of map conflicts, the Map Order button will be available. Maps higher on the order will be given priority, and loaded over maps lower down.
+MOD GUIDANCE
+MISSING MODS
+Advanced
+Seed
+Random seed
+Cells X
+Cells Y
+Unknown mod
+Reload
+Map
+Vehicle
+Features
+Modpack
+Status
+Version
+Author
+Homepage
+Mod Link
+Mod ID
+Workshop ID
+Zomboid Version
+Dependencies
+Incompatible with
+ART
+ART AND ANIMATION
+CODE
+WRITTEN BY
+MAPPING
+ADDITIONAL MAPPING
+MUSIC
+DESIGN
+TOOLS
+ADDITIONAL ART
+ADDITIONAL CODE
+LOOT ARTISTE
+CONTRIBUTOR
+TITLES
+SYS ADMIN
+SYS ADMIN SUPPORT
+OPERATIONS MANAGER
+SENIOR PRODUCER
+LEAD QA
+QA
+VIDEOGRAPHY
+COMMUNITY MANAGER
+TECH SUPPORT
+HR
+ACCOUNTS
+ONLINE MAP COORDINATOR
+WIKI
+HEAD RACCOON
+LOCALIZATION
+VERTEX BREAK
+GENERAL ARCADE
+THE TEA DIVISION
+FORMOSA INTERACTIVE
+SOUND SUPERVISOR
+TECHNICAL SOUND DESIGNER
+LEAD SOUND DESIGNER
+SOUND DESIGNER
+ASSOCIATE SOUND DESIGNER
+SENIOR PRODUCER
+PRODUCER
+INTERACTIVE MUSIC COMPOSER
+DEDICATED TO THE MEMORY OF...
+SPECIAL INFECTED
+SPECIAL THANKS TO
+Audio engine
+Uses Bink Video
+FMOD Studio by Firelight Technologies
+Copyright © 1997-2025 by Epic Games Tools LLC
+Andy Hodgetts
+Marina Siu-Chong
+Ayrton Orio
+Mark Wright
+Martin Greenall
+Alexander 'Aiteron' Blinov
+Blair Fitzpatrick
+Chris Simpson
+eris
+Fenris_Wolf
+Kees Bekkema
+Patrick Brott
+Thomas 'ProfMobius' Guimbretiere
+Raphael 'Soul Filcher' M. Barandas
+Romain Dron
+Tim Baker
+Zac Congo
+Will Porter
+Patrick Brennan
+Ayrton Orio
+Jamie 'Xeonyx' Magnuson
+DaddyDirkieDirk
+Paul Ring
+Zach Beever
+The Team
+Tim Baker
+Andy Hodgetts
+Adam Hanus
+afekay
+Andrés Elías González
+Stuart Jones
+General Arcade
+The Tea Division
+Vertex Break
+Aitor García de la Cruz
+Casey-Jo Kenny
+Caspian Prince
+Chris Wood
+Connall 'Connall' Lindsay
+Fox Chaotica
+Jesse Burland-Lokko
+Nick Cowen
+Sam Spawton
+Steve North
+Steve Sharp
+Norm 'Baph' Vezina
+Adric 'AdricTheGreat' Hartin
+Benjamin 'blindCoder' Schieder
+Christian 'Thuztor' Walber
+Connall 'Connall' Lindsay
+Drake 'Rathlord' Barron
+Kieran 'Stormy' Rafferty
+visualskies.com
+Johnathon Tinsley
+Avi Greenbury
+Jay Mills
+Max Brode
+Sasha 'Pandorea' Mihailova
+Yana 'Spiffo' Marszalkowska-Duncan
+Amy 'Amz' Young
+Martin 'nasKo' Nehrdich
+Richard 'Beard' Caban
+Emma Smith
+Carl Stone
+Benjamin 'blindCoder' Schieder
+Michael 'ThinkDock1721' Hazelwood
+Edwin 'mid' Tran
+Isaac 'Calvy' Sales
+sharpgolden
+Faalagorn
+Vibrance
+Spiffo
+The Most Games
+Andrei Melnikov
+Andrei Topilin
+Artem Bordyugov
+Baurzhan Sitkaliev
+Egor Reshetnikov
+Ilia Teplishchev
+Iuri Iakovlev
+Mikhail Gudim
+Svetlana Zakharova
+Timofey Kuzmin
+Gennadii Potapov
+Sergei Shubin
+Ash Muller
+Chris Schnitzerling
+Jonathan Bursac
+Mark Rowley
+Nicholas Stevens
+Scott Purcival
+Zac Congo
+Byron Bullock
+Michael Hartung
+Matteo Lupieri
+Dave Philip
+Innokentiy Sedov
+Jonathan Bell
+Lorenzo Piani
+Thomas De Deyn
+Jack Bell
+Kasia Dziekan
+Jemma Riley-Tolch
+Flavia Taconi
+Armin Hass
+Matthias Wolf
+Romuald Dron
+Vicki Ann Woods
+Alexa 'PepperCat' Altez
+Alice 'ALL14' Bonneau
+ambiguousamphibian
+Antti 'harakka' Riikonen
+Awpenheimer
+Bear 'Markofbear' Granander
+Benjamin 'Bejasc' James
+Bill 'wait what?' Redpath
+Charlie 'ToastedFishSandwich' Sloan
+Christian 'Snake' Jorge
+Christopher 'Augur' Green
+Clément 'deprav' Giraudeau
+Connall 'Connall' Lindsay
+Cromulent Archer
+Daniel 'Clerkius' Sobhi
+Daniel 'MadDan' H
+ditoseadio
+Dmitry 'Oneline' Borovsky
+Dr_Cox1911
+Drake 'Rathlord' Barron
+Edward 'Zargo' Smallwood
+Filibuster Rhymes
+François 'FlashFire' Desforges
+Frogski
+Henry Patterson
+Hoodie Guy
+Jacob 'Freeplayo7' Haley
+James Stretton
+Jones 'Gambarine'
+Kevin 'KPK' P. King
+Kevin 'Vaileasys' Banks
+Kim 'ZonaryQuasar' Metzger
+Krzysztof 'geras' Sagola
+Leo 'Drunkonlife' Dimilo
+Leo Ivanov
+LeonKiel
+Louis 'Keepbro' Keep
+Marc 'The Pleasure' Tookey
+Marco 'TwisTonFire' Pürschler
+Marcus 'Mark_MartinsBR' Gonçalves
+Marcus 'dThunder' Hill
+Mark 'EreWeGo' Sanders
+Mark.exe
+Matt 'AmazingSully' Sullivan
+MiddleAgedBob
+Mr. Brollow
+Mr Du Bois (L.Tartan)
+Mister Lamprey
+Paul 'Dr Gonzo' McAloon
+Paul 'mendonca' Wright.
+Peter 'rdsqc22' LoVerso
+Puppers
+Rasmus 'LennyLeak' Nielsen
+Rekkie
+RoboMat
+RoyaleWithCheese
+Rual Storge
+Saveliy Zelovskiy
+Steve 'syefye' Young
+The Commander
+titopei
+Zargo
+Anonymous
+The PZ Community
+Alan Carter
+Angela Bateman
+BobHeckling
+Boxer
+Brat Pen
+Brian Hicks
+Cally
+Chet Faliszek
+Chief
+DaddyDirkieDirk
+Dean 'Rocket' Hall
+Dean Trotman
+Duffy Davis
+Eckyman
+Elspeth Edmonds
+Emily Richardson
+Graeme Struthers
+Jaime Byrne
+Jas Purewal
+Josh Henning
+Kiwo
+Klean
+Mathas
+Matt Schillaci
+MayaTutors
+MrAtomicDuck
+NJ Apostol
+Notch
+Olivia White
+Paul Soares Jr
+Phill Cameron
+Pr1vateLime
+Redwire
+Robbaz
+Sacriel
+Sarah Newell
+SaudiGamer
+Scott Reismanis
+Shannon Z Killer
+The guy outside the pub
+Tim Buckley
+Tom Porter
+Trailer Farm
+Twiggy
+You can shoot from inside a vehicle if your window is open.
+Keep accidentally Shouting? You can change the keybind in the Options menu.
+Putting items in your belt or holster lets you access them quicker, and reduces their weight.
+Schools are a great location to find low level Skill Books.
+Hunting for Magazines? Don't forget to check mailboxes. 
+Gain Strength and Fitness using the exercise options on the Health menu. Carrying heavy objects will help too.
+Need Clay? Find it through Foraging, in schools, or in deposits beside rivers. You need a Shovel and a Sack to collect Clay deposits.
+You need a hose and an appropriate container to siphon gas from cars.
+Have a varied diet if you don't want to lose or gain too much weight.
+Set an alarm on your watch or clock to make sure you don't oversleep.
+Worried about your faucets running dry? Wells are hard to find, but provide large amounts of clean Water.
+Press C to crouch and move stealthily. Stick close to walls and your character will crouch down lower, and will be harder to spot.
+Some knives can do a "jaw stab" that instantly kills zombies. But beware - your knife can also get stuck.
+The keys to a car are sometimes found on the ground or in a nearby building, or in the pockets of a local zombie.
+Railyards are a great source for heavy tools.
+Wound infection (NOT Knox Virus infection) can be avoided by using clean bandages. Sterilize bandages using disinfectant or boiling water.
+Accidentally closed your minimap? Hover over the map icon towards the upper left, then click the second map icon that pops out.
+Rotten food and Animal Dung in a composter will slowly turn into compost, which can be used to fertilize crops.
+Axes are likely to be be found in garages, sheds, or fire stations.
+Lost something on the ground? Use Search Mode on the Investigate Area menu to find it again.
+Your crops can be trampled by zombies, so make sure to grow them somewhere safe.
+Use Notepads, Journals, and similar items to keep track of your thoughts, make lists, or log your survival.
+Survivors will automatically drink the water kept in their main inventory, unless it has become tainted.
+Some zombies have maps made by ex-survivors. They may or may not lead you to treasure.
+If you press the Shout button while crouched, you will whisper. This attracts zombies from a much smaller radius.
+Equipping a Tissue or Toilet Paper will muffle the sound of your sneezes and coughs.
+Generators can be found in sheds, garages, or storage units.
+Your footwear you choose effects stomping damage, and the noise you make when moving.
+Tainted water can be used to water crops. To make it drinkable, it must be boiled.
+Wearing dirty or bloody clothes will make wound infection (but NOT Knox Virus Infection) more likely. Wash them with water, or in a washing machine.
+Normal zombies too slow? Turn on Sprinters in Sandbox for a new challenge.
+Press X (default) to clear the chamber of a jammed gun.
+Food can be frozen in a freezer - if it's powered - to last longer. Most frozen food must be thawed before eating.
+Sneaking uses slightly more energy than walking, but makes you less likely to be spotted.
+Advertising Fliers can reveal locations on your map. Click the button at the bottom of the window.
+Pick up or dismantle furniture using the "wooden locker" icon in the upper left of the screen.
+Using long melee weapons will exhaust you quicker than using short ones.
+You can read the back of retail VHS tapes for a quick plot synopsis before you watch them.
+Equip a Megaphone to give your shout more radius. Alternatively, try a Whistle.
+Standing near a large amount of dead bodies is bad for your health.
+Press V (default) near a car to open its Mechanics menu.
+Hold R (default) with a gun equipped for extra options related to ammo and reloading.
+Putting items in an equipped backpack reduces their weight.
+An animal will accept you the longer you stay with it. Petting it helps acceptance, and reduces your stress.
+An animal inside a Livestock Zone is automatically assigned to it, and will not leave even if the Zone is unfenced.
+Small animals can be picked up and carried. Large animals must be led on a rope, and can be tied to a posts and trees.
+Animals will eat food they find in their Zones, both from feeding troughs and from the ground.
+Animals can drink from puddles, troughs, or be given water from a container directly.
+Some items can only be crafted on a table or other hard surface (eg. a boulder or tree stump).
+Some Recipes are automatically learned if your skills are high enough.
+Having a Crafting Recipe at hand will allow you to craft the item at one skill level lower.
+Muscle strain from melee weapons can be lowered by increasing Strength, and/or your skill in that weapon type.
+Double click a clothing item or weapon in your inventory to wear or equip it.
+Press F (default) to quickly equip and turn on a light source. Hold F for more advanced options.
+When driving, press Shift (default) to set the cruise control speed to your current speed. Shift+W will increase it, and Shift+S will decrease it.
+Hold left-Alt (default) to prioritize targeting downed zombies instead of standing ones.
+Toggle Search Mode with the End key (default).
+Hold Q (default) to open the emote wheel.
+Equip a Pillow, or put one on your bed, for better quality sleep.
+Louisville was founded in 1778 and named in honor of King Louis XVI of France.
+Sixteen John Spiral movies were released between 1962 and 1993. Operation Fort Knox was filmed nearby!
+90%% of deaths are caused by taking unnecessary risks.
+Bleach is a cleaning product, and should not be consumed.
+The town of West Point, Kentucky was founded by the pioneer James Young, and officially established in 1796.
+There's nothing behind you.
+<H1> <LINE> <ORANGE> WARNING: <LINE> <LINE> <RGB:1,1,1> Save conversion process will break saves. <LINE> <LINE> We strongly advise you to use back-up Steam betas to continue your save. <LINE> <LINE> Convert save?
+Server Time : %1 ; Last Ping : %2
+CREDITS
+Press %1 to quit.
+Press <JOYPAD:AButton,28,28> to quit.
+Pause
+Resume
+< Create New >
+Create a new preset.
+IMPORTANT PHOTOSENSITIVITY WARNING - PLEASE READ
+
+This game may contain flashing lights, strobing effects, rapid visual changes, and patterns that may trigger seizures or
+other adverse reactions in people with photosensitive epilepsy - even those without a prior history. If you or anyone in
+your household has a history of epilepsy or seizures, please consult a doctor before playing.
+
+If you experience dizziness, altered vision, muscle twitches, loss of awareness, disorientation or similar,
+please immediately stop the game and consult your doctor.
