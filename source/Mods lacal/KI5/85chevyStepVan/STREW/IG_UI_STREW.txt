@@ -1,0 +1,6 @@
+IG_UI_STREW = {
+    IGUI_VehicleName85chevyStepVan = "'85 Strewberrie Strewberrie-Strewberrie",
+    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
+    IGUI_VehiclePartSTP85Trunk1 = "Strewberrie Strewberrie",
+    IGUI_VehiclePartSTP85Roofrack = "Strewberrie",
+}

@@ -1,0 +1,3 @@
+Sandbox_JP = {
+    Sandbox_DAMN_AllowShitSpawns = "ジム・ラヒーのニューヨーカーのためのプレセットスパウンを可能にします。",
+}

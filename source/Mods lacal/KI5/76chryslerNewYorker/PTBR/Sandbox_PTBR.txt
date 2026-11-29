@@ -1,0 +1,3 @@
+Sandbox_PTBR = {
+    Sandbox_DAMN_AllowShitSpawns = "Apresentação de um novo filme para Jim Lahey's New Yorker",
+}

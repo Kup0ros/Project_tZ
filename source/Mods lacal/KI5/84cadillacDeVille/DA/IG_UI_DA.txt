@@ -1,0 +1,5 @@
+IG_UI_DA = {
+    IGUI_VehicleName84cadillacDeVilleSedan = "'84 Cadillac DeVille (Sidre)",
+    IGUI_VehicleName84cadillacDeVilleCoupe = "'84 Cadillac DeVille (købet)",
+    IGUI_VehiclePartDEV84Trunk = "Bagagerum",
+}

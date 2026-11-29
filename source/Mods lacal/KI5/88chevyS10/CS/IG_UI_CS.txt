@@ -1,0 +1,8 @@
+IG_UI_CS = {
+    IGUI_VehicleName88chevyS10 = "'88 Chevrolet S10",
+    IGUI_VehiclePartCH88Rollbar = "Ochranný oblouk proti převrácení",
+    IGUI_VehiclePartCH88Roofrack = "Střešní nosič",
+    IGUI_VehiclePartCH88BedCover = "Kryt ložné plochy",
+    IGUI_VehiclePartCH88TrunkDoorTop = "Postel pokrytý lid",
+    IGUI_VehiclePartCH88Trunk = "Postel skladování",
+}

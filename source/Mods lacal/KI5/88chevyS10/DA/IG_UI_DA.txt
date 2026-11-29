@@ -1,0 +1,8 @@
+IG_UI_DA = {
+    IGUI_VehicleName88chevyS10 = "'88 Chevrolet S10",
+    IGUI_VehiclePartCH88Rollbar = "Styrtbøjle",
+    IGUI_VehiclePartCH88Roofrack = "Tagbagagebærer",
+    IGUI_VehiclePartCH88BedCover = "Laddækken",
+    IGUI_VehiclePartCH88TrunkDoorTop = "Bed Cover Lidt",
+    IGUI_VehiclePartCH88Trunk = "Bed opbevaring",
+}

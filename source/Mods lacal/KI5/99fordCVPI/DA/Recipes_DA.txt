@@ -1,0 +1,14 @@
+Recipes_DA = {
+    Recipe_99fordCVPIMakeHood = "Fremstil motorhjelm — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "Fremstil fordør — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "Fremstil bagdør — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "Fremstil bagagerumsklap — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "Fremstil forsæde — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "Fremstil bagsæde — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "Fremstil forrude — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "Fremstil forreste siderude — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "Fremstil bageste siderude — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "Fremstil bagrude — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "Fremstil skubbekofanger — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "Ford Cab 99 og Cvpi Barrier",
+}

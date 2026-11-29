@@ -1,0 +1,13 @@
+Recipes_STREW = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersUtilityMakeMudflaps = "Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersUtilityMakeTarp = "Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersCargoMakeRollDoor = "Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersCargoMakeSplitDoors = "Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie with Strewberrie",
+    Recipe_KI5trailersCargoDoor = "Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+}

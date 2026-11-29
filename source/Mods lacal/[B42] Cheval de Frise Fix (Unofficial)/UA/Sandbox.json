@@ -1,0 +1,11 @@
+{
+    "Sandbox_ChevalDeFrise": "Протизомбієві рогатки",
+    "Sandbox_ChevalDeFrise_WoodBaseHealth": "Дерево — базова міцність",
+    "Sandbox_ChevalDeFrise_WoodBaseHealth_tooltip": "Міцність дерев’яної рогатки до бонусу за навичку.\nЗагальна міцність = базова + бонус × рівень теслярства (від 3 до 10).",
+    "Sandbox_ChevalDeFrise_WoodScaleHealth": "Дерево — додаткова міцність за рівень теслярства",
+    "Sandbox_ChevalDeFrise_WoodScaleHealth_tooltip": "Додаткова міцність за кожен рівень теслярства майстра (від 3 до 10).",
+    "Sandbox_ChevalDeFrise_MetalBaseHealth": "Метал — базова міцність",
+    "Sandbox_ChevalDeFrise_MetalBaseHealth_tooltip": "Міцність металевої рогатки до бонусу за навичку.\nЗагальна міцність = базова + бонус × рівень металообробки (від 3 до 10).",
+    "Sandbox_ChevalDeFrise_MetalScaleHealth": "Метал — додаткова міцність за рівень металообробки",
+    "Sandbox_ChevalDeFrise_MetalScaleHealth_tooltip": "Додаткова міцність за кожен рівень металообробки майстра (від 3 до 10)."
+}

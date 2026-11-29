@@ -1,0 +1,16 @@
+Recipes_PL = {
+    Recipe_92fordCVPIMakeHood = "Wytwórz: Maska — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontDoor = "Wytwórz: Przednie drzwi — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearDoor = "Wytwórz: Tylne drzwi — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeTrunkLid = "Wytwórz: Pokrywa bagażnika — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSeat = "Wytwórz: Przedni fotel — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSeat = "Wytwórz: Tylne siedzenie — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontWindshield = "Wytwórz: Przednia szyba — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSideWindow = "Wytwórz: Przednia szyba boczna — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSideWindow = "Wytwórz: Tylna szyba boczna — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearWindshield = "Wytwórz: Tylna szyba — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper1 = "Wytwórz: Zderzak do przepychania — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper2 = "Wytwórz: Zderzak do przepychania Mk2 — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper3 = "Wytwórz: Zderzak do przepychania Mk3 — 92 Ford CVPI",
+    Recipe_92fordCVPICabBarrier = "Kab 92 Ford Cvpi Barrier - Własność",
+}

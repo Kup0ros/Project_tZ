@@ -1,0 +1,13 @@
+Recipes_FI = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "Valmista: tavaratilan kansi — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeMudflaps = "Valmista: roiskeläpät — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "Valmista: työkalulaatikko — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTarp = "Tee tarp — Utility Trailer",
+    Recipe_KI5trailersCargoMakeRollDoor = "Valmista: ovi — Cargo Trailer Roll",
+    Recipe_KI5trailersCargoMakeSplitDoors = "Tee ovet jakautuvat — Cargo Trailer",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "Tee ovet jaettua rampilla — Livestock Trailer",
+    Recipe_KI5trailersCargoDoor = "Valmista: ovi — Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "Tee sivut leikkaukset — Large Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "Tee sivut leikkaukset — Medium Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "Tee sivut leikkaukset — Small Cargo Trailer",
+}

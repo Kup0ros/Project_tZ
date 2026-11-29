@@ -1,0 +1,5 @@
+IG_UI_DA = {
+    IGUI_VehicleName04vwTouran = "'04 Volkswagen Touran",
+    IGUI_VehiclePartTOU04Trunk = "Bagagerum",
+    IGUI_VehiclePartTOU04Roofrack = "Tagbagagebærer",
+}

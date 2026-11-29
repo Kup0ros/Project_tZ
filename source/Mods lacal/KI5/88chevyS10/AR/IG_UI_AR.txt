@@ -1,0 +1,8 @@
+IG_UI_AR = {
+    IGUI_VehicleName88chevyS10 = "'88 Chevrolet S10",
+    IGUI_VehiclePartCH88Rollbar = "قضيب الحماية من الانقلاب",
+    IGUI_VehiclePartCH88Roofrack = "حامل الأمتعة على السقف",
+    IGUI_VehiclePartCH88BedCover = "غطاء حوض الشحن",
+    IGUI_VehiclePartCH88TrunkDoorTop = "سرير غطاء ليد",
+    IGUI_VehiclePartCH88Trunk = "سرير التخزين",
+}

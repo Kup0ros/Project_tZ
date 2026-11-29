@@ -1,0 +1,9 @@
+Recipes_CN = {
+    Recipe_84cadillacDeVilleMakeHood = "制作引擎盖 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeTrunkLid = "制作后备箱盖 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontSeat = "制作前排座椅 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearSeat = "制作后排座椅 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontBumper = "制作前保险杠 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "制作加固前保险杠 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearBumper = "制作后保险杠 — 84 Cadillac DeVille",
+}

@@ -1,0 +1,6 @@
+IG_UI_IT = {
+    IGUI_VehicleName91lexusLS400 = "'91 Lexus LS400",
+    IGUI_VehiclePartLS400Trunk = "Bagagliaio",
+    IGUI_VehiclePartLS400Roofrack = "Portapacchi sul tetto",
+    IGUI_VehiclePartLS400Sunroof = "Tettuccio apribile",
+}

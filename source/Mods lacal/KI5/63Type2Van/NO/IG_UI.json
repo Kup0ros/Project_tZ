@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (Varebil)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (Varebil)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (Varebil)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (Varebil)",
+    "IGUI_VehiclePartVAN63Trunk": "Bagasjerom",
+    "IGUI_VehiclePartVAN63InnerTrunk": "Bakre trunk lagring",
+    "IGUI_VehiclePartVAN63Roofrack": "Takstativ",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "Vinn Roofrack",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "Løft Toolbox",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "Rett verktøylokke",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "Under venstre sitteplass",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "Under rett sete",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "Under venstre sitteplass",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "Under rett sete",
+    "IGUI_VehiclePartVAN63TarpCover": "Tarp dekning",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "Høydevalg til venstre",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "Høyre Guard"
+}

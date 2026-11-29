@@ -1,0 +1,3 @@
+Sandbox_RO = {
+    Sandbox_DAMN_AllowShitSpawns = "Ajută la pre-spaun pentru Jim Lahey's New Yorker",
+}

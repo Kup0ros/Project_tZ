@@ -1,0 +1,6 @@
+IG_UI_RO = {
+    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (Interceptorul poliției)",
+    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (neînţeles)",
+    IGUI_VehiclePartCVPI99Barrier = "Barrieră Cab",
+    IGUI_VehiclePartCVPI99Trunk = "Portbagaj",
+}

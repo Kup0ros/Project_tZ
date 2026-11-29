@@ -1,0 +1,9 @@
+Recipes_PL = {
+    Recipe_84cadillacDeVilleMakeHood = "Wytwórz: Maska — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeTrunkLid = "Wytwórz: Pokrywa bagażnika — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontSeat = "Wytwórz: Przedni fotel — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearSeat = "Wytwórz: Tylne siedzenie — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontBumper = "Wytwórz: Przedni zderzak — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Wytwórz: Wzmocniony przedni zderzak — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearBumper = "Wytwórz: Tylny zderzak — 84 Cadillac DeVille",
+}

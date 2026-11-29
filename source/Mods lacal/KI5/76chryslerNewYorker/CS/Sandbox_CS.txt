@@ -1,0 +1,3 @@
+Sandbox_CS = {
+    Sandbox_DAMN_AllowShitSpawns = "Představte si, jak se dostat do New Yorkeru Jim Lahey",
+}

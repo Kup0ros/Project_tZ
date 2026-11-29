@@ -1,0 +1,10 @@
+IG_UI_UA = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Ford Escort (купе)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (седан)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (універсал)",
+    IGUI_VehiclePartESC70TrunkS = "Багажник",
+    IGUI_VehiclePartESC70TrunkW = "Багажник",
+    IGUI_VehiclePartESC70Roofrack = "Багажник на даху",
+    IGUI_VehiclePartESC70Lights = "Ралійні фари",
+}

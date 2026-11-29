@@ -1,0 +1,10 @@
+IG_UI_DA = {
+    IGUI_VehicleName70fordEscortCoupe = "70 Ford Escort (køber)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (Sidre)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (Stationcar)",
+    IGUI_VehiclePartESC70TrunkS = "Bagagerum",
+    IGUI_VehiclePartESC70TrunkW = "Bagagerum",
+    IGUI_VehiclePartESC70Roofrack = "Opbevaring på tagbagagebæreren",
+    IGUI_VehiclePartESC70Lights = "Færgerne af Rally",
+}

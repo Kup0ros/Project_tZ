@@ -1,0 +1,3 @@
+Sandbox_ID = {
+    Sandbox_DAMN_AllowShitSpawns = "Dapatkan preset spawn untuk Jim Lahey's New Yorker",
+}

@@ -1,0 +1,6 @@
+IG_UI_ES_CL = {
+    IGUI_VehicleName85chevyStepVan = "'85 Chevrolet (El paso Van)",
+    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
+    IGUI_VehiclePartSTP85Trunk1 = "Maletero",
+    IGUI_VehiclePartSTP85Roofrack = "Portaequipajes de techo",
+}

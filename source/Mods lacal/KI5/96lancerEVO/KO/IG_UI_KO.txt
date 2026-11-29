@@ -1,0 +1,6 @@
+IG_UI_KO = {
+    IGUI_VehicleName96lancerEVO = "'96 Mitsubishi Lancer EVO IV (수입)",
+    IGUI_VehicleName96lancerEVOlhd = "'96 Mitsubishi Lancer EVO IV (변환)",
+    IGUI_VehiclePartEVO4Trunk = "트렁크 적재 공간",
+    IGUI_VehiclePartEVO4Roofrack = "루프 랙",
+}

@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (Фургон)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (Фургон)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (Фургон)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (Фургон)",
+    "IGUI_VehiclePartVAN63Trunk": "Багажник",
+    "IGUI_VehiclePartVAN63InnerTrunk": "Задний тракт хранения",
+    "IGUI_VehiclePartVAN63Roofrack": "Багажник на крыше",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "Уолт Роуфрак",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "Левая Toolbox",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "Правильный инструмент",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "Под левым сидением",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "Под правильным сидением",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "Под левым сидением",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "Под правильным сидением",
+    "IGUI_VehiclePartVAN63TarpCover": "Тарп покрытие",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "Левая сторона",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "Главная > Правый охранник"
+}

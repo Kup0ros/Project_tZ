@@ -1,0 +1,9 @@
+Recipes_TH = {
+    Recipe_84cadillacDeVilleMakeHood = "ทำฝากระโปรงหน้า — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeTrunkLid = "ทำฝาท้ายรถ — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontSeat = "ทำเบาะหน้า — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearSeat = "ทำเบาะหลัง — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontBumper = "ทำกันชนหน้า — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "ทำกันชนหน้าเสริมความแข็งแรง — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearBumper = "ทำกันชนหลัง — 84 Cadillac DeVille",
+}

@@ -1,0 +1,3 @@
+Sandbox_CH = {
+    Sandbox_DAMN_AllowShitSpawns = "允許預定滑板為吉姆·拉希的新約克",
+}

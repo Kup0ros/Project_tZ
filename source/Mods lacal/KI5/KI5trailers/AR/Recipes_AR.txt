@@ -1,0 +1,13 @@
+Recipes_AR = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "اصنع غطاء صندوق الأمتعة — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeMudflaps = "اصنع واقيات الطين — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "اصنع صندوق أدوات — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTarp = "جعل الورق — Utility Trailer",
+    Recipe_KI5trailersCargoMakeRollDoor = "اصنع باب — Cargo Trailer Roll",
+    Recipe_KI5trailersCargoMakeSplitDoors = "جعل البابات المشتركة — Cargo Trailer",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "جعل البابات المشتركة مع الرافعة — Livestock Trailer",
+    Recipe_KI5trailersCargoDoor = "اصنع باب — Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "جعل الجانب يضيء — Large Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "جعل الجانب يضيء — Medium Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "جعل الجانب يضيء — Small Cargo Trailer",
+}

@@ -1,0 +1,9 @@
+Recipes_KO = {
+    Recipe_84cadillacDeVilleMakeHood = "보닛 만들기 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeTrunkLid = "트렁크 덮개 만들기 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontSeat = "앞좌석 만들기 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearSeat = "뒷좌석 만들기 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontBumper = "앞 범퍼 만들기 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "강화 앞 범퍼 만들기 — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearBumper = "뒤 범퍼 만들기 — 84 Cadillac DeVille",
+}

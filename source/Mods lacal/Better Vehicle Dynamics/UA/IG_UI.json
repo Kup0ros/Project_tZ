@@ -1,0 +1,20 @@
+{
+    "IGUI_BVD_ModOptionsName": "Покращена фізика транспорту",
+    "IGUI_BVD_SkidVolume": "Гучність вереску шин",
+    "IGUI_BVD_SkidVolume_Tooltip": "Гучність вереску шин під час заносу авто.",
+    "IGUI_BVD_TowedSkidding": "Вереск шин буксированих авто",
+    "IGUI_BVD_TowedSkidding_Tooltip": "Відтворювати вереск шин також у буксированих авто.",
+    "IGUI_BVD_ModOptionHeaderTransmission": "ПЕРЕДАВАННЯ ВІРУСУ:",
+    "IGUI_BVD_ManualShift": "Механічна коробка передач",
+    "IGUI_BVD_ManualShift_Tooltip": "Перемикайте передачі вручну за допомогою призначених нижче клавіш.",
+    "IGUI_BVD_AutomaticReverse": "Автоматичний задній хід",
+    "IGUI_BVD_AutomaticReverse_Tooltip": "Автоматично вмикати задню передачу, коли на зупинці натиснуто гальмо.",
+    "IGUI_BVD_ModOptionHeaderKeybinds": "Призначення клавіш",
+    "IGUI_BVD_AnalogThrottle": "Аналогове керування газом",
+    "IGUI_BVD_AnalogThrottle_Tooltip": "Дає змогу плавно дозувати газ.",
+    "IGUI_BVD_JoystickThrottle": "Керування газом із джойстика",
+    "IGUI_BVD_JoystickThrottle_Tooltip": "Дає змогу плавно дозувати газ із геймпада або джойстика.",
+    "IGUI_BVD_ShifterClutch": "ЗЧЕПЛЕННЯ",
+    "IGUI_BVD_ShifterStalled": "ДВИГУН ЗАГЛУХ",
+    "IGUI_BVD_ClutchKey": "Зчеплення (утримувати)"
+}

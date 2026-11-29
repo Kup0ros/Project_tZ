@@ -1,0 +1,5 @@
+IG_UI_ID = {
+    IGUI_VehicleName96saturnSL2 = "'96 Saturn SL2",
+    IGUI_VehiclePartSAT96Trunk = "Bagasi",
+    IGUI_VehiclePartSAT96Roofrack = "Rak Atap",
+}

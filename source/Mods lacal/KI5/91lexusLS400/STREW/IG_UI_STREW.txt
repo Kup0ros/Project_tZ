@@ -1,0 +1,6 @@
+IG_UI_STREW = {
+    IGUI_VehicleName91lexusLS400 = "'91 Lexus LS400",
+    IGUI_VehiclePartLS400Trunk = "Strewberrie Strewberrie",
+    IGUI_VehiclePartLS400Roofrack = "Strewberrie",
+    IGUI_VehiclePartLS400Sunroof = "Strewberrie",
+}

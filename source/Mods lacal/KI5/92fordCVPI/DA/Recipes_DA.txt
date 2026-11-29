@@ -1,0 +1,16 @@
+Recipes_DA = {
+    Recipe_92fordCVPIMakeHood = "Fremstil motorhjelm — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontDoor = "Fremstil fordør — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearDoor = "Fremstil bagdør — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeTrunkLid = "Fremstil bagagerumsklap — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSeat = "Fremstil forsæde — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSeat = "Fremstil bagsæde — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontWindshield = "Fremstil forrude — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSideWindow = "Fremstil forreste siderude — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSideWindow = "Fremstil bageste siderude — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearWindshield = "Fremstil bagrude — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper1 = "Fremstil skubbekofanger — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper2 = "Fremstil skubbekofanger Mk2 — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper3 = "Fremstil skubbekofanger Mk3 — 92 Ford CVPI",
+    Recipe_92fordCVPICabBarrier = "Ford Cvpi-barrieren 92",
+}

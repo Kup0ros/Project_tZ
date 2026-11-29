@@ -1,0 +1,6 @@
+IG_UI_ID = {
+    IGUI_VehicleName91lexusLS400 = "'91 Lexus LS400",
+    IGUI_VehiclePartLS400Trunk = "Bagasi",
+    IGUI_VehiclePartLS400Roofrack = "Rak Atap",
+    IGUI_VehiclePartLS400Sunroof = "Sunrise",
+}

@@ -1,0 +1,7 @@
+IG_UI_TR = {
+    IGUI_VehicleName76chryslerNewYorker = "'76 Chrysler New Yorker",
+    IGUI_VehicleName76chryslerNewYorkerTPB = "'76 Chrysler New Yorker TPB",
+    IGUI_VehiclePartCNY76Trunk = "Gövde",
+    IGUI_VehiclePartCNY76Roofrack = "Tavan Bagajı",
+    IGUI_VehiclePartCNY76LightCovers = "Işık Kapakları",
+}

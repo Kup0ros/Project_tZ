@@ -1,0 +1,3 @@
+Sandbox_IT = {
+    Sandbox_DAMN_AllowShitSpawns = "Abilita il preset per lo spawn della New Yorker di Jim Lahey",
+}

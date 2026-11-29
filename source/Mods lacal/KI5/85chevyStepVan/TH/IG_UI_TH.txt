@@ -1,0 +1,6 @@
+IG_UI_TH = {
+    IGUI_VehicleName85chevyStepVan = "'85 Chevrolet (ขั้นตอน)",
+    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
+    IGUI_VehiclePartSTP85Trunk1 = "พื้นที่เก็บของกระโปรงหลัง",
+    IGUI_VehiclePartSTP85Roofrack = "แร็กหลังคา",
+}

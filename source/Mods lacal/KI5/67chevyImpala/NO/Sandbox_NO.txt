@@ -1,0 +1,3 @@
+Sandbox_NO = {
+    Sandbox_DAMN_AllowBabySpawns = "Oppsett av 67 Impala Baby",
+}

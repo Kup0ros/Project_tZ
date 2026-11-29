@@ -1,0 +1,3 @@
+Sandbox_RU = {
+    Sandbox_DAMN_AllowShitSpawns = "Предыдущая статьяСпей для New Yorker Jim Lahey",
+}

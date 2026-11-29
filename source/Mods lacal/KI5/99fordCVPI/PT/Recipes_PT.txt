@@ -1,0 +1,14 @@
+Recipes_PT = {
+    Recipe_99fordCVPIMakeHood = "Fabricar capot — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "Fabricar porta dianteira — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "Fabricar porta traseira — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "Fabricar tampa da bagageira — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "Fabricar banco dianteiro — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "Fabricar banco traseiro — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "Fabricar para-brisas dianteiro — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "Fabricar vidro lateral dianteiro — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "Fabricar vidro lateral traseiro — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "Fabricar vidro traseiro — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "Fabricar para-choques de empurrar — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "Cab 99 Ford Barreira CVPI",
+}

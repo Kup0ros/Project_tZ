@@ -1,0 +1,6 @@
+IG_UI_PTBR = {
+    IGUI_VehicleName96lancerEVO = "'96 Mitsubishi Lancer EVO IV (Importado)",
+    IGUI_VehicleName96lancerEVOlhd = "'96 Mitsubishi Lancer EVO IV (Conversão)",
+    IGUI_VehiclePartEVO4Trunk = "Porta-malas",
+    IGUI_VehiclePartEVO4Roofrack = "Bagageiro de teto",
+}

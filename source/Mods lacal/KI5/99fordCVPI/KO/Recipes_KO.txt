@@ -1,0 +1,14 @@
+Recipes_KO = {
+    Recipe_99fordCVPIMakeHood = "보닛 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "앞문 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "뒷문 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "트렁크 덮개 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "앞좌석 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "뒷좌석 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "앞유리 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "앞쪽 측면 창문 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "뒤쪽 측면 창문 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "뒷유리 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "밀어내기용 범퍼 만들기 — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "카브 99 포드 CVPI 장벽",
+}

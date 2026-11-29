@@ -1,0 +1,16 @@
+Recipes_PT = {
+    Recipe_92fordCVPIMakeHood = "Fabricar capot — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontDoor = "Fabricar porta dianteira — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearDoor = "Fabricar porta traseira — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeTrunkLid = "Fabricar tampa da bagageira — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSeat = "Fabricar banco dianteiro — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSeat = "Fabricar banco traseiro — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontWindshield = "Fabricar para-brisas dianteiro — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSideWindow = "Fabricar vidro lateral dianteiro — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSideWindow = "Fabricar vidro lateral traseiro — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearWindshield = "Fabricar vidro traseiro — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper1 = "Fabricar para-choques de empurrar — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper2 = "Fabricar para-choques de empurrar Mk2 — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper3 = "Fabricar para-choques de empurrar Mk3 — 92 Ford CVPI",
+    Recipe_92fordCVPICabBarrier = "Cab 92 Ford Barreira CVPI",
+}

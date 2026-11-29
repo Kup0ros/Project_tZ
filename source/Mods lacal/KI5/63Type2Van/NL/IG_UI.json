@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (Bestelwagen)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (Bestelwagen)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (Bestelwagen)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (Bestelwagen)",
+    "IGUI_VehiclePartVAN63Trunk": "Kofferbak",
+    "IGUI_VehiclePartVAN63InnerTrunk": "achterliggende opslag",
+    "IGUI_VehiclePartVAN63Roofrack": "Imperiaal",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "Gevonden Roofrack",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "Links Toolbox",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "De juiste toolbox",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "Onder de linker zitplaats",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "Onder de rechter zitplaats",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "Onder de linker zitplaats",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "Onder de rechter zitplaats",
+    "IGUI_VehiclePartVAN63TarpCover": "Tarp bedekking",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "Left Guard Hoofdlicht",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "Hoofdlicht rechts wacht"
+}

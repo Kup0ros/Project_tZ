@@ -1,0 +1,10 @@
+IG_UI_ID = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Ford Escort (Kupon)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (Setan)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (Mobil Station Wagon)",
+    IGUI_VehiclePartESC70TrunkS = "Bagasi",
+    IGUI_VehiclePartESC70TrunkW = "Bagasi",
+    IGUI_VehiclePartESC70Roofrack = "Ruang Penyimpanan Rak Atap",
+    IGUI_VehiclePartESC70Lights = "Rally Lampu",
+}

@@ -1,0 +1,3 @@
+Sandbox_TR = {
+    Sandbox_DAMN_AllowBabySpawns = "67 Impala Bebek için ön ayarlanabilir",
+}

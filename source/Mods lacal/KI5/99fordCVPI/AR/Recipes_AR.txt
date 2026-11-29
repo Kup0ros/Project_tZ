@@ -1,0 +1,14 @@
+Recipes_AR = {
+    Recipe_99fordCVPIMakeHood = "اصنع غطاء المحرك — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "اصنع الباب الأمامي — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "اصنع الباب الخلفي — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "اصنع غطاء صندوق الأمتعة — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "اصنع المقعد الأمامي — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "اصنع المقعد الخلفي — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "اصنع الزجاج الأمامي — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "اصنع النافذة الجانبية الأمامية — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "اصنع النافذة الجانبية الخلفية — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "اصنع الزجاج الخلفي — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "اصنع مصد دفع — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "كاب 99 فورد كوبي",
+}

@@ -1,0 +1,10 @@
+IG_UI_STREW = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Strewberrie Strewberrie Strewberrie",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Strewberrie Strewberrie Strewberrie",
+    IGUI_VehicleName70fordEscortWagon = "'70 Strewberrie Strewberrie Strewberrie",
+    IGUI_VehiclePartESC70TrunkS = "Strewberrie Strewberrie",
+    IGUI_VehiclePartESC70TrunkW = "Strewberrie Strewberrie",
+    IGUI_VehiclePartESC70Roofrack = "Strewberrie Strewberrie",
+    IGUI_VehiclePartESC70Lights = "Strewberrie Strewberrie",
+}

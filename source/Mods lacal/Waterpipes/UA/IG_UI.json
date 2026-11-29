@@ -1,0 +1,18 @@
+{
+    "IGUI_CraftCategory_Plumbing": "Водопровід",
+    "IGUI_CraftingCategories_Plumbing": "Водопровід",
+    "IGUI_WP_Status": "Статус",
+    "IGUI_WP_Active": "Активно",
+    "IGUI_WP_Inactive": "Неактивно",
+    "IGUI_WP_Electricity": "Живлення",
+    "IGUI_WP_Available": "Доступно",
+    "IGUI_WP_Unavailable": "Недоступно",
+    "IGUI_WP_ConnectedSource": "Підключене джерело",
+    "IGUI_WP_Water": "Полити",
+    "IGUI_WP_Gas": "Пальне",
+    "IGUI_WP_None": "Немає",
+    "IGUI_WP_Efficiency": "Ефективність",
+    "IGUI_WP_Filter": "Фільтр",
+    "IGUI_WP_NA": "Н/Д",
+    "IGUI_WP_PumpInfoText": "Ефективність насоса з часом падає. <LINE> Зношений насос може зупинитися або зайнятися! <LINE> Додайте деревне вугілля, щоб фільтрувати забруднену воду. <LINE>"
+}

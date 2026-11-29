@@ -1,0 +1,10 @@
+IG_UI_AR = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Ford Escort (كوبا)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (سيان)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (سيارة ستيشن)",
+    IGUI_VehiclePartESC70TrunkS = "صندوق الأمتعة",
+    IGUI_VehiclePartESC70TrunkW = "صندوق الأمتعة",
+    IGUI_VehiclePartESC70Roofrack = "رف التخزين على السقف",
+    IGUI_VehiclePartESC70Lights = "إضاءة رالي",
+}

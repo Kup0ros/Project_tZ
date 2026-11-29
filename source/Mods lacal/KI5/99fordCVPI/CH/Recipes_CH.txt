@@ -1,0 +1,14 @@
+Recipes_CH = {
+    Recipe_99fordCVPIMakeHood = "製作引擎蓋 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "製作前車門 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "製作後車門 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "製作行李廂蓋 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "製作前座座椅 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "製作後座座椅 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "製作前擋風玻璃 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "製作前側車窗 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "製作後側車窗 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "製作後擋風玻璃 — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "製作推撞保險桿 — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "福特99CBPI障礙",
+}

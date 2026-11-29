@@ -1,0 +1,3 @@
+Sandbox_UA = {
+    Sandbox_DAMN_AllowBabySpawns = "Увімкнути появу '67 Impala Baby у визначеному місці",
+}

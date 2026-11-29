@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (厢式货车)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (厢式货车)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (厢式货车)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (厢式货车)",
+    "IGUI_VehiclePartVAN63Trunk": "后备箱储物空间",
+    "IGUI_VehiclePartVAN63InnerTrunk": "背部 托管",
+    "IGUI_VehiclePartVAN63Roofrack": "车顶行李架",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "饰 Roofrack",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "左 Toolbox",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "正确的工具箱",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "左座位下",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "右座位下",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "左座位下",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "右座位下",
+    "IGUI_VehiclePartVAN63TarpCover": "⁇  覆盖",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "左边警卫",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "右守卫"
+}

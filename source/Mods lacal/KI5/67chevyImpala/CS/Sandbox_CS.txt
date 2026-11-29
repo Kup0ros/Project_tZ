@@ -1,0 +1,3 @@
+Sandbox_CS = {
+    Sandbox_DAMN_AllowBabySpawns = "Představení špína pro 67 Impala Baby",
+}

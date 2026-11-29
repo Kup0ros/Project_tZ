@@ -1,0 +1,8 @@
+IG_UI_FI = {
+    IGUI_VehicleName88chevyS10 = "'88 Chevrolet S10",
+    IGUI_VehiclePartCH88Rollbar = "Turvakaari",
+    IGUI_VehiclePartCH88Roofrack = "Kattoteline",
+    IGUI_VehiclePartCH88BedCover = "Lavakate",
+    IGUI_VehiclePartCH88TrunkDoorTop = "Sänky kattaa",
+    IGUI_VehiclePartCH88Trunk = "Sänky varastointi",
+}

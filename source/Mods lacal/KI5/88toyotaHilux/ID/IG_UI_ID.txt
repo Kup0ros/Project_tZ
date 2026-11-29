@@ -1,0 +1,8 @@
+IG_UI_ID = {
+    IGUI_VehicleName88toyotaHiluxSC = "'88 Toyota Hilux",
+    IGUI_VehicleName88toyotaHiluxXC = "'88 Toyota Hilux Xtra Cab",
+    IGUI_VehicleName88toyotaHiluxXCS = "'88 Toyota Hilux Xtra Cab Special",
+    IGUI_VehiclePartHLX88Trunk = "Bagasi",
+    IGUI_VehiclePartHLX88TruckBedExtras = "Tiket Addon",
+    IGUI_VehiclePartHLX88Roofrack = "Rak Atap",
+}

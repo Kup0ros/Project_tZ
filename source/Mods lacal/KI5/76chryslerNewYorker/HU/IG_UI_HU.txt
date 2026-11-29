@@ -1,0 +1,7 @@
+IG_UI_HU = {
+    IGUI_VehicleName76chryslerNewYorker = "'76 Chrysler New Yorker",
+    IGUI_VehicleName76chryslerNewYorkerTPB = "'76 Chrysler New Yorker TPB",
+    IGUI_VehiclePartCNY76Trunk = "Csomagtér",
+    IGUI_VehiclePartCNY76Roofrack = "Tetőcsomagtartó",
+    IGUI_VehiclePartCNY76LightCovers = "Fényt fed",
+}

@@ -1,0 +1,9 @@
+IG_UI_CN = {
+    IGUI_VehicleName87toyotaCorollaAE92levin = "'87 Toyota Corolla AE92 Levin",
+    IGUI_VehicleName87toyotaCorollaAE92levinLhd = "'87 Toyota Corolla AE92 Levin (转换)",
+    IGUI_VehicleName87toyotaCorollaAE92trueno = "'87 Toyota Corolla AE92 Trueno",
+    IGUI_VehicleName87toyotaCorollaAE92truenoLhd = "'87 Toyota Corolla AE92 Trueno (转换)",
+    IGUI_VehiclePartAE92Trunk = "后备箱储物空间",
+    IGUI_VehiclePartAE92Roofrack = "车顶行李架",
+    IGUI_VehiclePartAE92PopupLights = "光明POPUP",
+}

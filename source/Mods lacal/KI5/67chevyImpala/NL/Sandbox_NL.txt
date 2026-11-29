@@ -1,0 +1,3 @@
+Sandbox_NL = {
+    Sandbox_DAMN_AllowBabySpawns = "Voorbereidingen voor de 67 Impala Baby",
+}

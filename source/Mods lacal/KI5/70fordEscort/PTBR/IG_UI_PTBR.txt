@@ -1,0 +1,10 @@
+IG_UI_PTBR = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Ford Escort (CUPE)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (SÃO)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (Perua)",
+    IGUI_VehiclePartESC70TrunkS = "Porta-malas",
+    IGUI_VehiclePartESC70TrunkW = "Porta-malas",
+    IGUI_VehiclePartESC70Roofrack = "Compartimento do bagageiro de teto",
+    IGUI_VehiclePartESC70Lights = "Rally Faroe",
+}

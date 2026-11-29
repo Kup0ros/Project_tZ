@@ -1,0 +1,5 @@
+Sandbox_JP = {
+    Sandbox_DAMN_AllowEV6spawns = "フォード・ムスタン 69 フォード・ムスタン V6",
+    Sandbox_DAMN_AllowTBCspawns = "フォード・ムスタン「69」の大社長",
+    Sandbox_DAMN_AllowUBCspawns = "フォード・ムスタン69「Ford Mustang Ultimate Big Chief」",
+}

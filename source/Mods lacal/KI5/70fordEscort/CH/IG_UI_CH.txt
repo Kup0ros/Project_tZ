@@ -1,0 +1,10 @@
+IG_UI_CH = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Ford Escort (杯子)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (西安)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (旅行車)",
+    IGUI_VehiclePartESC70TrunkS = "行李廂收納空間",
+    IGUI_VehiclePartESC70TrunkW = "行李廂收納空間",
+    IGUI_VehiclePartESC70Roofrack = "車頂行李架收納空間",
+    IGUI_VehiclePartESC70Lights = "拉里燈",
+}

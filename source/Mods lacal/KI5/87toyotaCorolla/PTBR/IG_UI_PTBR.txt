@@ -1,0 +1,9 @@
+IG_UI_PTBR = {
+    IGUI_VehicleName87toyotaCorollaAE92levin = "'87 Toyota Corolla AE92 Levin",
+    IGUI_VehicleName87toyotaCorollaAE92levinLhd = "'87 Toyota Corolla AE92 Levin (Conversão)",
+    IGUI_VehicleName87toyotaCorollaAE92trueno = "'87 Toyota Corolla AE92 Trueno",
+    IGUI_VehicleName87toyotaCorollaAE92truenoLhd = "'87 Toyota Corolla AE92 Trueno (Conversão)",
+    IGUI_VehiclePartAE92Trunk = "Porta-malas",
+    IGUI_VehiclePartAE92Roofrack = "Bagageiro de teto",
+    IGUI_VehiclePartAE92PopupLights = "Fãs de luz",
+}

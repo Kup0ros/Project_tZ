@@ -1,0 +1,3 @@
+Sandbox_TH = {
+    Sandbox_DAMN_AllowBabySpawns = "ปรับแต่งสปริงสําหรับ 67 Impala Baby",
+}

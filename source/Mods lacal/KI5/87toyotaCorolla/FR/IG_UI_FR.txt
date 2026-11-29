@@ -1,0 +1,9 @@
+IG_UI_FR = {
+    IGUI_VehicleName87toyotaCorollaAE92levin = "'87 Toyota Corolla AE92 Levin",
+    IGUI_VehicleName87toyotaCorollaAE92levinLhd = "'87 Toyota Corolla AE92 Levin (Convertis)",
+    IGUI_VehicleName87toyotaCorollaAE92trueno = "'87 Toyota Corolla AE92 Trueno",
+    IGUI_VehicleName87toyotaCorollaAE92truenoLhd = "'87 Toyota Corolla AE92 Trueno (Convertis)",
+    IGUI_VehiclePartAE92Trunk = "Coffre de rangement",
+    IGUI_VehiclePartAE92Roofrack = "Coffre de Toit",
+    IGUI_VehiclePartAE92PopupLights = "Les lumières popup",
+}

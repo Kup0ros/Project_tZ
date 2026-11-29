@@ -1,0 +1,8 @@
+IG_UI_KO = {
+    IGUI_VehicleName88chevyS10 = "'88 Chevrolet S10",
+    IGUI_VehiclePartCH88Rollbar = "롤바",
+    IGUI_VehiclePartCH88Roofrack = "루프 랙",
+    IGUI_VehiclePartCH88BedCover = "적재함 덮개",
+    IGUI_VehiclePartCH88TrunkDoorTop = "침대 덮개",
+    IGUI_VehiclePartCH88Trunk = "침대 저장",
+}

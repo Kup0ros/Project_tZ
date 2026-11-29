@@ -1,0 +1,5 @@
+Sandbox_ES_MX = {
+    Sandbox_DAMN_AllowEV6spawns = "El nuevo Ford Mustang V6 es el 69",
+    Sandbox_DAMN_AllowTBCspawns = "El nuevo Ford 69 Mustang, el gran jefe",
+    Sandbox_DAMN_AllowUBCspawns = "Inicio » Noticias » 69 Ford Mustang Ultimate Big Chief",
+}

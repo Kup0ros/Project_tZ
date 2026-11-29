@@ -1,0 +1,6 @@
+IG_UI_TH = {
+    IGUI_VehicleName91lexusLS400 = "'91 Lexus LS400",
+    IGUI_VehiclePartLS400Trunk = "พื้นที่เก็บของกระโปรงหลัง",
+    IGUI_VehiclePartLS400Roofrack = "แร็กหลังคา",
+    IGUI_VehiclePartLS400Sunroof = "ซันโฟ",
+}

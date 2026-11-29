@@ -1,0 +1,13 @@
+Recipes_ES = {
+    Recipe_88ChevyS10MakeHood = "Fabricar capó — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontDoor = "Fabricar puerta delantera — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTrunkLid = "Fabricar tapa del maletero — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTopTrunkLid = "Fabricar tapa superior del maletero — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontWindshield = "Fabricar parabrisas delantero — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontSideWindow = "Fabricar ventanilla lateral delantera — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearWindshield = "Fabricar luneta trasera — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontBumper = "Fabricar parachoques delantero — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearBumper = "Fabricar parachoques trasero — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeReinforcedFrontBumper = "Fabricar parachoques delantero reforzado — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeBedCap = "Hacer cama Cap — 88 Chevrolet S10",
+}

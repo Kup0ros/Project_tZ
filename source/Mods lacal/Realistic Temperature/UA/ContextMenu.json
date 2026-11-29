@@ -1,0 +1,8 @@
+{
+    "ContextMenu_RCTurnOffHeater": "Ввімкнути обігрівач",
+    "ContextMenu_RCTurnOnHeater": "Вимкнути обігрівач",
+    "ContextMenu_RCDetachPropaneTank": "Відчепити пропановий балон",
+    "ContextMenu_RCAttachPropaneTank": "Вчепити пропановий балон",
+    "ContextMenu_NeedPropaneTank": "Потрібен пропановий балон",
+    "ContextMenu_RCNeedsElectricity": "Потрібна електроенергія"
+}

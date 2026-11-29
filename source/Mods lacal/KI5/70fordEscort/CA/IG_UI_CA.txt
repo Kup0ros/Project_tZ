@@ -1,0 +1,10 @@
+IG_UI_CA = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Ford Escort (CUPE)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (Situació)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (Familiar)",
+    IGUI_VehiclePartESC70TrunkS = "Maleter",
+    IGUI_VehiclePartESC70TrunkW = "Maleter",
+    IGUI_VehiclePartESC70Roofrack = "Emmagatzematge de sostre",
+    IGUI_VehiclePartESC70Lights = "Rally llums",
+}

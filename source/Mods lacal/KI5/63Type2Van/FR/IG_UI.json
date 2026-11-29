@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (Fourgon)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (Fourgon)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (Fourgon)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (Fourgon)",
+    "IGUI_VehiclePartVAN63Trunk": "Coffre de rangement",
+    "IGUI_VehiclePartVAN63InnerTrunk": "Réservation de la tronc",
+    "IGUI_VehiclePartVAN63Roofrack": "Coffre de Toit",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "Roi de Roofrack",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "Le boîtier de outils",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "La bonne boîte d'outils",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "Sous le siège gauche",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "Sous le siège droit",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "Sous le siège gauche",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "Sous le siège droit",
+    "IGUI_VehiclePartVAN63TarpCover": "couverture tarp",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "Le feu de gauche garde",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "Le haut-parleur droit"
+}

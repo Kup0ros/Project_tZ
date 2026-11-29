@@ -1,0 +1,13 @@
+Recipes_AR = {
+    Recipe_88ChevyS10MakeHood = "اصنع غطاء المحرك — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontDoor = "اصنع الباب الأمامي — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTrunkLid = "اصنع غطاء صندوق الأمتعة — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTopTrunkLid = "اصنع غطاء صندوق الأمتعة العلوي — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontWindshield = "اصنع الزجاج الأمامي — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontSideWindow = "اصنع النافذة الجانبية الأمامية — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearWindshield = "اصنع الزجاج الخلفي — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontBumper = "اصنع المصد الأمامي — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearBumper = "اصنع المصد الخلفي — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeReinforcedFrontBumper = "اصنع مصد أمامي معزز — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeBedCap = "جعل سرير كاب — 88 Chevrolet S10",
+}

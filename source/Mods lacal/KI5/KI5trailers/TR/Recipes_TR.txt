@@ -1,0 +1,13 @@
+Recipes_TR = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "Bagaj Kapağı Yap — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeMudflaps = "Paçalıklar Yap — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "Alet Kutusu Yap — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTarp = "Tarp Yapın — Utility Trailer",
+    Recipe_KI5trailersCargoMakeRollDoor = "Kapı Yap — Cargo Trailer Roll",
+    Recipe_KI5trailersCargoMakeSplitDoors = "Kapıları bölün — Cargo Trailer",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "Ramp ile kapıları bölün — Livestock Trailer",
+    Recipe_KI5trailersCargoDoor = "Kapı Yap — Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "Yan Çıplak Yapın — Large Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "Yan Çıplak Yapın — Medium Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "Yan Çıplak Yapın — Small Cargo Trailer",
+}

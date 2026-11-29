@@ -1,0 +1,3 @@
+Sandbox_CN = {
+    Sandbox_DAMN_AllowBabySpawns = "可预定喷雾为67 Impala Baby",
+}

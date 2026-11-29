@@ -1,0 +1,13 @@
+Recipes_CA = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "Fabricar tapa del maleter — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeMudflaps = "Fabricar parafangs de goma — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "Fabricar caixa d’eines — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTarp = "Fes el Tarp — Utility Trailer",
+    Recipe_KI5trailersCargoMakeRollDoor = "Fabricar porta — Cargo Trailer Roll",
+    Recipe_KI5trailersCargoMakeSplitDoors = "Fes les portes dividides — Cargo Trailer",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "Fes portes dividides amb ramp — Livestock Trailer",
+    Recipe_KI5trailersCargoDoor = "Fabricar porta — Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "Fes una part de flors — Large Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "Fes una part de flors — Medium Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "Fes una part de flors — Small Cargo Trailer",
+}

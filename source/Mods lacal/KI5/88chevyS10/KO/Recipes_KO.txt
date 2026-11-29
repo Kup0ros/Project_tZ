@@ -1,0 +1,13 @@
+Recipes_KO = {
+    Recipe_88ChevyS10MakeHood = "보닛 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontDoor = "앞문 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTrunkLid = "트렁크 덮개 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTopTrunkLid = "트렁크 상단 덮개 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontWindshield = "앞유리 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontSideWindow = "앞쪽 측면 창문 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearWindshield = "뒷유리 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontBumper = "앞 범퍼 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearBumper = "뒤 범퍼 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeReinforcedFrontBumper = "강화 앞 범퍼 만들기 — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeBedCap = "침대 캡 — 88 Chevrolet S10",
+}

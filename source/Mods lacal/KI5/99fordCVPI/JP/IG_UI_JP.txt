@@ -1,0 +1,6 @@
+IG_UI_JP = {
+    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (警察の接続)",
+    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (無視)",
+    IGUI_VehiclePartCVPI99Barrier = "キャビンバリエ",
+    IGUI_VehiclePartCVPI99Trunk = "トランク収納",
+}

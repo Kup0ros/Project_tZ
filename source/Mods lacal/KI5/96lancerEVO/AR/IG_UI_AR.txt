@@ -1,0 +1,6 @@
+IG_UI_AR = {
+    IGUI_VehicleName96lancerEVO = "'96 Mitsubishi Lancer EVO IV (استيراد)",
+    IGUI_VehicleName96lancerEVOlhd = "'96 Mitsubishi Lancer EVO IV (تحويل)",
+    IGUI_VehiclePartEVO4Trunk = "صندوق الأمتعة",
+    IGUI_VehiclePartEVO4Roofrack = "حامل الأمتعة على السقف",
+}

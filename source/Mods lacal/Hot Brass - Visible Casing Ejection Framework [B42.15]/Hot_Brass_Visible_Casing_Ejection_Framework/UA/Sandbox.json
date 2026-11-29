@@ -1,0 +1,13 @@
+{
+    "Sandbox_HB": "Hot Brass",
+    "Sandbox_HB_PermanentCasings": "Зберігати гільзи після падіння",
+    "Sandbox_HB_PermanentCasings_tooltip": "Гільзи залишаються на підлозі після падіння. Вимкніть, щоб вони були видимі лише під час вильоту й падіння.",
+    "Sandbox_HB_CustomIcons": "Власні іконки",
+    "Sandbox_HB_CustomIcons_tooltip": "Використовувати власні іконки гільз і куль.",
+    "Sandbox_HB_CasingSounds": "Звуки гільз",
+    "Sandbox_HB_CasingSounds_tooltip": "Відтворювати звук удару гільзи об підлогу.",
+    "Sandbox_HB_BanditsCasings": "Увімкнути гільзи від пострілів бандитів (потрібен Bandits від Slayer)",
+    "Sandbox_HB_BanditsCasings_tooltip": "Коли бандити стріляють, із їхньої зброї вилітають гільзи.",
+    "Sandbox_HB_ManualRacking": "Увімкнути ручне досилання набою",
+    "Sandbox_HB_ManualRacking_tooltip": "Гравець має досилати набій вручну. Режим рекомендовано для одиночної гри."
+}

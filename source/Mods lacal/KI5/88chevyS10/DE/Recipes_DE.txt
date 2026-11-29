@@ -1,0 +1,13 @@
+Recipes_DE = {
+    Recipe_88ChevyS10MakeHood = "Motorhaube herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontDoor = "Vordertür herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTrunkLid = "Kofferraumdeckel herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTopTrunkLid = "Oberer Kofferraumdeckel herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontWindshield = "Vordere Windschutzscheibe herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontSideWindow = "Vordere Seitenscheibe herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearWindshield = "Heckscheibe herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontBumper = "Vordere Stoßstange herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearBumper = "Hintere Stoßstange herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeReinforcedFrontBumper = "Verstärkte vordere Stoßstange herstellen — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeBedCap = "Lust auf Bett Cap — 88 Chevrolet S10",
+}

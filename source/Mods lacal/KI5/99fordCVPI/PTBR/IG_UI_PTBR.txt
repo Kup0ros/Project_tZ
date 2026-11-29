@@ -1,0 +1,6 @@
+IG_UI_PTBR = {
+    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (Interceptor da polícia)",
+    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (Não notável)",
+    IGUI_VehiclePartCVPI99Barrier = "Barreira Cab",
+    IGUI_VehiclePartCVPI99Trunk = "Porta-malas",
+}

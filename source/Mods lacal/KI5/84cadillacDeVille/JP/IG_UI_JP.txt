@@ -1,0 +1,5 @@
+IG_UI_JP = {
+    IGUI_VehicleName84cadillacDeVilleSedan = "'84 Cadillac DeVille (セダン)",
+    IGUI_VehicleName84cadillacDeVilleCoupe = "'84 Cadillac DeVille (コップ)",
+    IGUI_VehiclePartDEV84Trunk = "トランク収納",
+}

@@ -1,0 +1,5 @@
+IG_UI_CH = {
+    IGUI_VehicleName84cadillacDeVilleSedan = "'84 Cadillac DeVille (西安)",
+    IGUI_VehicleName84cadillacDeVilleCoupe = "'84 Cadillac DeVille (杯子)",
+    IGUI_VehiclePartDEV84Trunk = "行李廂收納空間",
+}

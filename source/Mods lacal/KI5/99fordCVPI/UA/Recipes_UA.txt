@@ -1,0 +1,14 @@
+Recipes_UA = {
+    Recipe_99fordCVPIMakeHood = "Виготовити капот — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "Виготовити передні двері — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "Виготовити задні двері — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "Виготовити кришку багажника — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "Виготовити переднє сидіння — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "Виготовити заднє сидіння — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "Виготовити лобове скло — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "Виготовити переднє бічне вікно — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "Виготовити заднє бічне вікно — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "Виготовити заднє скло — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "Виготовити силовий бампер — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "Виготовити перегородку кабіни — 99 Ford CVPI",
+}

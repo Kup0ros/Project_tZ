@@ -1,0 +1,14 @@
+IG_UI_UA = {
+    IGUI_VehicleNameM998_Humvee = "M998 HMMWV Humvee",
+    IGUI_VehiclePartCataddons = "Додаткове обладнання",
+    IGUI_VehiclePartAntenna = "Ліва антена",
+    IGUI_VehiclePartAntenna2 = "Права антена",
+    IGUI_VehiclePartTurret_Armor = "Бронювання турелі",
+    IGUI_VehiclePartM2_Armor = "Бронювання M2HB",
+    IGUI_VehiclePartSeatGunner = "Сидіння стрільця",
+    IGUI_VehiclePartTrunk_Lid_Cover = "Накладка кришки багажника",
+    IGUI_VehiclePartSpare_Tire_Carrier = "Тримач запасного колеса",
+    IGUI_VehiclePartSpare_Tire = "Запасне колесо",
+    IGUI_VehiclePartExtra_GasCan = "Додаткова каністра для пального",
+    IGUI_VehiclePartBull_Bar = "Захисна дуга",
+}

@@ -1,0 +1,12 @@
+{
+    "Tooltip_WP_ThePumpWornHazard": "Насос у поганому стані й може зайнятися!",
+    "Tooltip_WP_ThePumpIsWornOut": "Насос зношений.",
+    "Tooltip_WP_NeedsPowerToOperate": "Для роботи потрібне живлення.",
+    "Tooltip_WP_NeedsCharcoal": "Потрібне деревне вугілля.",
+    "Tooltip_WP_NeedsScrapMetal": "Потрібен металобрухт",
+    "Tooltip_WP_craft_pipeDesc": "Використовується для прокладання трубопроводу. ",
+    "Tooltip_WP_craft_pumpDesc": "Закачує воду в трубопровід. ",
+    "Tooltip_WP_craft_sprinklerDesc": "Поливає посіви. ",
+    "Tooltip_WP_craft_valveDesc": "Відкриває або перекриває потік води в трубопроводі. ",
+    "Tooltip_WP_craft_flowmeterDesc": "Вимірює витрату води в трубопроводі. "
+}

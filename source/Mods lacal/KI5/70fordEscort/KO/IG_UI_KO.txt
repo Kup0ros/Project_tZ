@@ -1,0 +1,10 @@
+IG_UI_KO = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Ford Escort (쿠페)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (시드니)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (스테이션 왜건)",
+    IGUI_VehiclePartESC70TrunkS = "트렁크 적재 공간",
+    IGUI_VehiclePartESC70TrunkW = "트렁크 적재 공간",
+    IGUI_VehiclePartESC70Roofrack = "루프 랙 적재 공간",
+    IGUI_VehiclePartESC70Lights = "빛의 릴리",
+}

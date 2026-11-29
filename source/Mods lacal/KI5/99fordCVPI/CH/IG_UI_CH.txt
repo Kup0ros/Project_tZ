@@ -1,0 +1,6 @@
+IG_UI_CH = {
+    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (警察接收器)",
+    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (未知)",
+    IGUI_VehiclePartCVPI99Barrier = "卡布障礙",
+    IGUI_VehiclePartCVPI99Trunk = "行李廂收納空間",
+}

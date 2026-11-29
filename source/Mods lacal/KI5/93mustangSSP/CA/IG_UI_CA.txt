@@ -1,0 +1,13 @@
+IG_UI_CA = {
+    IGUI_VehicleName93mustangSSP = "'93 Ford Mustang SSP Retired",
+    IGUI_VehicleName93mustangSSPpd = "'93 Ford Mustang SSP (Policia)",
+    IGUI_VehicleName93mustangSSPpd2 = "'93 Ford Mustang SSP (Policia)",
+    IGUI_VehicleName93mustangSSPksp = "'93 Ford Mustang SSP (La policia estatal)",
+    IGUI_VehicleName93mustangSSPksp2 = "'93 Ford Mustang SSP (La policia estatal)",
+    IGUI_VehicleName93mustangSSPunmarked = "'93 Ford Mustang SSP (Unitat)",
+    IGUI_VehicleName93mustangSSPkspCol = "'93 Ford Mustang SSP Colonel's Special",
+    IGUI_VehicleName93mustangGT = "'93 Ford Mustang GT",
+    IGUI_VehicleName93mustangSVTcobraR = "'93 Ford Mustang SVT Cobra R",
+    IGUI_VehiclePartSSP93Trunk = "Maleter",
+    IGUI_VehiclePartSSP93Roofrack = "Portaequipatges de sostre",
+}

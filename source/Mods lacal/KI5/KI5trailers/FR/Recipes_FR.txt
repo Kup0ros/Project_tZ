@@ -1,0 +1,13 @@
+Recipes_FR = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "Fabriquer : couvercle de coffre — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeMudflaps = "Fabriquer : bavettes pare-boue — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "Fabriquer : boîte à outils — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTarp = "Faites le tarp — Utility Trailer",
+    Recipe_KI5trailersCargoMakeRollDoor = "Fabriquer : porte — Cargo Trailer Roll",
+    Recipe_KI5trailersCargoMakeSplitDoors = "Faites des portes divisées — Cargo Trailer",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "Faites des portes divisées avec des rampes — Livestock Trailer",
+    Recipe_KI5trailersCargoDoor = "Fabriquer : porte — Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "Faites des flèches — Large Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "Faites des flèches — Medium Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "Faites des flèches — Small Cargo Trailer",
+}

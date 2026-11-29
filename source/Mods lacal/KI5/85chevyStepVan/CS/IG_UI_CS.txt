@@ -1,0 +1,6 @@
+IG_UI_CS = {
+    IGUI_VehicleName85chevyStepVan = "85 Chevrolet (vlakové vozidlo)",
+    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
+    IGUI_VehiclePartSTP85Trunk1 = "Zavazadlový prostor",
+    IGUI_VehiclePartSTP85Roofrack = "Střešní nosič",
+}

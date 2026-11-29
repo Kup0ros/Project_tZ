@@ -1,0 +1,11 @@
+IG_UI_ID = {
+    IGUI_VehicleName91fordRangerSC = "'91 Ford Ranger",
+    IGUI_VehicleName91fordRangerSClong = "'91 Ford (Ranger Tempat Tidur Panjang)",
+    IGUI_VehicleName91fordRangerXC = "'91 Ford Ranger Super Cab",
+    IGUI_VehicleName91fordRangerXClong = "'91 Ford Ranger Super Cab (Tempat tidur panjang)",
+    IGUI_VehicleName91fordRangerPD = "'91 Ford Ranger Police Dept",
+    IGUI_VehicleName91fordRangerRanger = "'91 Ford (Ranger yang)",
+    IGUI_VehiclePartRNG91Trunk = "Bagasi",
+    IGUI_VehiclePartRNG91Storage = "Penyimpanan internal",
+    IGUI_VehiclePartRNG91TruckBedExtras = "Tiket Addon",
+}

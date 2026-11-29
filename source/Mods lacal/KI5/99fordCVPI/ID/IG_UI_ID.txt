@@ -1,0 +1,6 @@
+IG_UI_ID = {
+    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (Interceptor Polisi)",
+    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (Tidak tercatat)",
+    IGUI_VehiclePartCVPI99Barrier = "Cab Barrier yang",
+    IGUI_VehiclePartCVPI99Trunk = "Bagasi",
+}

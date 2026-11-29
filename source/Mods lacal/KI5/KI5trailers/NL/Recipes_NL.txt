@@ -1,0 +1,13 @@
+Recipes_NL = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "kofferklep maken — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeMudflaps = "spatlappen maken — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "gereedschapskist maken — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTarp = "Maak een tarp — Utility Trailer",
+    Recipe_KI5trailersCargoMakeRollDoor = "portier maken — Cargo Trailer Roll",
+    Recipe_KI5trailersCargoMakeSplitDoors = "Maak de deur verdeeld — Cargo Trailer",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "Maak de deur met ramp — Livestock Trailer",
+    Recipe_KI5trailersCargoDoor = "portier maken — Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "Maak de zijde vlekken — Large Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "Maak de zijde vlekken — Medium Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "Maak de zijde vlekken — Small Cargo Trailer",
+}

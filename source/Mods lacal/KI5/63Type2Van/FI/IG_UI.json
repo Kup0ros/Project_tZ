@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (Pakettiauto)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (Pakettiauto)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (Pakettiauto)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (Pakettiauto)",
+    "IGUI_VehiclePartVAN63Trunk": "Tavaratila",
+    "IGUI_VehiclePartVAN63InnerTrunk": "Takaisin säiliö",
+    "IGUI_VehiclePartVAN63Roofrack": "Kattoteline",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "Tyylikäs Roofrack",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "Vasemmisto Toolbox",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "Oikea työkalupalkki",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "Vasemmalla istuimella",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "Oikean istuimen alla",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "Vasemmalla istuimella",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "Oikean istuimen alla",
+    "IGUI_VehiclePartVAN63TarpCover": "Tarpinen katto",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "Vasemmisto Vartio",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "Huippuluokan oikea vartija"
+}

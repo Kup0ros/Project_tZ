@@ -1,0 +1,14 @@
+Recipes_FI = {
+    Recipe_99fordCVPIMakeHood = "Valmista: konepelti — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "Valmista: etuovi — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "Valmista: takaovi — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "Valmista: tavaratilan kansi — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "Valmista: etuistuin — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "Valmista: takaistuin — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "Valmista: etutuulilasi — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "Valmista: etusivuikkuna — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "Valmista: takasivuikkuna — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "Valmista: takalasi — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "Valmista: työntöpuskuri — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "99 Ford CVPI -vaara",
+}

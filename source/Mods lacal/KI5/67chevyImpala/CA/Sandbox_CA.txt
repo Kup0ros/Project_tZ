@@ -1,0 +1,3 @@
+Sandbox_CA = {
+    Sandbox_DAMN_AllowBabySpawns = "Permet preset espurna per a 67 Impala Baby",
+}

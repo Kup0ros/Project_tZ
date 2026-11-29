@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (バン)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (バン)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (バン)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (バン)",
+    "IGUI_VehiclePartVAN63Trunk": "トランク収納",
+    "IGUI_VehiclePartVAN63InnerTrunk": "後部トランクストレージ",
+    "IGUI_VehiclePartVAN63Roofrack": "ルーフラック",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "ラウフラック",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "左のツールボックス",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "正しいツールボックス",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "左座席",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "右座席",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "左座席",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "右座席",
+    "IGUI_VehiclePartVAN63TarpCover": "タップカバー",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "左の警備員",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "右の警備員"
+}

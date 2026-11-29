@@ -1,0 +1,3 @@
+Sandbox_CA = {
+    Sandbox_DAMN_AllowShitSpawns = "Es pot fer un espatlla per a Jim Lahey's New Yorker",
+}

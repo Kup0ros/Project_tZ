@@ -1,0 +1,9 @@
+Recipes_NL = {
+    Recipe_84cadillacDeVilleMakeHood = "motorkap maken — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeTrunkLid = "kofferklep maken — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontSeat = "voorstoel maken — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearSeat = "achterbank maken — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontBumper = "voorbumper maken — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "versterkte voorbumper maken — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearBumper = "achterbumper maken — 84 Cadillac DeVille",
+}

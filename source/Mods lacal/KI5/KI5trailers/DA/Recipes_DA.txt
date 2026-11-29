@@ -1,0 +1,13 @@
+Recipes_DA = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "Fremstil bagagerumsklap — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeMudflaps = "Fremstil stænklapper — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "Fremstil værktøjskasse — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTarp = "Gør Tarp — Utility Trailer",
+    Recipe_KI5trailersCargoMakeRollDoor = "Fremstil dør — Cargo Trailer Roll",
+    Recipe_KI5trailersCargoMakeSplitDoors = "Skær Split Døre — Cargo Trailer",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "Skær døre med ramp — Livestock Trailer",
+    Recipe_KI5trailersCargoDoor = "Fremstil dør — Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "Gør sideflare — Large Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "Gør sideflare — Medium Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "Gør sideflare — Small Cargo Trailer",
+}

@@ -1,0 +1,14 @@
+Recipes_PL = {
+    Recipe_99fordCVPIMakeHood = "Wytwórz: Maska — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "Wytwórz: Przednie drzwi — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "Wytwórz: Tylne drzwi — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "Wytwórz: Pokrywa bagażnika — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "Wytwórz: Przedni fotel — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "Wytwórz: Tylne siedzenie — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "Wytwórz: Przednia szyba — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "Wytwórz: Przednia szyba boczna — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "Wytwórz: Tylna szyba boczna — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "Wytwórz: Tylna szyba — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "Wytwórz: Zderzak do przepychania — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "Kab 99 Ford Cvpi Barrier - Własność",
+}

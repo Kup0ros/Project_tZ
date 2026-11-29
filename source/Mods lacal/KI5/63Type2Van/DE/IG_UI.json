@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (Kastenwagen)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (Kastenwagen)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (Kastenwagen)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (Kastenwagen)",
+    "IGUI_VehiclePartVAN63Trunk": "Kofferraum",
+    "IGUI_VehiclePartVAN63InnerTrunk": "Hinter Trunk Lagerung",
+    "IGUI_VehiclePartVAN63Roofrack": "Dachgepäckträger",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "Gericht Roofrack",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "Links Toolbox",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "Rechtes Toolbox",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "Unter dem linken Sitz",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "Unter dem richtigen Sitz",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "Unter dem linken Sitz",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "Unter dem richtigen Sitz",
+    "IGUI_VehiclePartVAN63TarpCover": "Tante",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "Leicht Licht links Guard",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "Die Rechte Guard"
+}

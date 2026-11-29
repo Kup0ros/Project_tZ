@@ -1,0 +1,13 @@
+Recipes_HU = {
+    Recipe_88ChevyS10MakeHood = "motorháztető készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontDoor = "első ajtó készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTrunkLid = "csomagtérfedél készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeTopTrunkLid = "felső csomagtérfedél készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontWindshield = "első szélvédő készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontSideWindow = "első oldalablak készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearWindshield = "hátsó szélvédő készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeFrontBumper = "első lökhárító készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeRearBumper = "hátsó lökhárító készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeReinforcedFrontBumper = "megerősített első lökhárító készítése — 88 Chevrolet S10",
+    Recipe_88ChevyS10MakeBedCap = "Étkezés Cap — 88 Chevrolet S10",
+}

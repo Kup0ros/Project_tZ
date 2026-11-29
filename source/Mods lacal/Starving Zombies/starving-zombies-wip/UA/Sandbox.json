@@ -1,0 +1,15 @@
+{
+    "Sandbox_StarvingZombies_Bodies": "Голодні зомбі — тіла",
+    "Sandbox_StarvingZombies_BodySizeImpactsSmell": "Розмір тіла впливає на запах",
+    "Sandbox_StarvingZombies_BodySizeImpactsSmell_tooltip": "Якщо ввімкнено, розмір тіла впливає на відстань, з якої відчутно запах.",
+    "Sandbox_StarvingZombies_BaseEatTime": "Базовий час поїдання",
+    "Sandbox_StarvingZombies_ItemDestroyChance": "Імовірність знищення предмета",
+    "Sandbox_StarvingZombies_ItemDestroyChance_tooltip": "Коли тіло з’їдено, кожен предмет окремо може бути знищено із зазначеною ймовірністю.",
+    "Sandbox_StarvingZombies_AllowWornAttachedItems": "Показувати одяг і закріплені предмети",
+    "Sandbox_StarvingZombies_AllowWornAttachedItems_tooltip": "Якщо ввімкнено, одяг і закріплені предмети залишаються видимими на скелеті.<br>Це може мати незвичний вигляд.",
+    "Sandbox_StarvingZombies_BodyStartDistance": "Початкова відстань",
+    "Sandbox_StarvingZombies_BodyMaxDistance": "Максимальна відстань",
+    "Sandbox_StarvingZombies_BodyAgeMultiplier": "Множник давності смерті",
+    "Sandbox_StarvingZombies_PlayerStartDistance": "Початкова відстань",
+    "Sandbox_StarvingZombies_PlayerMaxDistance": "Максимальна відстань"
+}

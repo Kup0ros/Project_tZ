@@ -1,0 +1,5 @@
+Sandbox_TH = {
+    Sandbox_DAMN_AllowEV6spawns = "ไฟฉาย 69 Ford Mustang Exposed V6",
+    Sandbox_DAMN_AllowTBCspawns = "อนุญาตให้ตลับ '69 Ford Mustang The Big Chief",
+    Sandbox_DAMN_AllowUBCspawns = "ไฟฉาย 69 Ford Mustang Ultimate Big Chief",
+}

@@ -1,0 +1,9 @@
+IG_UI_CS = {
+    IGUI_VehicleName87toyotaCorollaAE92levin = "'87 Toyota Corolla AE92 Levin",
+    IGUI_VehicleName87toyotaCorollaAE92levinLhd = "'87 Toyota Corolla AE92 Levin (Konvertovat)",
+    IGUI_VehicleName87toyotaCorollaAE92trueno = "'87 Toyota Corolla AE92 Trueno",
+    IGUI_VehicleName87toyotaCorollaAE92truenoLhd = "'87 Toyota Corolla AE92 Trueno (Konvertovat)",
+    IGUI_VehiclePartAE92Trunk = "Zavazadlový prostor",
+    IGUI_VehiclePartAE92Roofrack = "Střešní nosič",
+    IGUI_VehiclePartAE92PopupLights = "Popup světla",
+}

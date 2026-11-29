@@ -1,0 +1,11 @@
+IG_UI_STREW = {
+    IGUI_VehicleName91fordRangerSC = "'91 Strewberrie Strewberrie",
+    IGUI_VehicleName91fordRangerSClong = "'91 Strewberrie Strewberrie Strewberrie Strewberrie",
+    IGUI_VehicleName91fordRangerXC = "'91 Ford Ranger Super Cab",
+    IGUI_VehicleName91fordRangerXClong = "'91 Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+    IGUI_VehicleName91fordRangerPD = "'91 Ford Ranger Police Dept",
+    IGUI_VehicleName91fordRangerRanger = "'91 Strewberrie Strewberrie Strewberrie",
+    IGUI_VehiclePartRNG91Trunk = "Strewberrie Strewberrie",
+    IGUI_VehiclePartRNG91Storage = "Strewberrie Strewberrie",
+    IGUI_VehiclePartRNG91TruckBedExtras = "Strewberrie Strewberrie",
+}

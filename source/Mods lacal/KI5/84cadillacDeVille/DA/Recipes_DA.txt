@@ -1,0 +1,9 @@
+Recipes_DA = {
+    Recipe_84cadillacDeVilleMakeHood = "Fremstil motorhjelm — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeTrunkLid = "Fremstil bagagerumsklap — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontSeat = "Fremstil forsæde — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearSeat = "Fremstil bagsæde — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontBumper = "Fremstil forkofanger — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Fremstil forstærket forkofanger — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearBumper = "Fremstil bagkofanger — 84 Cadillac DeVille",
+}

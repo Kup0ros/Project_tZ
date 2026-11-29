@@ -1,0 +1,6 @@
+UI_UA = {
+    UI_ZB_Install_Windows = "<H1> ZombieBuddy не встановлено! <LINE> ",
+    UI_ZB_SuppressSandboxLog = "Приховувати запис параметрів пісочниці до журналу",
+    UI_ZB_WatermarkOpacity = "Непрозорість водяного знака",
+    UI_ZB_Install_Unix = "<H1> ZombieBuddy потрібно встановити вручну. <LINE> ",
+}

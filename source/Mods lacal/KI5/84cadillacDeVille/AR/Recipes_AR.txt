@@ -1,0 +1,9 @@
+Recipes_AR = {
+    Recipe_84cadillacDeVilleMakeHood = "اصنع غطاء المحرك — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeTrunkLid = "اصنع غطاء صندوق الأمتعة — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontSeat = "اصنع المقعد الأمامي — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearSeat = "اصنع المقعد الخلفي — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontBumper = "اصنع المصد الأمامي — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "اصنع مصد أمامي معزز — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearBumper = "اصنع المصد الخلفي — 84 Cadillac DeVille",
+}

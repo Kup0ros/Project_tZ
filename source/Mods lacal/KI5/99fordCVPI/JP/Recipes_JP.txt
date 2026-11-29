@@ -1,0 +1,14 @@
+Recipes_JP = {
+    Recipe_99fordCVPIMakeHood = "ボンネットを作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontDoor = "前部ドアを作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearDoor = "後部ドアを作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeTrunkLid = "トランクリッドを作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSeat = "前部座席を作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSeat = "後部座席を作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontWindshield = "フロントガラスを作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeFrontSideWindow = "前部側面窓を作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearSideWindow = "後部側面窓を作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakeRearWindshield = "リアガラスを作る — 99 Ford CVPI",
+    Recipe_99fordCVPIMakePushBumper1 = "プッシュバンパーを作る — 99 Ford CVPI",
+    Recipe_99fordCVPICabBarrier = "フォード 99 カービー カービー カービー",
+}

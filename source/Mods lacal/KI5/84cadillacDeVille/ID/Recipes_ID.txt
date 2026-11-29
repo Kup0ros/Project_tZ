@@ -1,0 +1,9 @@
+Recipes_ID = {
+    Recipe_84cadillacDeVilleMakeHood = "Buat kap Mesin — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeTrunkLid = "Buat tutup Bagasi — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontSeat = "Buat jok Depan — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearSeat = "Buat jok Belakang — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeFrontBumper = "Buat bumper Depan — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Buat bumper Depan Diperkuat — 84 Cadillac DeVille",
+    Recipe_84cadillacDeVilleMakeRearBumper = "Buat bumper Belakang — 84 Cadillac DeVille",
+}

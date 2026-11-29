@@ -1,0 +1,3 @@
+Sandbox_PT = {
+    Sandbox_DAMN_AllowBabySpawns = "Apresentação de um pré-spa para 67 Impala Baby",
+}

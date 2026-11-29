@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 (شاحنة صغيرة)",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military (شاحنة صغيرة)",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse (شاحنة صغيرة)",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie (شاحنة صغيرة)",
+    "IGUI_VehiclePartVAN63Trunk": "صندوق الأمتعة",
+    "IGUI_VehiclePartVAN63InnerTrunk": "التخزين الخلفي",
+    "IGUI_VehiclePartVAN63Roofrack": "حامل الأمتعة على السقف",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "روفراك روفراك",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "اليمين Toolbox",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "حقا Toolbox",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "تحت الجلوس الأيسر",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "تحت المقعد الصحيح",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "تحت الجلوس الأيسر",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "تحت المقعد الصحيح",
+    "IGUI_VehiclePartVAN63TarpCover": "غطاء التارب",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "الضوء اليساري الحرس",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "الحرس الأيمن"
+}

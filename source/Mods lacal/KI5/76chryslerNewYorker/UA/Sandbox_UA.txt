@@ -1,0 +1,3 @@
+Sandbox_UA = {
+    Sandbox_DAMN_AllowShitSpawns = "Увімкнути появу New Yorker Джима Лейгі у визначеному місці",
+}

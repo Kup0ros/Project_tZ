@@ -1,0 +1,3 @@
+Sandbox_FI = {
+    Sandbox_DAMN_AllowShitSpawns = "Edellinen artikkeliJim Laheyin New Yorkerin esikoinen",
+}

@@ -1,0 +1,3 @@
+Sandbox_HU = {
+    Sandbox_DAMN_AllowShitSpawns = "A New Yorker Jim Lahey-nek a szivárgása",
+}

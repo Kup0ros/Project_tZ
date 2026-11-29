@@ -1,0 +1,3 @@
+Sandbox_CH = {
+    Sandbox_DAMN_AllowBabySpawns = "可預定噴霧為67 Impala Baby",
+}

@@ -1,0 +1,6 @@
+IG_UI_FI = {
+    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (Poliisin välittäjä)",
+    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (Huomatonta)",
+    IGUI_VehiclePartCVPI99Barrier = "Cab Barrier -raja",
+    IGUI_VehiclePartCVPI99Trunk = "Tavaratila",
+}

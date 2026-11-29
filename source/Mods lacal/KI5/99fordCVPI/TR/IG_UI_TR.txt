@@ -1,0 +1,6 @@
+IG_UI_TR = {
+    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (Polis Interceptor)",
+    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (farkında olmayan)",
+    IGUI_VehiclePartCVPI99Barrier = "Kab Barrier",
+    IGUI_VehiclePartCVPI99Trunk = "Gövde",
+}

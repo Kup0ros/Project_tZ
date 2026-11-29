@@ -1,0 +1,4 @@
+ItemName_UA = {
+    ItemName_22BulletsMold = "Форма для куль .22",
+    ItemName_762BulletsMold = "Форма для куль 7,62 мм",
+}

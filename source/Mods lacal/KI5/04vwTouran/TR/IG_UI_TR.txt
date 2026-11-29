@@ -1,0 +1,5 @@
+IG_UI_TR = {
+    IGUI_VehicleName04vwTouran = "'04 Volkswagen Touran",
+    IGUI_VehiclePartTOU04Trunk = "Gövde",
+    IGUI_VehiclePartTOU04Roofrack = "Tavan Bagajı",
+}

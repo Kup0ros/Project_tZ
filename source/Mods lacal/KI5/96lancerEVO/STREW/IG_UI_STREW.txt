@@ -1,0 +1,6 @@
+IG_UI_STREW = {
+    IGUI_VehicleName96lancerEVO = "'96 Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+    IGUI_VehicleName96lancerEVOlhd = "'96 Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
+    IGUI_VehiclePartEVO4Trunk = "Strewberrie Strewberrie",
+    IGUI_VehiclePartEVO4Roofrack = "Strewberrie",
+}

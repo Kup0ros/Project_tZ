@@ -1,0 +1,7 @@
+IG_UI_NO = {
+    IGUI_VehicleName76chryslerNewYorker = "'76 Chrysler New Yorker",
+    IGUI_VehicleName76chryslerNewYorkerTPB = "'76 Chrysler New Yorker TPB",
+    IGUI_VehiclePartCNY76Trunk = "Bagasjerom",
+    IGUI_VehiclePartCNY76Roofrack = "Takstativ",
+    IGUI_VehiclePartCNY76LightCovers = "Lyset dekker",
+}

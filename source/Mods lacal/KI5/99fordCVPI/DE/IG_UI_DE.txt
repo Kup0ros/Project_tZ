@@ -1,0 +1,6 @@
+IG_UI_DE = {
+    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (Polizeiinterceptor)",
+    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (Unerkannt)",
+    IGUI_VehiclePartCVPI99Barrier = "Kabinettübertragung",
+    IGUI_VehiclePartCVPI99Trunk = "Kofferraum",
+}

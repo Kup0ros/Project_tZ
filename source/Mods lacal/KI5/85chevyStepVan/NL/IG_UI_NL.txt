@@ -1,0 +1,6 @@
+IG_UI_NL = {
+    IGUI_VehicleName85chevyStepVan = "'85 Chevrolet (Stap van)",
+    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
+    IGUI_VehiclePartSTP85Trunk1 = "Kofferbak",
+    IGUI_VehiclePartSTP85Roofrack = "Imperiaal",
+}

@@ -1,0 +1,6 @@
+IG_UI_JP = {
+    IGUI_VehicleName91lexusLS400 = "'91 Lexus LS400",
+    IGUI_VehiclePartLS400Trunk = "トランク収納",
+    IGUI_VehiclePartLS400Roofrack = "ルーフラック",
+    IGUI_VehiclePartLS400Sunroof = "太陽",
+}

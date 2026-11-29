@@ -1,0 +1,6 @@
+IG_UI_AR = {
+    IGUI_VehicleName91lexusLS400 = "'91 Lexus LS400",
+    IGUI_VehiclePartLS400Trunk = "صندوق الأمتعة",
+    IGUI_VehiclePartLS400Roofrack = "حامل الأمتعة على السقف",
+    IGUI_VehiclePartLS400Sunroof = "لوك على السطح",
+}

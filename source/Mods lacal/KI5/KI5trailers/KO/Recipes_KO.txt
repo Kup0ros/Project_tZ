@@ -1,0 +1,13 @@
+Recipes_KO = {
+    Recipe_KI5trailersUtilityMakeTrunkLid = "트렁크 덮개 만들기 — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeMudflaps = "흙받이 만들기 — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTrailerToolbox = "공구함 만들기 — Utility Trailer",
+    Recipe_KI5trailersUtilityMakeTarp = "⁇ 을 만들기 — Utility Trailer",
+    Recipe_KI5trailersCargoMakeRollDoor = "차문 만들기 — Cargo Trailer Roll",
+    Recipe_KI5trailersCargoMakeSplitDoors = "분리된 문을 만들기 — Cargo Trailer",
+    Recipe_KI5trailersLivestockMakeSplitDoorsRamp = "Ramp으로 분할 문을 만드십시오. — Livestock Trailer",
+    Recipe_KI5trailersCargoDoor = "차문 만들기 — Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresLarge = "옆에 빛나게 하세요 — Large Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresMedium = "옆에 빛나게 하세요 — Medium Cargo Trailer",
+    Recipe_KI5trailersCargoMakeTrailerFlaresSmall = "옆에 빛나게 하세요 — Small Cargo Trailer",
+}

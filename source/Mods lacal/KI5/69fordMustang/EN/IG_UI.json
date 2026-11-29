@@ -1,0 +1,19 @@
+{
+    "HEADER_IG_UI_EN_69fordMustang": "000000",
+    "IGUI_VehicleName69fordMustangBoss302": "'69 Ford Mustang BOSS 302",
+    "IGUI_VehicleName69fordMustangBoss429": "'69 Ford Mustang BOSS 429",
+    "IGUI_VehicleName69fordMustangMach1": "'69 Ford Mustang MACH 1",
+    "IGUI_VehicleName69fordMustangEV6": "'69 Ford Mustang Exposed V6",
+    "IGUI_VehicleName69fordMustangTBC": "'69 Ford Mustang The Big Chief ",
+    "IGUI_VehicleName69fordMustangUBC": "'69 Ford Mustang Ultimate Big Chief",
+    "IGUI_VehiclePartMST69Trunk": "Trunk Storage",
+    "IGUI_VehiclePartMST69TrunkAP": "Trunk Storage",
+    "IGUI_VehiclePartMST69Roofrack": "Roofrack",
+    "IGUI_VehiclePartMST69SpareTire": "Spare Tire",
+    "IGUI_VehiclePartMST69FrontLip": "Front Lip",
+    "IGUI_VehiclePartMST69GrilleCover": "Grille Cover",
+    "IGUI_VehiclePartMST69Spikes": "Body Spikes",
+    "IGUI_VehiclePartMST69Holster": "Weapon Holster",
+    "IGUI_VehiclePartMST69InteriorCrates": "Interior Storage Crates",
+    "IGUI_VehiclePartMST69RearStorage": "Extra Trunk Storage"
+}

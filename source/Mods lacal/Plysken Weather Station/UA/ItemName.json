@@ -1,0 +1,11 @@
+{
+    "PWS.PWSMagazine": "Щомісячник метеоролога-аматора",
+    "PWS.Mast": "Щогла метеостанції",
+    "PWS.Vane": "Флюгер",
+    "PWS.Anemometer": "Чашковий анемометр",
+    "PWS.RainGauge": "Опадомір",
+    "PWS.Screen": "Екран термогігрометра",
+    "PWS.Barometer": "Барометр",
+    "PWS.LoggerBox": "Блок реєстрації даних",
+    "PWS.WeatherStation": "Метеостанція"
+}

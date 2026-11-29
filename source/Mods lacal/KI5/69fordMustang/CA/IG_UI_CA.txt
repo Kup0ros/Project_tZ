@@ -1,0 +1,18 @@
+IG_UI_CA = {
+    IGUI_VehicleName69fordMustangBoss302 = "'69 Ford Mustang BOSS 302",
+    IGUI_VehicleName69fordMustangBoss429 = "'69 Ford Mustang BOSS 429",
+    IGUI_VehicleName69fordMustangMach1 = "'69 Ford Mustang MACH 1",
+    IGUI_VehicleName69fordMustangEV6 = "'69 Ford Mustang Exposed V6",
+    IGUI_VehicleName69fordMustangTBC = "'69 Ford Mustang The Big Chief ",
+    IGUI_VehicleName69fordMustangUBC = "'69 Ford Mustang Ultimate Big Chief",
+    IGUI_VehiclePartMST69Trunk = "Maleter",
+    IGUI_VehiclePartMST69TrunkAP = "Maleter",
+    IGUI_VehiclePartMST69Roofrack = "Portaequipatges de sostre",
+    IGUI_VehiclePartMST69SpareTire = "El tir de l'espai",
+    IGUI_VehiclePartMST69FrontLip = "Llavis del para-xocs davanter",
+    IGUI_VehiclePartMST69GrilleCover = "Coberta de Grilla",
+    IGUI_VehiclePartMST69Spikes = "El cos espina",
+    IGUI_VehiclePartMST69Holster = "Armes de Holster",
+    IGUI_VehiclePartMST69InteriorCrates = "El Crater de l'emmagatzematge interior",
+    IGUI_VehiclePartMST69RearStorage = "Estalvi extra de tronc",
+}

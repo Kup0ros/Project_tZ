@@ -1,0 +1,10 @@
+IG_UI_NL = {
+    IGUI_VehicleName70fordEscortCoupe = "70 Ford Escort (kopen)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "70 Ford Escort (Sedan)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (Stationwagen)",
+    IGUI_VehiclePartESC70TrunkS = "Kofferbak",
+    IGUI_VehiclePartESC70TrunkW = "Kofferbak",
+    IGUI_VehiclePartESC70Roofrack = "Bergruimte op het imperiaal",
+    IGUI_VehiclePartESC70Lights = "Rally Lichten",
+}

@@ -1,0 +1,16 @@
+Recipes_TH = {
+    Recipe_92fordCVPIMakeHood = "ทำฝากระโปรงหน้า — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontDoor = "ทำประตูหน้า — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearDoor = "ทำประตูหลัง — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeTrunkLid = "ทำฝาท้ายรถ — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSeat = "ทำเบาะหน้า — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSeat = "ทำเบาะหลัง — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontWindshield = "ทำกระจกบังลมหน้า — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSideWindow = "ทำกระจกข้างด้านหน้า — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSideWindow = "ทำกระจกข้างด้านหลัง — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearWindshield = "ทำกระจกหลัง — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper1 = "ทำกันชนดันรถ — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper2 = "ทำกันชนดันรถ Mk2 — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper3 = "ทำกันชนดันรถ Mk3 — 92 Ford CVPI",
+    Recipe_92fordCVPICabBarrier = "Cab 92 Ford CVPI Barrier แถบ",
+}

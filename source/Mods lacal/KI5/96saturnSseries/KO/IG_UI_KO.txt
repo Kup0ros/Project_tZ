@@ -1,0 +1,5 @@
+IG_UI_KO = {
+    IGUI_VehicleName96saturnSL2 = "'96 Saturn SL2",
+    IGUI_VehiclePartSAT96Trunk = "트렁크 적재 공간",
+    IGUI_VehiclePartSAT96Roofrack = "루프 랙",
+}

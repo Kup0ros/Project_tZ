@@ -1,0 +1,3 @@
+Sandbox_EN = {
+    Sandbox_DAMN_AllowBabySpawns = "Enable preset spawn for 67 Impala Baby",
+}

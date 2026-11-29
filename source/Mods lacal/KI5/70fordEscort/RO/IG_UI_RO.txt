@@ -1,0 +1,10 @@
+IG_UI_RO = {
+    IGUI_VehicleName70fordEscortCoupe = "'70 Ford Escort (cupă)",
+    IGUI_VehicleName70fordEscortRS = "'70 Ford Escort RS",
+    IGUI_VehicleName70fordEscortSedan = "'70 Ford Escort (Sedanul)",
+    IGUI_VehicleName70fordEscortWagon = "'70 Ford Escort (Break)",
+    IGUI_VehiclePartESC70TrunkS = "Portbagaj",
+    IGUI_VehiclePartESC70TrunkW = "Portbagaj",
+    IGUI_VehiclePartESC70Roofrack = "Spațiu de depozitare pe plafon",
+    IGUI_VehiclePartESC70Lights = "Lumină de rali",
+}

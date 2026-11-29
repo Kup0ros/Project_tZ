@@ -1,0 +1,8 @@
+IG_UI_KO = {
+    IGUI_VehicleName88toyotaHiluxSC = "'88 Toyota Hilux",
+    IGUI_VehicleName88toyotaHiluxXC = "'88 Toyota Hilux Xtra Cab",
+    IGUI_VehicleName88toyotaHiluxXCS = "'88 Toyota Hilux Xtra Cab Special",
+    IGUI_VehiclePartHLX88Trunk = "트렁크 적재 공간",
+    IGUI_VehiclePartHLX88TruckBedExtras = "트럭 첨부",
+    IGUI_VehiclePartHLX88Roofrack = "루프 랙",
+}

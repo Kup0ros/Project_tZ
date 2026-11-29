@@ -1,0 +1,3 @@
+Sandbox_DA = {
+    Sandbox_DAMN_AllowBabySpawns = "Mulig forhåndsindstillingsspawn til 67 Impala Baby",
+}

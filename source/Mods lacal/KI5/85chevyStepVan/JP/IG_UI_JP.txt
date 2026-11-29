@@ -1,0 +1,6 @@
+IG_UI_JP = {
+    IGUI_VehicleName85chevyStepVan = "'85 Chevrolet (ステップ・ヴァン)",
+    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
+    IGUI_VehiclePartSTP85Trunk1 = "トランク収納",
+    IGUI_VehiclePartSTP85Roofrack = "ルーフラック",
+}

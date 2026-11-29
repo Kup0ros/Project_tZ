@@ -1,0 +1,8 @@
+{
+    "ContextMenu_TOF_Unplug_Fridge": "Відключити холодильник від мережі",
+    "ContextMenu_TOF_PlugIn_Fridge": "Під'єднати холодильник до мережі",
+    "ContextMenu_TOF_Unplug_Freezer": "Відключити морозильну камеру від мережі",
+    "ContextMenu_TOF_PlugIn_Freezer": "Під'єднати морозильну камеру до мережі",
+    "ContextMenu_TOF_Auto_Fridge": "Автоматично відключати холодильник від мережі",
+    "ContextMenu_TOF_Auto_Freezer": "Автоматично відключати морозильну камеру від мережі"
+}

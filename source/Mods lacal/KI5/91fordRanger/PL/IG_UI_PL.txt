@@ -1,0 +1,11 @@
+IG_UI_PL = {
+    IGUI_VehicleName91fordRangerSC = "'91 Ford Ranger",
+    IGUI_VehicleName91fordRangerSClong = "'91 Ford (Łóżko Long Bed)",
+    IGUI_VehicleName91fordRangerXC = "'91 Ford Ranger Super Cab",
+    IGUI_VehicleName91fordRangerXClong = "'91 Ford Ranger Super Cab (Długa łóżko)",
+    IGUI_VehicleName91fordRangerPD = "'91 Ford Ranger Police Dept",
+    IGUI_VehicleName91fordRangerRanger = "'91 Ford (rangeerów, rangerów)",
+    IGUI_VehiclePartRNG91Trunk = "Bagażnik",
+    IGUI_VehiclePartRNG91Storage = "wewnętrzne przechowywanie",
+    IGUI_VehiclePartRNG91TruckBedExtras = "Tłumaczka Addon",
+}

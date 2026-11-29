@@ -1,0 +1,16 @@
+Recipes_ID = {
+    Recipe_92fordCVPIMakeHood = "Buat kap Mesin — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontDoor = "Buat pintu Depan — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearDoor = "Buat pintu Belakang — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeTrunkLid = "Buat tutup Bagasi — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSeat = "Buat jok Depan — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSeat = "Buat jok Belakang — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontWindshield = "Buat kaca Depan — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeFrontSideWindow = "Buat jendela Samping Depan — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearSideWindow = "Buat jendela Samping Belakang — 92 Ford CVPI",
+    Recipe_92fordCVPIMakeRearWindshield = "Buat kaca Belakang — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper1 = "Buat bumper Pendorong — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper2 = "Buat bumper Pendorong Mk2 — 92 Ford CVPI",
+    Recipe_92fordCVPIMakePushBumper3 = "Buat bumper Pendorong Mk3 — 92 Ford CVPI",
+    Recipe_92fordCVPICabBarrier = "Cab 92 Ford Barrier yang berbasis CVPI",
+}

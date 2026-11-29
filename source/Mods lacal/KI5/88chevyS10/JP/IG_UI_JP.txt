@@ -1,0 +1,8 @@
+IG_UI_JP = {
+    IGUI_VehicleName88chevyS10 = "'88 Chevrolet S10",
+    IGUI_VehiclePartCH88Rollbar = "ロールバー",
+    IGUI_VehiclePartCH88Roofrack = "ルーフラック",
+    IGUI_VehiclePartCH88BedCover = "荷台カバー",
+    IGUI_VehiclePartCH88TrunkDoorTop = "ベッドカバー",
+    IGUI_VehiclePartCH88Trunk = "ベッドストレージ",
+}

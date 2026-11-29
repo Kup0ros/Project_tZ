@@ -1,0 +1,8 @@
+IG_UI_CH = {
+    IGUI_VehicleName88chevyS10 = "'88 Chevrolet S10",
+    IGUI_VehiclePartCH88Rollbar = "防滾架",
+    IGUI_VehiclePartCH88Roofrack = "車頂行李架",
+    IGUI_VehiclePartCH88BedCover = "貨斗蓋",
+    IGUI_VehiclePartCH88TrunkDoorTop = "床覆蓋",
+    IGUI_VehiclePartCH88Trunk = "床儲存",
+}

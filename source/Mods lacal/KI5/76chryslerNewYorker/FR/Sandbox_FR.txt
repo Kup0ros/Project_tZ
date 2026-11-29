@@ -1,0 +1,3 @@
+Sandbox_FR = {
+    Sandbox_DAMN_AllowShitSpawns = "Un nouveau jeu de presse pour Jim Lahey's New Yorker",
+}
