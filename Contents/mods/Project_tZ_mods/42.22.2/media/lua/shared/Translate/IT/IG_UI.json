@@ -1,0 +1,10 @@
+{
+    "IGUI_MapOption_InfiniteZoom": "Zoom illimitato",
+    "IGUI_MapOption_Isometric": "Isometrico",
+    "IGUI_MapOption_Symbols": "Simboli",
+    "IGUI_MapOption_MiniMapSymbols": "Simboli semplificati",
+    "IGUI_MapOption_DetailedSymbols": "Simboli dettagliati",
+    "IGUI_MapOption_Buildings": "Edifici",
+    "IGUI_MapOption_TerrainImage": "Immagine del terreno",
+    "IGUI_MapOption_RemoteSymbols": "Simboli degli altri giocatori"
+}

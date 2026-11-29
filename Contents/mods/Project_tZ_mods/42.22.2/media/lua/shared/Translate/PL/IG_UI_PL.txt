@@ -1,0 +1,10 @@
+IGUI_PL = {
+	IGUI_MapOption_InfiniteZoom = "Nieskończony zoom",
+	IGUI_MapOption_Isometric = "Izometryczny",
+	IGUI_MapOption_Symbols = "Symbole",
+	IGUI_MapOption_MiniMapSymbols = "Uproszczone symbole",
+	IGUI_MapOption_DetailedSymbols = "Szczegółowe symbole",
+	IGUI_MapOption_Buildings = "Budynki",
+	IGUI_MapOption_TerrainImage = "Obraz terenu",
+	IGUI_MapOption_RemoteSymbols = "Symbole innych graczy",
+}

@@ -1,0 +1,10 @@
+{
+    "IGUI_MapOption_InfiniteZoom": "Бесконечный зум",
+    "IGUI_MapOption_Isometric": "Изометрия",
+    "IGUI_MapOption_Symbols": "Символы",
+    "IGUI_MapOption_MiniMapSymbols": "Упрощённые символы",
+    "IGUI_MapOption_DetailedSymbols": "Детальные символы",
+    "IGUI_MapOption_Buildings": "Здания",
+    "IGUI_MapOption_TerrainImage": "Изображение рельефа",
+    "IGUI_MapOption_RemoteSymbols": "Символы других игроков"
+}

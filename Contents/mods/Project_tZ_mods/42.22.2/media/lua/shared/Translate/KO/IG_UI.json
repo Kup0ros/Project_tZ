@@ -1,0 +1,10 @@
+{
+    "IGUI_MapOption_InfiniteZoom": "무한 줌",
+    "IGUI_MapOption_Isometric": "아이소메트릭",
+    "IGUI_MapOption_Symbols": "심볼",
+    "IGUI_MapOption_MiniMapSymbols": "단순화 심볼",
+    "IGUI_MapOption_DetailedSymbols": "자세한 심볼",
+    "IGUI_MapOption_Buildings": "건물",
+    "IGUI_MapOption_TerrainImage": "지형 이미지",
+    "IGUI_MapOption_RemoteSymbols": "다른 플레이어의 심볼"
+}

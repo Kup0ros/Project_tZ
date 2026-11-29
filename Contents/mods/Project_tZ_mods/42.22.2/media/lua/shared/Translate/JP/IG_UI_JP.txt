@@ -1,0 +1,10 @@
+IGUI_JP = {
+	IGUI_MapOption_InfiniteZoom = "無制限ズーム",
+	IGUI_MapOption_Isometric = "アイソメトリック",
+	IGUI_MapOption_Symbols = "シンボル",
+	IGUI_MapOption_MiniMapSymbols = "簡略シンボル",
+	IGUI_MapOption_DetailedSymbols = "詳細シンボル",
+	IGUI_MapOption_Buildings = "建物",
+	IGUI_MapOption_TerrainImage = "地形画像",
+	IGUI_MapOption_RemoteSymbols = "他のプレイヤーのシンボル",
+}
