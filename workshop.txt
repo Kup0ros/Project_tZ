@@ -3,3 +3,4 @@ id=
 title=Project tZ
 tags=Translation;Misc
 visibility=private
+preview=test.png
