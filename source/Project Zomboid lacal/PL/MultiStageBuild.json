@@ -1,0 +1,22 @@
+{
+  "MultiStageBuild_CreateWoodenWall_1": "Zbuduj słabą drewnianą ścianę",
+  "MultiStageBuild_UpgradeWoodenWall_1To2": "Wzmocnij drewnianą ścianę",
+  "MultiStageBuild_CreateWoodenWall_2": "Zbuduj drewnianą ścianę",
+  "MultiStageBuild_UpgradeWoodenWall_1To3": "Solidnie wzmocnij drewnianą ścianę",
+  "MultiStageBuild_UpgradeWoodenWall_2To3": "Solidnie wzmocnij drewnianą ścianę",
+  "MultiStageBuild_CreateWoodenWall_3": "Zbuduj mocną drewnianą ścianę",
+  "MultiStageBuild_CreateWoodenWindow_1": "Zbuduj słabe drewniane okno",
+  "MultiStageBuild_UpgradeWoodenWindow_1To2": "Wzmocnij drewniane okno",
+  "MultiStageBuild_CreateWoodenWindow_2": "Zbuduj drewniane okno",
+  "MultiStageBuild_UpgradeWoodenWindow_1To3": "Solidnie wzmocnij drewniane okno",
+  "MultiStageBuild_UpgradeWoodenWindow_2To3": "Solidnie wzmocnij drewniane okno",
+  "MultiStageBuild_CreateWoodenWindow_3": "Zbuduj mocne drewniane okno",
+  "MultiStageBuild_CreateMetalWall_1": "Zbuduj metalową ścianę",
+  "MultiStageBuild_UpgradeMetalWall_1To2": "Wzmocnij metalową ścianę",
+  "MultiStageBuild_CreateMetalWall_2": "Zbuduj mocną metalową ścianę",
+  "MultiStageBuild_CreateMetalWindow_1": "Zbuduj metalowe okno",
+  "MultiStageBuild_UpgradeMetalWindow_1To2": "Wzmocnij metalowe okno",
+  "MultiStageBuild_CreateMetalWindow_2": "Zbuduj mocne metalowe okno",
+  "MultiStageBuild_UpgradeWoodenDoorFrame_1To2": "Ustabilizuj drewnianą framugę",
+  "MultiStageBuild_UpgradeWoodenDoorFrame_2To3": "Wzmocnij drewnianą framugę"
+}

@@ -1,0 +1,13 @@
+{
+  "BODYPART_PELVIS": "Miednica",
+  "BODYPART_SPINE": "Kręgosłup",
+  "BODYPART_HEAD": "Głowa",
+  "BODYPART_LEFT_UPPER_LEG": "Lewe udo",
+  "BODYPART_LEFT_LOWER_LEG": "Lewe podudzie",
+  "BODYPART_RIGHT_UPPER_LEG": "Prawe udo",
+  "BODYPART_RIGHT_LOWER_LEG": "Prawe podudzie",
+  "BODYPART_LEFT_UPPER_ARM": "Lewe ramię",
+  "BODYPART_LEFT_LOWER_ARM": "Lewe przedramię",
+  "BODYPART_RIGHT_UPPER_ARM": "Prawe ramię",
+  "BODYPART_RIGHT_LOWER_ARM": "Prawe przedramię"
+}
