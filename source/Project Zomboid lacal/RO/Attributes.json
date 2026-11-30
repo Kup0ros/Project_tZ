@@ -1,0 +1,14 @@
+{
+    "Attributes_Type_None": "Niciunul",
+    "Attributes_Type_Quality": "Calitate",
+    "Attributes_Type_Durability": "Durabilitate",
+    "Attributes_Type_WoodWetness": "Umezeala lemnului",
+    "Attributes_Type_Uses": "Utilizări",
+    "Attributes_Type_DurabilityOnUse": "Durabilitate la utilizare",
+    "Attributes_Type_CraftedBy": "Confecționat de",
+    "Attributes_Type_MetalType": "Tip de metal",
+    "Attributes_Type_WoodType": "Tip de lemn",
+    "Attributes_Type_ContainsWood": "Conține lemn",
+    "Attributes_Type_ContainsMetal": "Conține metal",
+    "Attributes_TooltipOverride_Durability": "Utilizări de durabilitate"
+}

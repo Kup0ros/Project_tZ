@@ -1,0 +1,22 @@
+{
+  "MultiStageBuild_CreateWoodenWall_1": "Construiește perete din lemn șubred",
+  "MultiStageBuild_UpgradeWoodenWall_1To2": "Îmbunătățește la perete din lemn",
+  "MultiStageBuild_CreateWoodenWall_2": "Construiește perete din lemn",
+  "MultiStageBuild_UpgradeWoodenWall_1To3": "Îmbunătățește la perete din lemn rezistent",
+  "MultiStageBuild_UpgradeWoodenWall_2To3": "Îmbunătățește la perete din lemn rezistent",
+  "MultiStageBuild_CreateWoodenWall_3": "Construiește perete din lemn rezistent",
+  "MultiStageBuild_CreateWoodenWindow_1": "Construiește fereastră din lemn șubredă",
+  "MultiStageBuild_UpgradeWoodenWindow_1To2": "Îmbunătățește la fereastră din lemn",
+  "MultiStageBuild_CreateWoodenWindow_2": "Construiește fereastră din lemn",
+  "MultiStageBuild_UpgradeWoodenWindow_1To3": "Îmbunătățește la fereastră din lemn rezistentă",
+  "MultiStageBuild_UpgradeWoodenWindow_2To3": "Îmbunătățește la fereastră din lemn rezistentă",
+  "MultiStageBuild_CreateWoodenWindow_3": "Construiește fereastră din lemn rezistentă",
+  "MultiStageBuild_CreateMetalWall_1": "Construiește perete metalic",
+  "MultiStageBuild_UpgradeMetalWall_1To2": "Îmbunătățește la perete metalic rezistent",
+  "MultiStageBuild_CreateMetalWall_2": "Construiește perete metalic rezistent",
+  "MultiStageBuild_CreateMetalWindow_1": "Construiește fereastră metalică",
+  "MultiStageBuild_UpgradeMetalWindow_1To2": "Îmbunătățește la fereastră metalică rezistentă",
+  "MultiStageBuild_CreateMetalWindow_2": "Construiește fereastră metalică rezistentă",
+  "MultiStageBuild_UpgradeWoodenDoorFrame_1To2": "Îmbunătățește la toc de ușă din lemn stabil",
+  "MultiStageBuild_UpgradeWoodenDoorFrame_2To3": "Îmbunătățește la toc de ușă din lemn rezistent"
+}

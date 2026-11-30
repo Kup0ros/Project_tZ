@@ -1,0 +1,14 @@
+{
+  "Attributes_Type_None": "Yok",
+  "Attributes_Type_Quality": "Kalite",
+  "Attributes_Type_Durability": "Dayanıklılık",
+  "Attributes_Type_WoodWetness": "Ahşabın Nem Oranı",
+  "Attributes_Type_Uses": "Kullanım Sayısı",
+  "Attributes_Type_DurabilityOnUse": "Kullanıma Bağlı Eskime",
+  "Attributes_Type_CraftedBy": "Üreten",
+  "Attributes_Type_MetalType": "Metal Türü",
+  "Attributes_Type_WoodType": "Ahşap Türü",
+  "Attributes_Type_ContainsWood": "Ahşap İçerir",
+  "Attributes_Type_ContainsMetal": "Metal İçerir",
+  "Attributes_TooltipOverride_Durability": "Kalan Kullanım Hakkı"
+}

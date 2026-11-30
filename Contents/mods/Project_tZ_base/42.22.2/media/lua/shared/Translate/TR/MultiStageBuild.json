@@ -1,0 +1,22 @@
+{
+  "MultiStageBuild_CreateWoodenWall_1": "Ahşap Duvar İnşa Et (Seviye 1)",
+  "MultiStageBuild_UpgradeWoodenWall_1To2": "Ahşap Duvarı Yükselt (Seviye 2'ye)",
+  "MultiStageBuild_CreateWoodenWall_2": "Ahşap Duvar İnşa Et (Seviye 2)",
+  "MultiStageBuild_UpgradeWoodenWall_1To3": "Ahşap Duvarı Yükselt (Seviye 3'e)",
+  "MultiStageBuild_UpgradeWoodenWall_2To3": "Ahşap Duvarı Yükselt (Seviye 3'e)",
+  "MultiStageBuild_CreateWoodenWall_3": "Ahşap Duvar İnşa Et (Seviye 3)",
+  "MultiStageBuild_CreateWoodenWindow_1": "Ahşap Pencere İnşa Et (Seviye 1)",
+  "MultiStageBuild_UpgradeWoodenWindow_1To2": "Ahşap Pencereyi Yükselt (Seviye 2'ye)",
+  "MultiStageBuild_CreateWoodenWindow_2": "Ahşap Pencere İnşa Et (Seviye 2)",
+  "MultiStageBuild_UpgradeWoodenWindow_1To3": "Ahşap Pencereyi Yükselt (Seviye 3'e)",
+  "MultiStageBuild_UpgradeWoodenWindow_2To3": "Ahşap Pencereyi Yükselt (Seviye 3'e)",
+  "MultiStageBuild_CreateWoodenWindow_3": "Ahşap Pencere İnşa Et (Seviye 3)",
+  "MultiStageBuild_CreateMetalWall_1": "Metal Duvar İnşa Et (Seviye 1)",
+  "MultiStageBuild_UpgradeMetalWall_1To2": "Metal Duvarı Yükselt (Seviye 2'ye)",
+  "MultiStageBuild_CreateMetalWall_2": "Metal Duvar İnşa Et (Seviye 2)",
+  "MultiStageBuild_CreateMetalWindow_1": "Metal Pencere İnşa Et (Seviye 1)",
+  "MultiStageBuild_UpgradeMetalWindow_1To2": "Metal Pencereyi Yükselt (Seviye 2'ye)",
+  "MultiStageBuild_CreateMetalWindow_2": "Metal Pencere İnşa Et (Seviye 2)",
+  "MultiStageBuild_UpgradeWoodenDoorFrame_1To2": "Ahşap Kapı Çerçevesini Yükselt (Seviye 2'ye)",
+  "MultiStageBuild_UpgradeWoodenDoorFrame_2To3": "Ahşap Kapı Çerçevesini Yükselt (Seviye 3'e)"
+}

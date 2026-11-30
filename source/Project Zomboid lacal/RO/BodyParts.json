@@ -1,0 +1,13 @@
+{
+    "BODYPART_PELVIS": "Pelvis",
+    "BODYPART_SPINE": "Coloană vertebrală",
+    "BODYPART_HEAD": "Cap",
+    "BODYPART_LEFT_UPPER_LEG": "Coapsă stângă",
+    "BODYPART_LEFT_LOWER_LEG": "Gambă stângă",
+    "BODYPART_RIGHT_UPPER_LEG": "Coapsă dreaptă",
+    "BODYPART_RIGHT_LOWER_LEG": "Gambă dreaptă",
+    "BODYPART_LEFT_UPPER_ARM": "Braț stâng",
+    "BODYPART_LEFT_LOWER_ARM": "Antebraț stâng",
+    "BODYPART_RIGHT_UPPER_ARM": "Braț drept",
+    "BODYPART_RIGHT_LOWER_ARM": "Antebraț drept"
+}
