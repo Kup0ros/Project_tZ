@@ -1,0 +1,5 @@
+Import_Workshop_Translations
+Потрібно відкрити папку в Powershell де лежить цей файл і виконати ці 2 команди після чого моди скопіюються з потрібною структурою в Files for translation
+py -3.9 -X utf8 .\Import_Workshop_Translations.py
+py -3.9 -X utf8 .\Import_Workshop_Translations.py --apply
+ 

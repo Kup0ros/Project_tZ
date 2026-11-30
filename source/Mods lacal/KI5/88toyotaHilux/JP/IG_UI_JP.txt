@@ -1,8 +1,0 @@
-IG_UI_JP = {
-    IGUI_VehicleName88toyotaHiluxSC = "'88 Toyota Hilux",
-    IGUI_VehicleName88toyotaHiluxXC = "'88 Toyota Hilux Xtra Cab",
-    IGUI_VehicleName88toyotaHiluxXCS = "'88 Toyota Hilux Xtra Cab Special",
-    IGUI_VehiclePartHLX88Trunk = "トランク収納",
-    IGUI_VehiclePartHLX88TruckBedExtras = "トランクベッドアドン",
-    IGUI_VehiclePartHLX88Roofrack = "ルーフラック",
-}

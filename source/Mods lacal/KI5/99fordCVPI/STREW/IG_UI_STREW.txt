@@ -1,6 +1,0 @@
-IG_UI_STREW = {
-    IGUI_VehicleName99fordCVPI = "'99 Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
-    IGUI_VehicleName99fordCVPIunmarked = "'99 Strewberrie Strewberrie Strewberrie Strewberrie",
-    IGUI_VehiclePartCVPI99Barrier = "Strewberrie Strewberrie",
-    IGUI_VehiclePartCVPI99Trunk = "Strewberrie Strewberrie",
-}

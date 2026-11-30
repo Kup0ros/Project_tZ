@@ -1,6 +1,0 @@
-IG_UI_PTBR = {
-    IGUI_VehicleName85chevyStepVan = "'85 Chevrolet (Ação Van)",
-    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
-    IGUI_VehiclePartSTP85Trunk1 = "Porta-malas",
-    IGUI_VehiclePartSTP85Roofrack = "Bagageiro de teto",
-}

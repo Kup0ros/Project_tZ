@@ -1,3 +1,0 @@
-Sandbox_IT = {
-    Sandbox_DAMN_AllowBabySpawns = "Permesso di spazzolino per 67 Impala Baby",
-}

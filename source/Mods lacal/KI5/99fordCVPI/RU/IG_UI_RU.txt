@@ -1,6 +1,0 @@
-IG_UI_RU = {
-    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (Полицейский интерцептор)",
-    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (Необычный)",
-    IGUI_VehiclePartCVPI99Barrier = "Кабинет барьера",
-    IGUI_VehiclePartCVPI99Trunk = "Багажник",
-}

@@ -1,3 +1,0 @@
-Sandbox_ES_MX = {
-    Sandbox_DAMN_AllowShitSpawns = "El nuevo disco de Jim Lahey en Nueva York",
-}

@@ -1,8 +1,0 @@
-{
-    "Sandbox_LuaDigitalWatchUI": "Цифровий годинник Lua",
-    "Sandbox_LuaDigitalWatchUI_MinuteResolution": "Інтервал оновлення хвилин",
-    "Sandbox_LuaDigitalWatchUI_MinuteResolution_tooltip": "Визначає частоту оновлення хвилин на дисплеї. «За замовчуванням» використовує налаштування мода або фреймворку (зазвичай 1 хвилина). «1 хвилина» оновлює дисплей щохвилини ігрового часу. «10 хвилин» відтворює поведінку годинника базової гри.",
-    "Sandbox_LuaDigitalWatchUI_MinuteResolution_option1": "За замовчуванням у моді",
-    "Sandbox_LuaDigitalWatchUI_MinuteResolution_option2": "1 хвилина",
-    "Sandbox_LuaDigitalWatchUI_MinuteResolution_option3": "10 хвилин"
-}

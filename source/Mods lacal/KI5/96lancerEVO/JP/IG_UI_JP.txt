@@ -1,6 +1,0 @@
-IG_UI_JP = {
-    IGUI_VehicleName96lancerEVO = "'96 Mitsubishi Lancer EVO IV (輸入)",
-    IGUI_VehicleName96lancerEVOlhd = "'96 Mitsubishi Lancer EVO IV (変換)",
-    IGUI_VehiclePartEVO4Trunk = "トランク収納",
-    IGUI_VehiclePartEVO4Roofrack = "ルーフラック",
-}

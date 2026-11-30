@@ -1,9 +1,0 @@
-Recipes_DE = {
-    Recipe_84cadillacDeVilleMakeHood = "Motorhaube herstellen — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Kofferraumdeckel herstellen — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Vordersitz herstellen — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Rücksitz herstellen — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Vordere Stoßstange herstellen — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Verstärkte vordere Stoßstange herstellen — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Hintere Stoßstange herstellen — 84 Cadillac DeVille",
-}

@@ -1,6 +1,0 @@
-IG_UI_CA = {
-    IGUI_VehicleName85chevyStepVan = "'85 Chevrolet (El pas)",
-    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
-    IGUI_VehiclePartSTP85Trunk1 = "Maleter",
-    IGUI_VehiclePartSTP85Roofrack = "Portaequipatges de sostre",
-}

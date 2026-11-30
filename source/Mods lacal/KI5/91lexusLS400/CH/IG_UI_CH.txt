@@ -1,6 +1,0 @@
-IG_UI_CH = {
-    IGUI_VehicleName91lexusLS400 = "'91 Lexus LS400",
-    IGUI_VehiclePartLS400Trunk = "行李廂收納空間",
-    IGUI_VehiclePartLS400Roofrack = "車頂行李架",
-    IGUI_VehiclePartLS400Sunroof = "太陽",
-}

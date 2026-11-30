@@ -1,6 +1,0 @@
-IG_UI_HU = {
-    IGUI_VehicleName96lancerEVO = "'96 Mitsubishi Lancer EVO IV (importált)",
-    IGUI_VehicleName96lancerEVOlhd = "'96 Mitsubishi Lancer EVO IV (átalakult)",
-    IGUI_VehiclePartEVO4Trunk = "Csomagtér",
-    IGUI_VehiclePartEVO4Roofrack = "Tetőcsomagtartó",
-}

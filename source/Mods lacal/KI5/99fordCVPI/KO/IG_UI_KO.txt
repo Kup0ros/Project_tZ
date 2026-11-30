@@ -1,6 +1,0 @@
-IG_UI_KO = {
-    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (경찰 간호사)",
-    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (무의미한)",
-    IGUI_VehiclePartCVPI99Barrier = "케이블 장벽",
-    IGUI_VehiclePartCVPI99Trunk = "트렁크 적재 공간",
-}

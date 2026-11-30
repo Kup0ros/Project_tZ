@@ -1,3 +1,0 @@
-Sandbox_STREW = {
-    Sandbox_DAMN_AllowShitSpawns = "Strewberrie Strewberrie Strewberrie for Strewberrie Strewberrie Strewberrie Strewberrie",
-}

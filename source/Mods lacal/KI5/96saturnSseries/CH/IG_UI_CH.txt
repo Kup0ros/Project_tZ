@@ -1,5 +1,0 @@
-IG_UI_CH = {
-    IGUI_VehicleName96saturnSL2 = "'96 Saturn SL2",
-    IGUI_VehiclePartSAT96Trunk = "行李廂收納空間",
-    IGUI_VehiclePartSAT96Roofrack = "車頂行李架",
-}

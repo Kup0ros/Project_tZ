@@ -1,8 +1,0 @@
-Recipes_UA = {
-    Recipe_Make_22Bullets_Mold = "Виготовити форму для куль .22",
-    Recipe_Make_762Bullets_Mold = "Виготовити форму для куль 7,62 мм",
-    Recipe_Make_22Bullets = "Виготовити кулі .22",
-    Recipe_Make_762Bullets = "Виготовити кулі 7,62 мм",
-    Recipe_Gather_Gunpowder22 = "Зібрати порох із набоїв .22",
-    Recipe_Gather_Gunpowder762 = "Зібрати порох із набоїв 7,62 мм",
-}

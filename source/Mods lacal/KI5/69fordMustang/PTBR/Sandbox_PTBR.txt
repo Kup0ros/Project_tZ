@@ -1,5 +1,0 @@
-Sandbox_PTBR = {
-    Sandbox_DAMN_AllowEV6spawns = "Apresentação: 69 Ford Mustang V6",
-    Sandbox_DAMN_AllowTBCspawns = "Próximo artigoFord 69 Mustang, o grande chefe",
-    Sandbox_DAMN_AllowUBCspawns = "Próximo artigoFord 69 Mustang Ultimate Big Chief",
-}

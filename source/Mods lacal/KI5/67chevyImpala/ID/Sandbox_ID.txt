@@ -1,3 +1,0 @@
-Sandbox_ID = {
-    Sandbox_DAMN_AllowBabySpawns = "Menggunakan Spawn untuk 67 Impala Baby",
-}

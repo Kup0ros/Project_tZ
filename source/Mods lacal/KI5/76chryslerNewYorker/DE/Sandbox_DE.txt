@@ -1,3 +1,0 @@
-Sandbox_DE = {
-    Sandbox_DAMN_AllowShitSpawns = "Erlauben Sie einen Vorstellungsspawn für Jim Lahey's New Yorker",
-}

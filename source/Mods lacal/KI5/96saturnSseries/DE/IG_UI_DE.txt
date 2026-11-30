@@ -1,5 +1,0 @@
-IG_UI_DE = {
-    IGUI_VehicleName96saturnSL2 = "'96 Saturn SL2",
-    IGUI_VehiclePartSAT96Trunk = "Kofferraum",
-    IGUI_VehiclePartSAT96Roofrack = "Dachgepäckträger",
-}

@@ -1,8 +1,8 @@
-# Українська локалізація модів Steam Workshop
+# Локалізація модів Steam Workshop
 
 Перевірено 82 папку Workshop і 99 модулів у них для Project Zomboid 42.22.2.
 Для кожного модуля використано common і найновішу сумісну папку версії. Для модулів зі старою структурою використано media.
-Рядки, які ще потребують перекладу, гра бере зі стандартної локалізації. Колонка «Залишилось» рахує унікальні поєднання типу файлу, ключа й початкового тексту в межах модуля.
+У таблиці модулів наведено покриття української локалізації. Для 46 додаткових модулів підготовлено JSON для всіх 29 мовних кодів, включно з вихідним EN і стилізованим STREW. Обсяг наведено нижче.
 Оригінальні назви моделей авто, позначення й службові значення входять до підрахунку покритих рядків. Наявні українські рядки Steam Workshop використано, коли вони відповідали вихідним ключам і службовим позначкам.
 Облік охоплює файли локалізації та знайдені DisplayName предметів. Довільні написи, вбудовані в Lua, можуть вимагати окремого виправлення. Файли пройшли структурну перевірку. Залишається перевірити їх у грі.
 
@@ -50,23 +50,23 @@
 | 3171167894 | that DAMN Glass | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
 | 3171167894 | that DAMN Library | 1520 | 0 | [KI5/damnlib](Mods%20lacal/KI5/damnlib) |
 | 3330403100 | Trailers! | 40 | 0 | [KI5/KI5trailers](Mods%20lacal/KI5/KI5trailers) |
-| 3781486512 | 10 YEARS LATER [Unofficial] | 88 | 159 | [10 YEARS LATER [Unofficial]](Mods%20lacal/10%20YEARS%20LATER%20%5BUnofficial%5D) |
+| 3781486512 | 10 YEARS LATER [Unofficial] | 247 | 0 | [10 YEARS LATER [Unofficial]](Mods%20lacal/10%20YEARS%20LATER%20%5BUnofficial%5D) |
 | 3461415167 | [B42.15+/MP] Bicycle! | 225 | 0 | [[B42.15+ - MP] Bicycle!](Mods%20lacal/%5BB42.15%2B%20-%20MP%5D%20Bicycle%21) |
-| 3781941980 | [B42.20] Auto All BETA - Cook, Read, Clean, Sterilize, Rip, Tailoring, Mechanics, Reload & Dismantle | 186 | 289 | [[B42.20] Auto All BETA - Cook, Read, Clean, Sterilize, Rip, Tailoring, Mechanics, Rel](Mods%20lacal/%5BB42.20%5D%20Auto%20All%20BETA%20-%20Cook%2C%20Read%2C%20Clean%2C%20Sterilize%2C%20Rip%2C%20Tailoring%2C%20Mechanics%2C%20Rel) |
+| 3781941980 | [B42.20] Auto All BETA - Cook, Read, Clean, Sterilize, Rip, Tailoring, Mechanics, Reload & Dismantle | 475 | 0 | [[B42.20] Auto All BETA - Cook, Read, Clean, Sterilize, Rip, Tailoring, Mechanics, Rel](Mods%20lacal/%5BB42.20%5D%20Auto%20All%20BETA%20-%20Cook%2C%20Read%2C%20Clean%2C%20Sterilize%2C%20Rip%2C%20Tailoring%2C%20Mechanics%2C%20Rel) |
 | 3698715963 | [B42] Cheval de Frise Fix (Unofficial) | 13 | 0 | [[B42] Cheval de Frise Fix (Unofficial)](Mods%20lacal/%5BB42%5D%20Cheval%20de%20Frise%20Fix%20%28Unofficial%29) |
-| 3567084868 | [B42] Mod Manager | 34 | 79 | [[B42] Mod Manager](Mods%20lacal/%5BB42%5D%20Mod%20Manager) |
+| 3567084868 | [B42] Mod Manager | 113 | 0 | [[B42] Mod Manager](Mods%20lacal/%5BB42%5D%20Mod%20Manager) |
 | 3840495605 | [RKC]Abrams M1A1 / M1A2 | 674 | 0 | [[RKC]Abrams M1A1  -  M1A2](Mods%20lacal/%5BRKC%5DAbrams%20M1A1%20%20-%20%20M1A2) |
 | 3812497744 | [RKC]TRUCKSMITH Vehicle | 171 | 0 | [[RKC]TRUCKSMITH Vehicle](Mods%20lacal/%5BRKC%5DTRUCKSMITH%20Vehicle) |
-| 3728775267 | Better Vehicle Dynamics | 20 | 120 | [Better Vehicle Dynamics](Mods%20lacal/Better%20Vehicle%20Dynamics) |
+| 3728775267 | Better Vehicle Dynamics | 140 | 0 | [Better Vehicle Dynamics](Mods%20lacal/Better%20Vehicle%20Dynamics) |
 | 3437629766 | CleanUI | 94 | 0 | [CleanUI](Mods%20lacal/CleanUI) |
 | 3577100076 | Cold Winters | 7 | 0 | [Cold Winters](Mods%20lacal/Cold%20Winters) |
 | 3787985510 | Cold Winters - Extra Events | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
 | 3628736763 | CommunityTilePack | 25 | 0 | [CommunityTilePack](Mods%20lacal/CommunityTilePack) |
-| 3716405632 | Dynamic Horde Events B42 | 1 | 157 | [Dynamic Horde Events B42](Mods%20lacal/Dynamic%20Horde%20Events%20B42) |
+| 3716405632 | Dynamic Horde Events B42 | 158 | 0 | [Dynamic Horde Events B42](Mods%20lacal/Dynamic%20Horde%20Events%20B42) |
 | 3794112394 | Dynamic Horde Events B42 RU | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
 | 3794207681 | Fitted Sheets | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
-| 3722064198 | Gunworks-gang | 14 | 69 | [Gunworks-gang](Mods%20lacal/Gunworks-gang) |
-| 3610677934 | Hot Brass - Ammo Crafting | 1 | 377 | [Hot Brass - Visible Casing Ejection Framework [B42.15]/Hot_Brass_Ammo_Crafting](Mods%20lacal/Hot%20Brass%20-%20Visible%20Casing%20Ejection%20Framework%20%5BB42.15%5D/Hot_Brass_Ammo_Crafting) |
+| 3722064198 | Gunworks-gang | 83 | 0 | [Gunworks-gang](Mods%20lacal/Gunworks-gang) |
+| 3610677934 | Hot Brass - Ammo Crafting | 378 | 0 | [Hot Brass - Visible Casing Ejection Framework [B42.15]/Hot_Brass_Ammo_Crafting](Mods%20lacal/Hot%20Brass%20-%20Visible%20Casing%20Ejection%20Framework%20%5BB42.15%5D/Hot_Brass_Ammo_Crafting) |
 | 3610677934 | Hot Brass - Tactical Reload | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
 | 3610677934 | Hot Brass - Visible Casing Ejection Framework [B42.15] | 42 | 0 | [Hot Brass - Visible Casing Ejection Framework [B42.15]/Hot_Brass_Visible_Casing_Ejection_Framework](Mods%20lacal/Hot%20Brass%20-%20Visible%20Casing%20Ejection%20Framework%20%5BB42.15%5D/Hot_Brass_Visible_Casing_Ejection_Framework) |
 | 3779164273 | Improvised Silencers (Build 42.20 Compatibility) | 41 | 0 | [Improvised Silencers (Build 42.20 Compatibility)](Mods%20lacal/Improvised%20Silencers%20%28Build%2042.20%20Compatibility%29) |
@@ -75,35 +75,73 @@
 | 3676456221 | Lua Digital Watch UI | 6 | 0 | [Lua Digital Watch UI](Mods%20lacal/Lua%20Digital%20Watch%20UI) |
 | 3526517370 | Minimap Style Options | 36 | 0 | [Minimap Style Options](Mods%20lacal/Minimap%20Style%20Options) |
 | 3423660713 | Mod Load Order Sorter [b42] | 22 | 0 | [Mod Load Order Sorter [b42]](Mods%20lacal/Mod%20Load%20Order%20Sorter%20%5Bb42%5D) |
-| 3809995878 | Mod Load Order Sorter Extension | 7 | 65 | [Mod Load Order Sorter Extension](Mods%20lacal/Mod%20Load%20Order%20Sorter%20Extension) |
+| 3809995878 | Mod Load Order Sorter Extension | 72 | 0 | [Mod Load Order Sorter Extension](Mods%20lacal/Mod%20Load%20Order%20Sorter%20Extension) |
 | 3809995878 | Mod Load Order Sorter Extension - ZombieBuddy | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
-| 3809991837 | Mod Manager Extension | 51 | 443 | [Mod Manager Extension](Mods%20lacal/Mod%20Manager%20Extension) |
+| 3809991837 | Mod Manager Extension | 494 | 0 | [Mod Manager Extension](Mods%20lacal/Mod%20Manager%20Extension) |
 | 3809991837 | Mod Manager Extension - ZombieBuddy | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
 | 3508537032 | NeatUI_Framework | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
 | 3778868211 | Nick's Turn Off Fridges | 8 | 0 | [Nick's Turn Off Fridges](Mods%20lacal/Nick%27s%20Turn%20Off%20Fridges) |
 | 3465040406 | Open All Containers | 147 | 0 | [Open All Containers](Mods%20lacal/Open%20All%20Containers) |
 | 3772979228 | Plain Moodles Redone | 17 | 0 | [Plain Moodles Redone](Mods%20lacal/Plain%20Moodles%20Redone) |
 | 3793465866 | Plysken Battery Charger | 29 | 0 | [Plysken Battery Charger](Mods%20lacal/Plysken%20Battery%20Charger) |
-| 3725311427 | Plysken Solar Revolution | 230 | 3 | [Plysken Solar Revolution](Mods%20lacal/Plysken%20Solar%20Revolution) |
+| 3725311427 | Plysken Solar Revolution | 233 | 0 | [Plysken Solar Revolution](Mods%20lacal/Plysken%20Solar%20Revolution) |
 | 3781590169 | Plysken Weather Station | 79 | 0 | [Plysken Weather Station](Mods%20lacal/Plysken%20Weather%20Station) |
-| 3787481250 | Project Zomboid Optimiser | 139 | 1694 | [Project Zomboid Optimiser](Mods%20lacal/Project%20Zomboid%20Optimiser) |
-| 3600401184 | Realistic Temperature | 64 | 68 | [Realistic Temperature](Mods%20lacal/Realistic%20Temperature) |
+| 3787481250 | Project Zomboid Optimiser | 1817 | 0 | [Project Zomboid Optimiser](Mods%20lacal/Project%20Zomboid%20Optimiser) |
+| 3600401184 | Realistic Temperature | 132 | 0 | [Realistic Temperature](Mods%20lacal/Realistic%20Temperature) |
 | 3837229266 | Reload Those Weapons Again | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
 | 2852704777 | Simon MDs Tiles | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
-| 3396867685 | Starving Zombies | 18 | 18 | [Starving Zombies/starving-zombies](Mods%20lacal/Starving%20Zombies/starving-zombies) |
-| 3396867685 | Starving Zombies [ WIP ] | 13 | 38 | [Starving Zombies/starving-zombies-wip](Mods%20lacal/Starving%20Zombies/starving-zombies-wip) |
+| 3396867685 | Starving Zombies | 36 | 0 | [Starving Zombies/starving-zombies](Mods%20lacal/Starving%20Zombies/starving-zombies) |
+| 3396867685 | Starving Zombies [ WIP ] | 51 | 0 | [Starving Zombies/starving-zombies-wip](Mods%20lacal/Starving%20Zombies/starving-zombies-wip) |
 | 3736629791 | Tempo - A Performance & FPS Optimizer | 41 | 0 | [Tempo - A Performance & FPS Optimizer](Mods%20lacal/Tempo%20-%20A%20Performance%20%26%20FPS%20Optimizer) |
 | 3554424111 | U.S. M998 Humvee by Papa_Chad | 40 | 0 | [U.S. M998 Humvee by Papa_Chad](Mods%20lacal/U.S.%20M998%20Humvee%20by%20Papa_Chad) |
-| 3777958977 | Undying Optimizer | 1 | 63 | [Undying Optimizer](Mods%20lacal/Undying%20Optimizer) |
-| 3436537035 | Useful Barrels | 81 | 0 | [Useful Barrels](Mods%20lacal/Useful%20Barrels) |
+| 3777958977 | Undying Optimizer | 64 | 0 | [Undying Optimizer](Mods%20lacal/Undying%20Optimizer) |
+| 3436537035 | Useful Barrels | 80 | 0 | [Useful Barrels](Mods%20lacal/Useful%20Barrels) |
 | 2917021415 | VAC_FB41_Patch | 6 | 0 | [Vanilla Ammo Crafting/VAC_firearmsB41_patch](Mods%20lacal/Vanilla%20Ammo%20Crafting/VAC_firearmsB41_patch) |
 | 2917021415 | VAC_TIHFP_Patch | 4 | 0 | [Vanilla Ammo Crafting/VAC_TotallyHistoricalFirearmsPack_patch](Mods%20lacal/Vanilla%20Ammo%20Crafting/VAC_TotallyHistoricalFirearmsPack_patch) |
 | 2917021415 | VAC_VFE_Patch | 10 | 0 | [Vanilla Ammo Crafting/VAC_VFE_patch](Mods%20lacal/Vanilla%20Ammo%20Crafting/VAC_VFE_patch) |
 | 2917021415 | Vanilla Ammo Crafting | 36 | 0 | [Vanilla Ammo Crafting/VanillaAmmoCrafting](Mods%20lacal/Vanilla%20Ammo%20Crafting/VanillaAmmoCrafting) |
-| 3773834525 | Vanilla Weapons Plus - Gunworks Edition | 1 | 63 | [Vanilla Weapons Plus - Gunworks Edition](Mods%20lacal/Vanilla%20Weapons%20Plus%20-%20Gunworks%20Edition) |
+| 3773834525 | Vanilla Weapons Plus - Gunworks Edition | 64 | 0 | [Vanilla Weapons Plus - Gunworks Edition](Mods%20lacal/Vanilla%20Weapons%20Plus%20-%20Gunworks%20Edition) |
 | 3841515530 | Visible Magazine Reloads | 244 | 0 | [Visible Magazine Reloads](Mods%20lacal/Visible%20Magazine%20Reloads) |
-| 2983905789 | Wandering Zombies | 87 | 169 | [Wandering Zombies/wandering-zombies](Mods%20lacal/Wandering%20Zombies/wandering-zombies) |
-| 2983905789 | Wandering Zombies [ WIP ] | 29 | 131 | [Wandering Zombies/wandering-zombies-wip](Mods%20lacal/Wandering%20Zombies/wandering-zombies-wip) |
+| 2983905789 | Wandering Zombies | 256 | 0 | [Wandering Zombies/wandering-zombies](Mods%20lacal/Wandering%20Zombies/wandering-zombies) |
+| 2983905789 | Wandering Zombies [ WIP ] | 160 | 0 | [Wandering Zombies/wandering-zombies-wip](Mods%20lacal/Wandering%20Zombies/wandering-zombies-wip) |
 | 3546314080 | Waterpipes | 49 | 0 | [Waterpipes](Mods%20lacal/Waterpipes) |
 | 3546314080 | Waterpipes B42 Removed | 0 | 0 | Англійських таблиць і DisplayName не знайдено |
-| 3619862853 | ZombieBuddy | 9 | 2 | [ZombieBuddy](Mods%20lacal/ZombieBuddy) |
+| 3619862853 | ZombieBuddy | 9 | 0 | [ZombieBuddy](Mods%20lacal/ZombieBuddy) |
+
+## Покриття за мовами
+
+Таблиця охоплює 46 додаткових модулів. KI5 і Minimap Style Options мають окремі багатомовні набори.
+
+Частину рядків перекладено офлайн-моделлю. Перевірка охоплює JSON, ключі та службові позначки. Ігровий тест ще не проводився.
+
+| Мовний код | Ключів | Заповнено | Пропуски |
+| --- | ---: | ---: | ---: |
+| AR | 7107 | 7107 | 0 |
+| CA | 7107 | 7107 | 0 |
+| CH | 7107 | 7107 | 0 |
+| CN | 7107 | 7107 | 0 |
+| CS | 7107 | 7107 | 0 |
+| DA | 7107 | 7107 | 0 |
+| DE | 7107 | 7107 | 0 |
+| EN | 7107 | 7107 | 0 |
+| ES | 7107 | 7107 | 0 |
+| ES_CL | 7107 | 7107 | 0 |
+| ES_MX | 7107 | 7107 | 0 |
+| FI | 7107 | 7107 | 0 |
+| FR | 7107 | 7107 | 0 |
+| HU | 7107 | 7107 | 0 |
+| ID | 7107 | 7107 | 0 |
+| IT | 7107 | 7107 | 0 |
+| JP | 7107 | 7107 | 0 |
+| KO | 7107 | 7107 | 0 |
+| NL | 7107 | 7107 | 0 |
+| NO | 7107 | 7107 | 0 |
+| PL | 7107 | 7107 | 0 |
+| PT | 7107 | 7107 | 0 |
+| PTBR | 7107 | 7107 | 0 |
+| RO | 7107 | 7107 | 0 |
+| RU | 7107 | 7107 | 0 |
+| STREW | 7107 | 7107 | 0 |
+| TH | 7107 | 7107 | 0 |
+| TR | 7107 | 7107 | 0 |
+| UA | 7107 | 7107 | 0 |

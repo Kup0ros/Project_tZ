@@ -1,5 +1,0 @@
-IG_UI_TH = {
-    IGUI_VehicleName84cadillacDeVilleSedan = "'84 Cadillac DeVille (ตะแกรง)",
-    IGUI_VehicleName84cadillacDeVilleCoupe = "'84 Cadillac DeVille (คูปอง)",
-    IGUI_VehiclePartDEV84Trunk = "พื้นที่เก็บของกระโปรงหลัง",
-}

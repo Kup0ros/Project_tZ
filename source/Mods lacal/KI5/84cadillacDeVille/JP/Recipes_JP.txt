@@ -1,9 +1,0 @@
-Recipes_JP = {
-    Recipe_84cadillacDeVilleMakeHood = "ボンネットを作る — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "トランクリッドを作る — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "前部座席を作る — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "後部座席を作る — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "フロントバンパーを作る — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "強化フロントバンパーを作る — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "リアバンパーを作る — 84 Cadillac DeVille",
-}

@@ -1,7 +1,0 @@
-IG_UI_KO = {
-    IGUI_VehicleName76chryslerNewYorker = "'76 Chrysler New Yorker",
-    IGUI_VehicleName76chryslerNewYorkerTPB = "'76 Chrysler New Yorker TPB",
-    IGUI_VehiclePartCNY76Trunk = "트렁크 적재 공간",
-    IGUI_VehiclePartCNY76Roofrack = "루프 랙",
-    IGUI_VehiclePartCNY76LightCovers = "빛이 덮여있다",
-}

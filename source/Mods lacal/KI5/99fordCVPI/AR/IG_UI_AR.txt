@@ -1,6 +1,0 @@
-IG_UI_AR = {
-    IGUI_VehicleName99fordCVPI = "'99 Ford Crown Victoria (الشرطة المتقطعة)",
-    IGUI_VehicleName99fordCVPIunmarked = "'99 Ford Crown Victoria (غير ملاحظة)",
-    IGUI_VehiclePartCVPI99Barrier = "حاجز كاب",
-    IGUI_VehiclePartCVPI99Trunk = "صندوق الأمتعة",
-}

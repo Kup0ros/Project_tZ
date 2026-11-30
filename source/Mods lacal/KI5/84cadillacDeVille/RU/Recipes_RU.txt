@@ -1,9 +1,0 @@
-Recipes_RU = {
-    Recipe_84cadillacDeVilleMakeHood = "Изготовить: Капот — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Изготовить: Крышка багажника — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Изготовить: Переднее сиденье — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Изготовить: Заднее сиденье — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Изготовить: Передний бампер — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Изготовить: Усиленный передний бампер — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Изготовить: Задний бампер — 84 Cadillac DeVille",
-}

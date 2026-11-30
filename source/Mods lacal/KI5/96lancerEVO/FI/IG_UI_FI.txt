@@ -1,6 +1,0 @@
-IG_UI_FI = {
-    IGUI_VehicleName96lancerEVO = "'96 Mitsubishi Lancer EVO IV (tuonnin)",
-    IGUI_VehicleName96lancerEVOlhd = "'96 Mitsubishi Lancer EVO IV (muuntunut)",
-    IGUI_VehiclePartEVO4Trunk = "Tavaratila",
-    IGUI_VehiclePartEVO4Roofrack = "Kattoteline",
-}

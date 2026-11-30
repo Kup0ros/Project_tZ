@@ -1,9 +1,0 @@
-Recipes_NO = {
-    Recipe_84cadillacDeVilleMakeHood = "Lag panser — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Lag bagasjelokk — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Lag forsete — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Lag baksete — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Lag fremre støtfanger — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Lag forsterket fremre støtfanger — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Lag bakre støtfanger — 84 Cadillac DeVille",
-}

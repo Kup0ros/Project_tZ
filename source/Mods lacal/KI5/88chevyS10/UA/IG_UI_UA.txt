@@ -1,8 +1,0 @@
-IG_UI_UA = {
-    IGUI_VehicleName88chevyS10 = "'88 Chevrolet S10",
-    IGUI_VehiclePartCH88Rollbar = "Дугу безпеки",
-    IGUI_VehiclePartCH88Roofrack = "Багажник на даху",
-    IGUI_VehiclePartCH88BedCover = "Кришку кузова",
-    IGUI_VehiclePartCH88TrunkDoorTop = "Кришку накриття кузова",
-    IGUI_VehiclePartCH88Trunk = "Відсік у кузові",
-}

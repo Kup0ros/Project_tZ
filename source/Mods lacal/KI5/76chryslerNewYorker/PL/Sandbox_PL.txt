@@ -1,3 +1,0 @@
-Sandbox_PL = {
-    Sandbox_DAMN_AllowShitSpawns = "Zacznij od nowej wersji Jim Lahey's New Yorker",
-}

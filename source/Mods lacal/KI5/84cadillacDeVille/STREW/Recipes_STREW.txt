@@ -1,9 +1,0 @@
-Recipes_STREW = {
-    Recipe_84cadillacDeVilleMakeHood = "Strewberrie 84 Strewberrie Strewberrie Strewberrie",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Strewberrie 84 Strewberrie Strewberrie Strewberrie Strewberrie",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Strewberrie 84 Strewberrie Strewberrie Strewberrie Strewberrie",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Strewberrie 84 Strewberrie Strewberrie Strewberrie Strewberrie",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Strewberrie 84 Strewberrie Strewberrie Strewberrie Strewberrie",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Strewberrie 84 Strewberrie Strewberrie Strewberrie Strewberrie Strewberrie",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Strewberrie 84 Strewberrie Strewberrie Strewberrie Strewberrie",
-}

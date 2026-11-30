@@ -1,3 +1,0 @@
-Sandbox_AR = {
-    Sandbox_DAMN_AllowShitSpawns = "إمكانية إعداد الستار المسبق لـ Jim Lahey's New Yorker",
-}

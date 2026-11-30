@@ -1,3 +1,0 @@
-Sandbox_NL = {
-    Sandbox_DAMN_AllowShitSpawns = "De nieuwe spoon voor Jim Lahey's New Yorker",
-}

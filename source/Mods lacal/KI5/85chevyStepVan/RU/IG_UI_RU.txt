@@ -1,6 +1,0 @@
-IG_UI_RU = {
-    IGUI_VehicleName85chevyStepVan = "85 Chevrolet (фургон)",
-    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
-    IGUI_VehiclePartSTP85Trunk1 = "Багажник",
-    IGUI_VehiclePartSTP85Roofrack = "Багажник на крыше",
-}

@@ -1,3 +1,0 @@
-Sandbox_DA = {
-    Sandbox_DAMN_AllowShitSpawns = "Det er muligt at preset spawn til Jim Lahey's New Yorker",
-}

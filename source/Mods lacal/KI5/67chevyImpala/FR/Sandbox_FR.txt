@@ -1,3 +1,0 @@
-Sandbox_FR = {
-    Sandbox_DAMN_AllowBabySpawns = "- La pré-spaune pour 67 Impala Baby",
-}

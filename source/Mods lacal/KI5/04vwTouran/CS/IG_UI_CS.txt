@@ -1,5 +1,0 @@
-IG_UI_CS = {
-    IGUI_VehicleName04vwTouran = "'04 Volkswagen Touran",
-    IGUI_VehiclePartTOU04Trunk = "Zavazadlový prostor",
-    IGUI_VehiclePartTOU04Roofrack = "Střešní nosič",
-}

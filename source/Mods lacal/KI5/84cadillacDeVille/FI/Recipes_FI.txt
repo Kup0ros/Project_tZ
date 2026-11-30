@@ -1,9 +1,0 @@
-Recipes_FI = {
-    Recipe_84cadillacDeVilleMakeHood = "Valmista: konepelti — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Valmista: tavaratilan kansi — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Valmista: etuistuin — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Valmista: takaistuin — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Valmista: etupuskuri — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Valmista: vahvistettu etupuskuri — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Valmista: takapuskuri — 84 Cadillac DeVille",
-}

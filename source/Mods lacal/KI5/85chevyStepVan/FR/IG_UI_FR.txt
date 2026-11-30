@@ -1,6 +1,0 @@
-IG_UI_FR = {
-    IGUI_VehicleName85chevyStepVan = "'85 Chevrolet (Étape-Van)",
-    IGUI_VehicleName85chevyStepVanSWAT = "'85 Chevrolet Step-Van SWAT",
-    IGUI_VehiclePartSTP85Trunk1 = "Coffre de rangement",
-    IGUI_VehiclePartSTP85Roofrack = "Coffre de Toit",
-}

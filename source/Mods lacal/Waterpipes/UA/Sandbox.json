@@ -1,9 +1,0 @@
-{
-    "Sandbox_Plumbing": "Водопровід",
-    "Sandbox_Plumbing.PumpFilterUsage": "Витрата ресурсу фільтра насоса, %",
-    "Sandbox_Plumbing.PumpFilterUsage_tooltip": "Відсоток ресурсу фільтра водяного насоса, який витрачається за одну ігрову хвилину.",
-    "Sandbox_Plumbing.PumpEfficiencyLoss": "Падіння ефективності насоса, %",
-    "Sandbox_Plumbing.PumpEfficiencyLoss_tooltip": "Відсоток ефективності, який водяний насос втрачає за одну ігрову хвилину.",
-    "Sandbox_Plumbing.PumpMaxWater": "Подача води насосом",
-    "Sandbox_Plumbing.PumpMaxWater_tooltip": "Кількість одиниць води, які насос з ефективністю 100% подає за одну ігрову хвилину."
-}

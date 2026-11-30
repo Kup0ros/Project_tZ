@@ -1,9 +1,0 @@
-Recipes_FR = {
-    Recipe_84cadillacDeVilleMakeHood = "Fabriquer : capot — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Fabriquer : couvercle de coffre — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Fabriquer : siège avant — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Fabriquer : siège arrière — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Fabriquer : pare-chocs avant — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Fabriquer : pare-chocs avant renforcé — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Fabriquer : pare-chocs arrière — 84 Cadillac DeVille",
-}

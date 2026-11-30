@@ -1,5 +1,0 @@
-Sandbox_FR = {
-    Sandbox_DAMN_AllowEV6spawns = "Le Ford Mustang 69 V6 est disponible",
-    Sandbox_DAMN_AllowTBCspawns = "Le nouveau Ford 69 Mustang, le grand chef",
-    Sandbox_DAMN_AllowUBCspawns = "Le nouveau Ford Mustang 69 Ultimate",
-}

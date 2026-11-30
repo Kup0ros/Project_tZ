@@ -1,6 +1,0 @@
-IG_UI_ID = {
-    IGUI_VehicleName96lancerEVO = "'96 Mitsubishi Lancer EVO IV (diimport)",
-    IGUI_VehicleName96lancerEVOlhd = "'96 Mitsubishi Lancer EVO IV (Konversi)",
-    IGUI_VehiclePartEVO4Trunk = "Bagasi",
-    IGUI_VehiclePartEVO4Roofrack = "Rak Atap",
-}

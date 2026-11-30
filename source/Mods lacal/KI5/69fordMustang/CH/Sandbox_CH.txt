@@ -1,5 +1,0 @@
-Sandbox_CH = {
-    Sandbox_DAMN_AllowEV6spawns = "可預裝69 Ford Mustang 曝光V6",
-    Sandbox_DAMN_AllowTBCspawns = "福特69:《大執行長》",
-    Sandbox_DAMN_AllowUBCspawns = "福特69 Mustang Ultimate Big Chief 正式推出",
-}

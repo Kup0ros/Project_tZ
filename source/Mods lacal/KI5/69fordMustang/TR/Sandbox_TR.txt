@@ -1,5 +1,0 @@
-Sandbox_TR = {
-    Sandbox_DAMN_AllowEV6spawns = "Önceki İçerikFord Mustang V6’dan Çıktı",
-    Sandbox_DAMN_AllowTBCspawns = "69 Ford Mustang Büyük Şef Oldu",
-    Sandbox_DAMN_AllowUBCspawns = "69 Ford Mustang Ultimate Büyük Şef'i Tanıttı",
-}

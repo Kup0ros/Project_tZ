@@ -1,6 +1,0 @@
-IG_UI_AR = {
-    IGUI_VehicleName67chevyImpalaSedanS = "'67 Chevrolet Impala",
-    IGUI_VehicleName67chevyImpalaBaby = "'67 Chevrolet Impala Baby",
-    IGUI_VehiclePartIMP67Trunk = "صندوق الأمتعة",
-    IGUI_VehiclePartIMP67Roofrack = "حامل الأمتعة على السقف",
-}

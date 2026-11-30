@@ -1,7 +1,0 @@
-IG_UI_STREW = {
-    IGUI_VehicleName76chryslerNewYorker = "'76 Chrysler New Yorker",
-    IGUI_VehicleName76chryslerNewYorkerTPB = "'76 Chrysler New Yorker TPB",
-    IGUI_VehiclePartCNY76Trunk = "Strewberrie Strewberrie",
-    IGUI_VehiclePartCNY76Roofrack = "Strewberrie",
-    IGUI_VehiclePartCNY76LightCovers = "Strewberrie Strewberrie",
-}

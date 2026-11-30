@@ -1,7 +1,0 @@
-IG_UI_JP = {
-    IGUI_VehicleName76chryslerNewYorker = "'76 Chrysler New Yorker",
-    IGUI_VehicleName76chryslerNewYorkerTPB = "'76 Chrysler New Yorker TPB",
-    IGUI_VehiclePartCNY76Trunk = "トランク収納",
-    IGUI_VehiclePartCNY76Roofrack = "ルーフラック",
-    IGUI_VehiclePartCNY76LightCovers = "ライトカバー",
-}

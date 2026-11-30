@@ -1,5 +1,0 @@
-Sandbox_AR = {
-    Sandbox_DAMN_AllowEV6spawns = "إطلاق فورد 69 Mustang V6",
-    Sandbox_DAMN_AllowTBCspawns = "إطلاق 69 فورد Mustang The Big Chief في مكان محدد",
-    Sandbox_DAMN_AllowUBCspawns = "فورد 69 Mustang Ultimate Big Chief",
-}

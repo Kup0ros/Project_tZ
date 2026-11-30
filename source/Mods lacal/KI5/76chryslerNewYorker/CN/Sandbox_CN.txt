@@ -1,3 +1,0 @@
-Sandbox_CN = {
-    Sandbox_DAMN_AllowShitSpawns = "允许预定滑板为吉姆·拉希的新约克",
-}

@@ -1,5 +1,0 @@
-IG_UI_KO = {
-    IGUI_VehicleName84cadillacDeVilleSedan = "'84 Cadillac DeVille (시드니)",
-    IGUI_VehicleName84cadillacDeVilleCoupe = "'84 Cadillac DeVille (쿠페)",
-    IGUI_VehiclePartDEV84Trunk = "트렁크 적재 공간",
-}

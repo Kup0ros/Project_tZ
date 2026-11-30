@@ -1,9 +1,0 @@
-Recipes_TR = {
-    Recipe_84cadillacDeVilleMakeHood = "Kaput Yap — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Bagaj Kapağı Yap — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Ön Koltuk Yap — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Arka Koltuk Yap — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Ön Tampon Yap — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Güçlendirilmiş Ön Tampon Yap — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Arka Tampon Yap — 84 Cadillac DeVille",
-}

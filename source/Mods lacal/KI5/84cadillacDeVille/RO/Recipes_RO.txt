@@ -1,9 +1,0 @@
-Recipes_RO = {
-    Recipe_84cadillacDeVilleMakeHood = "Fabrică capotă — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Fabrică capac de portbagaj — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Fabrică scaun față — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Fabrică scaun spate — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Fabrică bară de protecție față — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Fabrică bară de protecție față ranforsată — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Fabrică bară de protecție spate — 84 Cadillac DeVille",
-}

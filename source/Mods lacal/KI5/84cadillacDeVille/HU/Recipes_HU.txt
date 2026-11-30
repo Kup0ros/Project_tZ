@@ -1,9 +1,0 @@
-Recipes_HU = {
-    Recipe_84cadillacDeVilleMakeHood = "motorháztető készítése — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "csomagtérfedél készítése — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "első ülés készítése — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "hátsó ülés készítése — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "első lökhárító készítése — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "megerősített első lökhárító készítése — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "hátsó lökhárító készítése — 84 Cadillac DeVille",
-}

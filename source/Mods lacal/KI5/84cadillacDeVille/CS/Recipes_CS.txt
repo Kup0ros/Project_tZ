@@ -1,9 +1,0 @@
-Recipes_CS = {
-    Recipe_84cadillacDeVilleMakeHood = "Vyrobit: Kapota — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Vyrobit: Víko zavazadlového prostoru — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Vyrobit: Přední sedadlo — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Vyrobit: Zadní sedadlo — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Vyrobit: Přední nárazník — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Vyrobit: Zesílený přední nárazník — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Vyrobit: Zadní nárazník — 84 Cadillac DeVille",
-}

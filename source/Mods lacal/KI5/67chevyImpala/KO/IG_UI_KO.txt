@@ -1,6 +1,0 @@
-IG_UI_KO = {
-    IGUI_VehicleName67chevyImpalaSedanS = "'67 Chevrolet Impala",
-    IGUI_VehicleName67chevyImpalaBaby = "'67 Chevrolet Impala Baby",
-    IGUI_VehiclePartIMP67Trunk = "트렁크 적재 공간",
-    IGUI_VehiclePartIMP67Roofrack = "루프 랙",
-}

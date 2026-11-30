@@ -1,5 +1,0 @@
-IG_UI_ES_MX = {
-    IGUI_VehicleName04vwTouran = "'04 Volkswagen Touran",
-    IGUI_VehiclePartTOU04Trunk = "Cajuela",
-    IGUI_VehiclePartTOU04Roofrack = "Portaequipajes de techo",
-}

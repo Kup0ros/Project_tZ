@@ -1,8 +1,0 @@
-IG_UI_ES = {
-    IGUI_VehicleName88toyotaHiluxSC = "'88 Toyota Hilux",
-    IGUI_VehicleName88toyotaHiluxXC = "'88 Toyota Hilux Xtra Cab",
-    IGUI_VehicleName88toyotaHiluxXCS = "'88 Toyota Hilux Xtra Cab Special",
-    IGUI_VehiclePartHLX88Trunk = "Maletero",
-    IGUI_VehiclePartHLX88TruckBedExtras = "El camionete Addon",
-    IGUI_VehiclePartHLX88Roofrack = "Portaequipajes de techo",
-}

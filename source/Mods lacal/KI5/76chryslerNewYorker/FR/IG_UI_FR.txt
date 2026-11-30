@@ -1,7 +1,0 @@
-IG_UI_FR = {
-    IGUI_VehicleName76chryslerNewYorker = "'76 Chrysler New Yorker",
-    IGUI_VehicleName76chryslerNewYorkerTPB = "'76 Chrysler New Yorker TPB",
-    IGUI_VehiclePartCNY76Trunk = "Coffre de rangement",
-    IGUI_VehiclePartCNY76Roofrack = "Coffre de Toit",
-    IGUI_VehiclePartCNY76LightCovers = "Lumière couverture",
-}

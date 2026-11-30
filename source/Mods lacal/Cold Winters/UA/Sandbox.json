@@ -1,9 +1,0 @@
-{
-    "Sandbox_ColdWinters": "Холодні зими",
-    "Sandbox_ColdWinters_EnableBlizzards": "Частіші хуртовини",
-    "Sandbox_ColdWinters_EnableBlizzards_tooltip": "Якщо цю опцію ввімкнено, взимку хуртовини траплятимуться частіше, приблизно кілька разів на місяць.",
-    "Sandbox_ColdWinters_EnableFailures": "Збої генераторів узимку",
-    "Sandbox_ColdWinters_EnableFailures_tooltip": "Якщо цю опцію ввімкнено, узимку генератори іноді вимикатимуться через низькі температури.",
-    "Sandbox_ColdWinters_EnableEaster": "Увімкнути додаткові події (потрібен перезапуск)",
-    "Sandbox_ColdWinters_EnableEaster_tooltip": "Якщо цю опцію ввімкнено, можуть траплятися додаткові події, не пов’язані з погодою. Нехай їхня суть залишиться сюрпризом."
-}

@@ -1,9 +1,0 @@
-Recipes_CA = {
-    Recipe_84cadillacDeVilleMakeHood = "Fabricar capó — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "Fabricar tapa del maleter — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "Fabricar seient davanter — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "Fabricar seient posterior — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "Fabricar para-xocs davanter — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "Fabricar para-xocs davanter reforçat — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "Fabricar para-xocs posterior — 84 Cadillac DeVille",
-}

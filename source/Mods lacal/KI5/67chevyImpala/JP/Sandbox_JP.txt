@@ -1,3 +1,0 @@
-Sandbox_JP = {
-    Sandbox_DAMN_AllowBabySpawns = "インパラ67ベビーのためのプレセットスパウンを可能にします",
-}

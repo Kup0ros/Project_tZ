@@ -1,5 +1,0 @@
-Sandbox_NL = {
-    Sandbox_DAMN_AllowEV6spawns = "Voordat de 69 Ford Mustang V6 wordt geïntroduceerd",
-    Sandbox_DAMN_AllowTBCspawns = "69 Ford Mustang de grote baas",
-    Sandbox_DAMN_AllowUBCspawns = "De 69e Ford Mustang Ultimate Big Chief",
-}

@@ -1,3 +1,0 @@
-Sandbox_PL = {
-    Sandbox_DAMN_AllowBabySpawns = "Zapewnienie przedstawienia spawy dla 67 Impala Baby",
-}

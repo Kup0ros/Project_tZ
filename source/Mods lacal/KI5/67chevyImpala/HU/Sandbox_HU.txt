@@ -1,3 +1,0 @@
-Sandbox_HU = {
-    Sandbox_DAMN_AllowBabySpawns = "Előzetes spawn lehetővé teszi a 67 Impala Baby számára",
-}

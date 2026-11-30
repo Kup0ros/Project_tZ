@@ -1,9 +1,0 @@
-Recipes_CH = {
-    Recipe_84cadillacDeVilleMakeHood = "製作引擎蓋 — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeTrunkLid = "製作行李廂蓋 — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontSeat = "製作前座座椅 — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearSeat = "製作後座座椅 — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeFrontBumper = "製作前保險桿 — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeReinforcedFrontBumper = "製作加固前保險桿 — 84 Cadillac DeVille",
-    Recipe_84cadillacDeVilleMakeRearBumper = "製作後保險桿 — 84 Cadillac DeVille",
-}

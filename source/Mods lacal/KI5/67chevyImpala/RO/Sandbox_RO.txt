@@ -1,3 +1,0 @@
-Sandbox_RO = {
-    Sandbox_DAMN_AllowBabySpawns = "Permite spunul de preț pentru 67 Impala Baby",
-}

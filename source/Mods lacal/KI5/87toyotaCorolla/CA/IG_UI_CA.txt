@@ -1,9 +1,0 @@
-IG_UI_CA = {
-    IGUI_VehicleName87toyotaCorollaAE92levin = "'87 Toyota Corolla AE92 Levin",
-    IGUI_VehicleName87toyotaCorollaAE92levinLhd = "'87 Toyota Corolla AE92 Levin (Convertit)",
-    IGUI_VehicleName87toyotaCorollaAE92trueno = "'87 Toyota Corolla AE92 Trueno",
-    IGUI_VehicleName87toyotaCorollaAE92truenoLhd = "'87 Toyota Corolla AE92 Trueno (Convertit)",
-    IGUI_VehiclePartAE92Trunk = "Maleter",
-    IGUI_VehiclePartAE92Roofrack = "Portaequipatges de sostre",
-    IGUI_VehiclePartAE92PopupLights = "Llum de popup",
-}

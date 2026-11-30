@@ -1,6 +1,0 @@
-IG_UI_CS = {
-    IGUI_VehicleName96lancerEVO = "'96 Mitsubishi Lancer EVO IV (dovoz)",
-    IGUI_VehicleName96lancerEVOlhd = "'96 Mitsubishi Lancer EVO IV (Konvertovat)",
-    IGUI_VehiclePartEVO4Trunk = "Zavazadlový prostor",
-    IGUI_VehiclePartEVO4Roofrack = "Střešní nosič",
-}
